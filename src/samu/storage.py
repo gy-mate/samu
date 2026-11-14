@@ -100,6 +100,19 @@ class Storage:
 
         return profile
 
+    def rename_profile(self, profile: Profile, player_a: str, player_b: str) -> None:
+        profile.player_a = player_a
+        profile.player_b = player_b
+        self.save()
+
+    def delete_profile(self, profile: Profile) -> None:
+        """Delete a duo together with all of its results."""
+        self.data.profiles = [kept for kept in self.data.profiles if kept.id != profile.id]
+        self.data.games = [game for game in self.data.games if game.profile_id != profile.id]
+        if self.data.settings.last_profile_id == profile.id:
+            self.data.settings.last_profile_id = None
+        self.save()
+
     def add_game(self, profile_id: str, score: int, finished_at: datetime) -> PlayedGame:
         game = PlayedGame(profile_id=profile_id, score=score, finished_at=finished_at)
         self.data.games.append(game)

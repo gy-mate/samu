@@ -128,7 +128,6 @@ TEXTS: dict[str, dict[str, str]] = {
         "de": "Euer bester Punktestand heute!",
         "hu": "A mai legjobb eredményetek!",
     },
-    "keep_going": {"en": "Keep going!", "de": "Weiter so!", "hu": "Csak így tovább!"},
     "time_up": {"en": "Time's up!", "de": "Die Zeit ist um!", "hu": "Lejárt az idő!"},
     "final_score": {
         "en": "{duo}: {score} points",
@@ -147,6 +146,16 @@ TEXTS: dict[str, dict[str, str]] = {
     },
     "settings": {"en": "⚙️  Settings", "de": "⚙️  Einstellungen", "hu": "⚙️  Beállítások"},
     "back": {"en": "‹  Back", "de": "‹  Zurück", "hu": "‹  Vissza"},
+    "duos": {"en": "Duos", "de": "Duos", "hu": "Párosok"},
+    "edit_duo": {"en": "Edit duo", "de": "Duo bearbeiten", "hu": "Páros szerkesztése"},
+    "save": {"en": "Save", "de": "Speichern", "hu": "Mentés"},
+    "cancel": {"en": "Cancel", "de": "Abbrechen", "hu": "Mégse"},
+    "delete_duo_title": {"en": "Delete duo?", "de": "Duo löschen?", "hu": "Törlöd a párost?"},
+    "delete_duo_message": {
+        "en": "{duo} and all of its results will be deleted.",
+        "de": "{duo} und alle Ergebnisse des Duos werden gelöscht.",
+        "hu": "{duo} és minden eredményük törlődik.",
+    },
     "last_game": {
         "en": "Last game of this duo: {score} points ({when})",
         "de": "Letztes Spiel dieses Duos: {score} Punkte ({when})",

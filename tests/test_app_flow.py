@@ -11,7 +11,7 @@ os.environ["TOGA_BACKEND"] = "toga_dummy"
 import toga
 import toga_dummy.paths
 
-from samu.app import PHONE_TEXT_WIDTH, Samu, wrap_to_phone_width
+from samu.app import PHONE_TEXT_WIDTH, Samu, text_width, wrap_to_phone_width
 from samu.game import GameClock
 from samu.records import RecordScope
 
@@ -87,11 +87,14 @@ def test_a_whole_game_with_handovers_records_and_saving(data_directory: Path):
         app.on_got_it(pressed_button())
         assert app.record_tracker is not None
         assert app.record_tracker.beaten == set(RecordScope)
-        assert not second_game.clock.is_running, "the celebration pauses the clock"
-        await let_animations_draw()
+        assert second_game.describer == "Anna", "a record doesn't interrupt the game"
+        assert not app.is_game_screen_shown, "it's the handover to Anna"
 
-        app.on_celebration_done(pressed_button())
-        assert second_game.describer == "Anna", "after the celebration the turn ends as usual"
+        app.on_end_game(pressed_button())
+        assert app.finished_game is not None
+        assert app.finished_game.beaten_scopes == list(RecordScope)
+        assert app.animation is not None, "the records are celebrated at the end"
+        await let_animations_draw()
 
     run(scenario)
 
@@ -228,8 +231,63 @@ def test_long_headings_are_broken_into_lines_that_fit_a_phone():
         "Csere! Add át a telefont Szabolcs kezébe!", size=28, is_bold=True
     )
 
-    assert len(wrapped.splitlines()) > 1
-    assert max(len(line) for line in wrapped.splitlines()) * 28 * 0.62 <= PHONE_TEXT_WIDTH
+    lines = wrapped.splitlines()
+    assert len(lines) > 1
+    assert " ".join(lines) == "Csere! Add át a telefont Szabolcs kezébe!"
+    assert all(text_width(line, 28, is_bold=True) <= PHONE_TEXT_WIDTH for line in lines)
+
+
+def test_duos_can_be_renamed(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        profile = app.profile
+        assert profile is not None
+
+        app.show_duo_editor(profile)
+        scroller = app.window.content
+        assert isinstance(scroller, toga.ScrollContainer) and scroller.content is not None
+        editor = scroller.content
+        player_a_input, player_b_input = [
+            widget for widget in editor.children if isinstance(widget, toga.TextInput)
+        ]
+        player_b_input.value = "anna"
+        save_button = next(
+            widget
+            for widget in editor.children
+            if isinstance(widget, toga.Button) and widget.text == app.t("save")
+        )
+        save_button.on_press()
+        assert profile.player_b == "Béla", "two equal names are refused"
+
+        player_a_input.value = " Anikó "
+        player_b_input.value = "Bence"
+        save_button.on_press()
+        assert (profile.player_a, profile.player_b) == ("Anikó", "Bence")
+
+    run(scenario)
+
+
+def test_deleting_a_duo_deletes_its_results_too(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        anna_and_bela = app.profile
+        assert anna_and_bela is not None
+        play_and_end_a_game(app)
+
+        app.show_menu()
+        create_duo(app, "Csaba", "Dóra")
+        play_and_end_a_game(app)
+        other_duos_game = app.storage.data.games[-1]
+
+        app.window._impl.dialog_responses = {"ConfirmDialog": [False, True]}
+        await app.delete_duo_handler(anna_and_bela)(pressed_button())
+        assert anna_and_bela in app.storage.data.profiles, "cancelling keeps the duo"
+
+        await app.delete_duo_handler(anna_and_bela)(pressed_button())
+        assert anna_and_bela not in app.storage.data.profiles
+        assert app.storage.data.games == [other_duos_game]
+
+    run(scenario)
 
 
 def test_language_and_settings_survive_a_restart(data_directory: Path):
