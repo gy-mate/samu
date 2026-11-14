@@ -661,6 +661,7 @@ source = { virtual = "." }
 [package.dev-dependencies]
 dev = [
     { name = "briefcase" },
+    { name = "pillow" },
     { name = "pytest" },
     { name = "ruff" },
     { name = "toga-cocoa" },
@@ -673,6 +674,7 @@ dev = [
 [package.metadata.requires-dev]
 dev = [
     { name = "briefcase", specifier = "~=0.4.7" },
+    { name = "pillow", specifier = ">=13.0.0" },
     { name = "pytest" },
     { name = "ruff" },
     { name = "toga-cocoa", specifier = "~=0.5.0" },

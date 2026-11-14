@@ -13,6 +13,7 @@ dev = [
     "ty",
     "toga-cocoa~=0.5.0",
     "toga-dummy~=0.5.0",
+    "pillow>=13.0.0",
 ]
 
 [tool.uv]
@@ -53,6 +54,7 @@ description = "A one-syllable word-describing game for two"
 long_description = """Describe the word to your partner using one-syllable words only.
 Two players, one phone, a ticking clock and a high score to beat.
 """
+icon = "icons/samu"
 sources = [
     "src/samu",
 ]

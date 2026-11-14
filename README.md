@@ -33,6 +33,7 @@ uv run pytest
 uv run ruff check && uv run ruff format --check && uv run ty check
 uv run briefcase dev          # run from source on macOS
 uv run briefcase run macOS    # build and run the macOS app bundle
+uv run python tools/make_icon.py  # redraw the app icon into icons/
 ```
 
 ## Installing on an iPhone
