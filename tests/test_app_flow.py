@@ -107,6 +107,39 @@ def test_first_launch_asks_for_names_then_gives_each_player_a_practice_word(
     run(scenario)
 
 
+def test_pausing_stops_the_clock_and_hides_the_word_until_resumed(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        app.on_start()
+        app.on_ready(pressed_button())
+        game = app.game
+        assert game is not None and game.current_word is not None
+
+        app.on_pause(pressed_button())
+        assert not game.clock.is_running
+        assert not app.is_game_screen_shown
+        assert game.current_word.shown not in texts_on(shown_page(app))
+
+        app.on_resume(pressed_button())
+        assert game.clock.is_running and app.is_game_screen_shown
+
+    run(scenario)
+
+
+def test_leaving_the_app_pauses_a_running_game(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        app.on_start()
+        app.on_ready(pressed_button())
+        assert app.game is not None
+
+        app.on_window_hidden(app.window)
+        assert not app.game.clock.is_running
+        assert app.t("paused") in texts_on(shown_page(app))
+
+    run(scenario)
+
+
 def test_a_duo_doesnt_see_the_same_word_again_after_a_restart(data_directory: Path):
     first_game_words: set[str] = set()
 

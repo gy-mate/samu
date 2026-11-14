@@ -73,6 +73,13 @@ TEXTS: dict[str, dict[str, str]] = {
         "hu": "❌  Hosszú szó! −1",
     },
     "end_game": {"en": "End", "de": "Ende", "hu": "Vége"},
+    "paused": {"en": "⏸  Paused", "de": "⏸  Pause", "hu": "⏸  Szünet"},
+    "paused_info": {
+        "en": "Time left: {time} · Score: {score}",
+        "de": "Restzeit: {time} · Punkte: {score}",
+        "hu": "Hátralévő idő: {time} · Pont: {score}",
+    },
+    "resume": {"en": "▶  Resume", "de": "▶  Weiter", "hu": "▶  Folytatás"},
     "first_turn": {
         "en": "{describer} starts!",
         "de": "{describer} fängt an!",

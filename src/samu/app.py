@@ -171,7 +171,11 @@ class Samu(toga.App):
         self.finished_game: FinishedGame | None = None
         self.is_tutorial = False
 
-        self.window = toga.MainWindow(title=self.formal_name)
+        self.window = toga.MainWindow(
+            title=self.formal_name,
+            on_hide=self.on_window_hidden,
+            on_lose_focus=self.on_window_hidden,
+        )
         self.main_window = self.window
         if self.storage.data.profiles:
             self.show_menu()
@@ -715,6 +719,7 @@ class Samu(toga.App):
                         toga.Box(flex=1),
                         score_label,
                         toga.Box(flex=1),
+                        button("⏸", self.on_pause, width=44),
                         button(self.t("end_game"), self.on_end_game),
                     ],
                     direction=ROW,
@@ -868,6 +873,46 @@ class Samu(toga.App):
             self.update_game_screen()
         else:
             self.show_game()
+
+    def on_pause(self, widget: toga.Widget | None = None, **kwargs: object) -> None:
+        """Stop the clock and hide the word until the players resume."""
+        game = self.game
+        if game is None or self.is_tutorial or not self.is_game_screen_shown:
+            return
+
+        game.clock.pause()
+        page = toga.Box(
+            children=[
+                heading(self.t("paused"), size=32),
+                paragraph(
+                    self.t(
+                        "paused_info",
+                        time=format_clock(game.clock.remaining()),
+                        score=self.score_text(game.score),
+                    ),
+                    size=17,
+                ),
+                toga.Box(flex=1),
+                big_button(self.t("resume"), self.on_resume, font_weight=BOLD),
+                big_button(self.t("end_game"), self.on_end_game),
+            ],
+            direction=COLUMN,
+            margin=SCREEN_MARGIN,
+            gap=16,
+        )
+        self.show(toga.ScrollContainer(content=page, horizontal=False))
+
+    def on_resume(self, widget: toga.Widget, **kwargs: object) -> None:
+        game = self.game
+        assert game is not None
+
+        game.clock.resume()
+        self.show_game()
+
+    def on_window_hidden(self, window: toga.Window, **kwargs: object) -> None:
+        """Leaving the app (or the window losing focus) pauses a running game."""
+        if self.game is not None and self.game.clock.is_running:
+            self.on_pause()
 
     def on_end_game(self, widget: toga.Widget, **kwargs: object) -> None:
         self.finish_game()
