@@ -1,70 +1,10002 @@
-{
-  "1": [
-    "kutya", "macska", "ló", "tehén", "malac", "birka", "kecske", "kacsa", "tyúk", "egér",
-    "nyúl", "medve", "oroszlán", "tigris", "elefánt", "majom", "hal", "madár", "béka", "kígyó",
-    "méh", "bagoly", "sün", "pingvin", "katica",
-    "alma", "banán", "körte", "citrom", "cseresznye", "eper", "répa", "krumpli", "paradicsom", "kenyér",
-    "kifli", "sajt", "vaj", "tej", "tojás", "torta", "keksz", "pizza", "leves", "kolbász",
-    "víz", "kávé", "tea", "méz", "csoki",
-    "szék", "asztal", "ágy", "ajtó", "ablak", "lámpa", "óra", "telefon", "könyv", "toll",
-    "bögre", "tányér", "kanál", "villa", "kés", "üveg", "labda", "baba", "tükör", "párna",
-    "takaró", "gyertya", "kulcs", "táska", "szemüveg",
-    "autó", "busz", "vonat", "repülő", "hajó", "bicikli", "ház", "iskola", "kert", "fa",
-    "virág", "fű", "nap", "hold", "csillag", "eső", "hó", "felhő", "tenger", "folyó",
-    "hegy", "strand", "sziget", "erdő", "szivárvány",
-    "kéz", "láb", "fej", "szem", "orr", "száj", "fül", "haj", "fog", "cipő",
-    "zokni", "kalap", "ing", "ruha", "kabát", "pénz", "kisbaba", "anya", "apa", "király",
-    "királynő", "szellem", "születésnap", "karácsony", "húsvét"
+[
+ {
+  "word": "agy",
+  "display": null,
+  "hints": [
+   "ész",
+   "két",
+   "csont"
   ],
-  "2": [
-    "konyha", "fürdőszoba", "pince", "tető", "lépcső", "kerítés", "híd", "utca", "falu", "város",
-    "vár", "templom", "kórház", "könyvtár", "múzeum", "repülőtér", "pályaudvar", "piac", "étterem", "szálloda",
-    "tanya", "állatkert", "játszótér", "mozi", "pékség",
-    "gitár", "zongora", "dob", "hegedű", "fényképezőgép", "számítógép", "tévé", "rádió", "billentyűzet", "fejhallgató",
-    "elem", "mágnes", "létra", "kalapács", "olló", "tű", "pénztárca", "karóra", "gyűrű", "nyaklánc",
-    "hátizsák", "bőrönd", "sátor", "térkép", "esernyő",
-    "pilóta", "gazda", "pék", "rendőr", "tűzoltó", "ápoló", "fogorvos", "pincér", "énekes", "festő",
-    "táncos", "katona", "kalóz", "varázsló", "boszorkány", "királylány", "robot", "űrhajós", "betyár", "bohóc",
-    "szakács", "bíró", "tanár", "orvos", "nagymama",
-    "foci", "tenisz", "úszás", "síelés", "futás", "sakk", "kirakós", "piknik", "nyaralás", "esküvő",
-    "buli", "koncert", "cirkusz", "búcsú", "reggeli", "vacsora", "ebéd", "szendvics", "hamburger", "palacsinta",
-    "popcorn", "saláta", "lángos", "gulyás", "pogácsa",
-    "vulkán", "sivatag", "dzsungel", "tó", "vízesés", "barlang", "vihar", "mennydörgés", "villám", "szél",
-    "köd", "jég", "tűz", "füst", "árnyék", "tél", "nyár", "ősz", "tavasz", "reggel",
-    "éjszaka", "hétvége", "naptár", "újság", "boríték"
+  "level": 1
+ },
+ {
+  "word": "alma",
+  "display": null,
+  "hints": [
+   "bűn",
+   "nyíl",
+   "lé"
   ],
-  "3": [
-    "dinoszaurusz", "sárkány", "unikornis", "polip", "cápa", "bálna", "delfin", "krokodil", "kenguru", "teve",
-    "papagáj", "mókus", "pillangó", "pók", "szúnyog", "csiga", "teknős", "medúza", "denevér", "farkas",
-    "róka", "szarvas", "sas", "páva", "vakond",
-    "világítótorony", "felhőkarcoló", "alagút", "kikötő", "börtön", "gyár", "laboratórium", "palota", "piramis", "stadion",
-    "temető", "szupermarket", "gyógyszertár", "nagykövetség", "parlament", "egyetem", "óvoda", "lift", "mozgólépcső", "kémény",
-    "erkély", "padlás", "benzinkút", "városháza", "csárda",
-    "mikroszkóp", "távcső", "iránytű", "hőmérő", "számológép", "nyomtató", "porszívó", "mosogatógép", "hűtő", "mikró",
-    "kenyérpirító", "vízforraló", "turmixgép", "fogkefe", "fogkrém", "sampon", "szappan", "törölköző", "szivacs", "seprű",
-    "vödör", "talicska", "fűnyíró", "csavarhúzó", "lakat",
-    "útlevél", "jegy", "blokk", "számla", "jelszó", "honlap", "okostelefon", "szelfi", "podcast", "videó",
-    "emoji", "műhold", "rakéta", "helikopter", "tengeralattjáró", "traktor", "mentőautó", "motor", "gördeszka", "ejtőernyő",
-    "lufi", "horgony", "vitorla", "bélyeg", "kürtőskalács",
-    "földrengés", "tornádó", "árvíz", "lavina", "napfogyatkozás", "napfelkelte", "naplemente", "látóhatár", "galaxis", "bolygó",
-    "üstökös", "gravitáció", "oxigén", "gyémánt", "arany", "ezüst", "kristály", "márvány", "gleccser", "korall",
-    "gyöngy", "kövület", "csontváz", "izom", "világűr"
+  "level": 1
+ },
+ {
+  "word": "arany",
+  "display": null,
+  "hints": [
+   "rúd",
+   "kincs",
+   "láz"
   ],
-  "4": [
-    "demokrácia", "szabadság", "igazság", "őszinteség", "féltékenység", "honvágy", "kíváncsiság", "türelem", "bátorság", "magány",
-    "hála", "becsvágy", "unalom", "szégyen", "bosszú", "barátság", "boldogság", "düh", "félelem", "remény",
-    "szerelem", "bizalom", "büszkeség", "bűntudat", "szerencse",
-    "infláció", "adó", "hitel", "fizetés", "költségvetés", "biztosítás", "csőd", "befektetés", "kamat", "nyereség",
-    "árverés", "reklám", "választás", "kormány", "elnök", "alkotmány", "forradalom", "királyság", "diplomácia", "szerződés",
-    "tüntetés", "népszavazás", "bürokrácia", "korrupció", "miniszterelnök",
-    "evolúció", "fotoszintézis", "elektromosság", "sugárzás", "oltás", "antibiotikum", "allergia", "anyagcsere", "gén", "atom",
-    "molekula", "algoritmus", "szoftver", "internet", "titkosítás", "hologram", "vírus", "baktérium", "éghajlat", "környezetszennyezés",
-    "újrahasznosítás", "energia", "mágnesesség", "súrlódás", "visszhang",
-    "filozófia", "pszichológia", "matematika", "földrajz", "történelem", "költészet", "nyelvtan", "régészet", "csillagászat", "építészet",
-    "közgazdaságtan", "biológia", "kémia", "fizika", "szobrászat", "opera", "balett", "színház", "zenekar", "szimfónia",
-    "dokumentumfilm", "életrajz", "regény", "népmese", "mitológia",
-    "véletlen", "határidő", "halogatás", "rutin", "hagyomány", "babona", "pletyka", "kompromisszum", "bocsánatkérés", "ígéret",
-    "titok", "rejtély", "kaland", "emlék", "álom", "rémálom", "képzelet", "megérzés", "szokás", "hiba",
-    "meglepetés", "vélemény", "vita", "ünneplés", "farsang"
-  ]
-}
+  "level": 1
+ },
+ {
+  "word": "asztal",
+  "display": null,
+  "hints": [
+   "lap",
+   "négy",
+   "kör"
+  ],
+  "level": 1
+ },
+ {
+  "word": "autó",
+  "display": null,
+  "hints": [
+   "fék",
+   "gáz",
+   "sáv"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bagoly",
+  "display": null,
+  "hints": [
+   "bölcs",
+   "fej",
+   "csend"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bajusz",
+  "display": null,
+  "hints": [
+   "hab",
+   "szúr",
+   "nyír"
+  ],
+  "level": 1
+ },
+ {
+  "word": "banán",
+  "display": null,
+  "hints": [
+   "héj",
+   "fürt",
+   "ív"
+  ],
+  "level": 1
+ },
+ {
+  "word": "barlang",
+  "display": null,
+  "hints": [
+   "ős",
+   "csepp",
+   "rés"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bicikli",
+  "display": null,
+  "hints": [
+   "lánc",
+   "nyom",
+   "sáv"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bika",
+  "display": null,
+  "hints": [
+   "jegy",
+   "ront",
+   "orr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "boksz",
+  "display": null,
+  "hints": [
+   "gong",
+   "ring",
+   "súly"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bor",
+  "display": null,
+  "hints": [
+   "must",
+   "prés",
+   "fürt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "busz",
+  "display": null,
+  "hints": [
+   "jegy",
+   "kék",
+   "áll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bálna",
+  "display": null,
+  "hints": [
+   "krill",
+   "dal",
+   "fúj"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bárány",
+  "display": null,
+  "hints": [
+   "bég",
+   "juh",
+   "kos"
+  ],
+  "level": 1
+ },
+ {
+  "word": "béka",
+  "display": null,
+  "hints": [
+   "légy",
+   "csók",
+   "nád"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bőrönd",
+  "display": null,
+  "hints": [
+   "rak",
+   "fül",
+   "csat"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ceruza",
+  "display": null,
+  "hints": [
+   "bél",
+   "hegy",
+   "fa"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cipzár",
+  "display": null,
+  "hints": [
+   "fog",
+   "slicc",
+   "sín"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cipő",
+  "display": null,
+  "hints": [
+   "talp",
+   "fűz",
+   "pár"
+  ],
+  "level": 1
+ },
+ {
+  "word": "citrom",
+  "display": null,
+  "hints": [
+   "sav",
+   "száj",
+   "prés"
+  ],
+  "level": 1
+ },
+ {
+  "word": "csavarhúzó",
+  "display": null,
+  "hints": [
+   "fej",
+   "nyél",
+   "lap"
+  ],
+  "level": 1
+ },
+ {
+  "word": "csengő",
+  "display": null,
+  "hints": [
+   "nyom",
+   "gomb",
+   "szán"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cseresznye",
+  "display": null,
+  "hints": [
+   "pár",
+   "fül",
+   "köp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "csiga",
+  "display": null,
+  "hints": [
+   "nyál",
+   "szarv",
+   "ég"
+  ],
+  "level": 1
+ },
+ {
+  "word": "csirke",
+  "display": null,
+  "hints": [
+   "comb",
+   "mell",
+   "ól"
+  ],
+  "level": 1
+ },
+ {
+  "word": "csizma",
+  "display": null,
+  "hints": [
+   "szár",
+   "térd",
+   "ló"
+  ],
+  "level": 1
+ },
+ {
+  "word": "csokoládé",
+  "display": null,
+  "hints": [
+   "bab",
+   "nyúl",
+   "rúd"
+  ],
+  "level": 1
+ },
+ {
+  "word": "csont",
+  "display": null,
+  "hints": [
+   "váz",
+   "tör",
+   "mész"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cukor",
+  "display": null,
+  "hints": [
+   "nád",
+   "fog",
+   "por"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cápa",
+  "display": null,
+  "hints": [
+   "vér",
+   "porc",
+   "szag"
+  ],
+  "level": 1
+ },
+ {
+  "word": "dal",
+  "display": null,
+  "hints": [
+   "rím",
+   "sor",
+   "dúr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "delfin",
+  "display": null,
+  "hints": [
+   "síp",
+   "ész",
+   "csőr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "denevér",
+  "display": null,
+  "hints": [
+   "lóg",
+   "hang",
+   "vak"
+  ],
+  "level": 1
+ },
+ {
+  "word": "disznó",
+  "display": null,
+  "hints": [
+   "röf",
+   "túr",
+   "kan"
+  ],
+  "level": 1
+ },
+ {
+  "word": "dió",
+  "display": null,
+  "hints": [
+   "bél",
+   "agy",
+   "tör"
+  ],
+  "level": 1
+ },
+ {
+  "word": "egér",
+  "display": null,
+  "hints": [
+   "sajt",
+   "lyuk",
+   "gép"
+  ],
+  "level": 1
+ },
+ {
+  "word": "elefánt",
+  "display": null,
+  "hints": [
+   "csont",
+   "ős",
+   "por"
+  ],
+  "level": 1
+ },
+ {
+  "word": "eper",
+  "display": null,
+  "hints": [
+   "mag",
+   "föld",
+   "hab"
+  ],
+  "level": 1
+ },
+ {
+  "word": "esernyő",
+  "display": null,
+  "hints": [
+   "nyél",
+   "szél",
+   "száll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "eső",
+  "display": null,
+  "hints": [
+   "csepp",
+   "kopp",
+   "sár"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fa",
+  "display": null,
+  "hints": [
+   "törzs",
+   "kor",
+   "árny"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fagylalt",
+  "display": null,
+  "hints": [
+   "nyal",
+   "csepp",
+   "pult"
+  ],
+  "level": 1
+ },
+ {
+  "word": "farkas",
+  "display": null,
+  "hints": [
+   "hold",
+   "nyáj",
+   "fal"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fej",
+  "display": null,
+  "hints": [
+   "fő",
+   "agy",
+   "nyak"
+  ],
+  "level": 1
+ },
+ {
+  "word": "felhő",
+  "display": null,
+  "hints": [
+   "gőz",
+   "csepp",
+   "száll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "foci",
+  "display": null,
+  "hints": [
+   "les",
+   "csel",
+   "drukk"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fog",
+  "display": null,
+  "hints": [
+   "íny",
+   "fúr",
+   "tej"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fogkefe",
+  "display": null,
+  "hints": [
+   "két",
+   "szőr",
+   "nyél"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fokhagyma",
+  "display": null,
+  "hints": [
+   "bűz",
+   "prés",
+   "rém"
+  ],
+  "level": 1
+ },
+ {
+  "word": "futás",
+  "display": null,
+  "hints": [
+   "táv",
+   "rajt",
+   "cél"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fánk",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "zsír",
+   "kör"
+  ],
+  "level": 1
+ },
+ {
+  "word": "függöny",
+  "display": null,
+  "hints": [
+   "rúd",
+   "lóg",
+   "szín"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fül",
+  "display": null,
+  "hints": [
+   "dob",
+   "zsír",
+   "zúg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fülbevaló",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "pár",
+   "lóg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fürdőruha",
+  "display": null,
+  "hints": [
+   "strand",
+   "két",
+   "tó"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fűrész",
+  "display": null,
+  "hints": [
+   "fog",
+   "por",
+   "tol"
+  ],
+  "level": 1
+ },
+ {
+  "word": "golf",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "zöld",
+   "ív"
+  ],
+  "level": 1
+ },
+ {
+  "word": "gomb",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "varr",
+   "négy"
+  ],
+  "level": 1
+ },
+ {
+  "word": "gomba",
+  "display": null,
+  "hints": [
+   "tönk",
+   "szed",
+   "ősz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "gyertya",
+  "display": null,
+  "hints": [
+   "fúj",
+   "mécs",
+   "csöpp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "gyufa",
+  "display": null,
+  "hints": [
+   "fej",
+   "húz",
+   "kén"
+  ],
+  "level": 1
+ },
+ {
+  "word": "gyémánt",
+  "display": null,
+  "hints": [
+   "szén",
+   "ék",
+   "vág"
+  ],
+  "level": 1
+ },
+ {
+  "word": "gyűrű",
+  "display": null,
+  "hints": [
+   "jegy",
+   "kő",
+   "egy"
+  ],
+  "level": 1
+ },
+ {
+  "word": "gólya",
+  "display": null,
+  "hints": [
+   "hoz",
+   "láp",
+   "dél"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hagyma",
+  "display": null,
+  "hints": [
+   "könny",
+   "héj",
+   "sír"
+  ],
+  "level": 1
+ },
+ {
+  "word": "haj",
+  "display": null,
+  "hints": [
+   "fürt",
+   "fon",
+   "kóc"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hajó",
+  "display": null,
+  "hints": [
+   "rév",
+   "tat",
+   "orr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hal",
+  "display": null,
+  "hints": [
+   "ponty",
+   "ív",
+   "sült"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hamburger",
+  "display": null,
+  "hints": [
+   "gyors",
+   "kéz",
+   "zsír"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hangya",
+  "display": null,
+  "hints": [
+   "boly",
+   "sor",
+   "nép"
+  ],
+  "level": 1
+ },
+ {
+  "word": "has",
+  "display": null,
+  "hints": [
+   "sör",
+   "hat",
+   "öv"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hazugság",
+  "display": null,
+  "hints": [
+   "orr",
+   "láb",
+   "csel"
+  ],
+  "level": 1
+ },
+ {
+  "word": "helikopter",
+  "display": null,
+  "hints": [
+   "zúg",
+   "száll",
+   "áll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hold",
+  "display": null,
+  "hints": [
+   "ár",
+   "fél",
+   "sajt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "horgászat",
+  "display": null,
+  "hints": [
+   "ponty",
+   "stég",
+   "fog"
+  ],
+  "level": 1
+ },
+ {
+  "word": "háború",
+  "display": null,
+  "hints": [
+   "front",
+   "tank",
+   "sír"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hát",
+  "display": null,
+  "hints": [
+   "púp",
+   "lap",
+   "csont"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ház",
+  "display": null,
+  "hints": [
+   "lak",
+   "cím",
+   "hon"
+  ],
+  "level": 1
+ },
+ {
+  "word": "híd",
+  "display": null,
+  "hints": [
+   "lánc",
+   "ív",
+   "troll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hó",
+  "display": null,
+  "hints": [
+   "szán",
+   "szűz",
+   "sí"
+  ],
+  "level": 1
+ },
+ {
+  "word": "húsvét",
+  "display": null,
+  "hints": [
+   "vers",
+   "sír",
+   "kút"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hőlégballon",
+  "display": null,
+  "hints": [
+   "láng",
+   "száll",
+   "zsák"
+  ],
+  "level": 1
+ },
+ {
+  "word": "iskola",
+  "display": null,
+  "hints": [
+   "pad",
+   "jegy",
+   "cseng"
+  ],
+  "level": 1
+ },
+ {
+  "word": "jegesmedve",
+  "display": null,
+  "hints": [
+   "fagy",
+   "hal",
+   "dús"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kabát",
+  "display": null,
+  "hints": [
+   "öv",
+   "szőr",
+   "váll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kacsa",
+  "display": null,
+  "hints": [
+   "háp",
+   "máj",
+   "comb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kakas",
+  "display": null,
+  "hints": [
+   "kel",
+   "domb",
+   "hím"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kaktusz",
+  "display": null,
+  "hints": [
+   "szúr",
+   "szomj",
+   "tű"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kalap",
+  "display": null,
+  "hints": [
+   "nyúl",
+   "szél",
+   "toll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kalapács",
+  "display": null,
+  "hints": [
+   "nyél",
+   "ujj",
+   "fej"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kanapé",
+  "display": null,
+  "hints": [
+   "dől",
+   "két",
+   "film"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kanál",
+  "display": null,
+  "hints": [
+   "nyél",
+   "mer",
+   "ív"
+  ],
+  "level": 1
+ },
+ {
+  "word": "karate",
+  "display": null,
+  "hints": [
+   "öv",
+   "dan",
+   "csap"
+  ],
+  "level": 1
+ },
+ {
+  "word": "karácsony",
+  "display": null,
+  "hints": [
+   "mák",
+   "hal",
+   "csúcs"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kecske",
+  "display": null,
+  "hints": [
+   "bak",
+   "sajt",
+   "szarv"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kenguru",
+  "display": null,
+  "hints": [
+   "zseb",
+   "rúg",
+   "láb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kenyér",
+  "display": null,
+  "hints": [
+   "bél",
+   "szel",
+   "rozs"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kesztyű",
+  "display": null,
+  "hints": [
+   "dob",
+   "öt",
+   "egy"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kifli",
+  "display": null,
+  "hints": [
+   "hold",
+   "ív",
+   "pék"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kolbász",
+  "display": null,
+  "hints": [
+   "bél",
+   "füst",
+   "töm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kosárlabda",
+  "display": "kosár(labda)",
+  "hints": [
+   "zsák",
+   "lép",
+   "ív"
+  ],
+  "level": 1
+ },
+ {
+  "word": "krokodil",
+  "display": null,
+  "hints": [
+   "könny",
+   "láp",
+   "les"
+  ],
+  "level": 1
+ },
+ {
+  "word": "krumpli",
+  "display": null,
+  "hints": [
+   "szem",
+   "föld",
+   "zsák"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kukorica",
+  "display": null,
+  "hints": [
+   "cső",
+   "haj",
+   "főtt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kulcs",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "fog",
+   "zseb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kutya",
+  "display": null,
+  "hints": [
+   "eb",
+   "nyom",
+   "szag"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kávé",
+  "display": null,
+  "hints": [
+   "bab",
+   "zacc",
+   "gép"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kés",
+  "display": null,
+  "hints": [
+   "él",
+   "nyél",
+   "fen"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kéz",
+  "display": null,
+  "hints": [
+   "öt",
+   "bal",
+   "nyújt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kígyó",
+  "display": null,
+  "hints": [
+   "nyelv",
+   "mar",
+   "bűn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kókusz",
+  "display": null,
+  "hints": [
+   "tej",
+   "szőr",
+   "rost"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kórház",
+  "display": null,
+  "hints": [
+   "ágy",
+   "seb",
+   "szül"
+  ],
+  "level": 1
+ },
+ {
+  "word": "könny",
+  "display": null,
+  "hints": [
+   "sós",
+   "gyász",
+   "fáj"
+  ],
+  "level": 1
+ },
+ {
+  "word": "könyök",
+  "display": null,
+  "hints": [
+   "hegy",
+   "hajt",
+   "lök"
+  ],
+  "level": 1
+ },
+ {
+  "word": "körte",
+  "display": null,
+  "hints": [
+   "fény",
+   "has",
+   "lé"
+  ],
+  "level": 1
+ },
+ {
+  "word": "köröm",
+  "display": null,
+  "hints": [
+   "lakk",
+   "vág",
+   "rág"
+  ],
+  "level": 1
+ },
+ {
+  "word": "leves",
+  "display": null,
+  "hints": [
+   "mély",
+   "gőz",
+   "csont"
+  ],
+  "level": 1
+ },
+ {
+  "word": "láb",
+  "display": null,
+  "hints": [
+   "lép",
+   "rúg",
+   "talp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "lámpa",
+  "display": null,
+  "hints": [
+   "ég",
+   "drót",
+   "moly"
+  ],
+  "level": 1
+ },
+ {
+  "word": "lángos",
+  "display": null,
+  "hints": [
+   "strand",
+   "sor",
+   "nyár"
+  ],
+  "level": 1
+ },
+ {
+  "word": "létra",
+  "display": null,
+  "hints": [
+   "fok",
+   "dől",
+   "ég"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ló",
+  "display": null,
+  "hints": [
+   "pej",
+   "mén",
+   "zab"
+  ],
+  "level": 1
+ },
+ {
+  "word": "macska",
+  "display": null,
+  "hints": [
+   "cic",
+   "les",
+   "nyal"
+  ],
+  "level": 1
+ },
+ {
+  "word": "majom",
+  "display": null,
+  "hints": [
+   "ág",
+   "ős",
+   "lóg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "medve",
+  "display": null,
+  "hints": [
+   "méz",
+   "tél",
+   "bocs"
+  ],
+  "level": 1
+ },
+ {
+  "word": "melltartó",
+  "display": null,
+  "hints": [
+   "csat",
+   "pánt",
+   "szám"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mentőautó",
+  "display": null,
+  "hints": [
+   "kék",
+   "vész",
+   "ágy"
+  ],
+  "level": 1
+ },
+ {
+  "word": "metró",
+  "display": null,
+  "hints": [
+   "föld",
+   "mély",
+   "sín"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mosógép",
+  "display": null,
+  "hints": [
+   "dob",
+   "por",
+   "hab"
+  ],
+  "level": 1
+ },
+ {
+  "word": "méh",
+  "display": null,
+  "hints": [
+   "kas",
+   "lép",
+   "raj"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mérleg",
+  "display": null,
+  "hints": [
+   "súly",
+   "jegy",
+   "tál"
+  ],
+  "level": 1
+ },
+ {
+  "word": "méz",
+  "display": null,
+  "hints": [
+   "kas",
+   "lép",
+   "raj"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mókus",
+  "display": null,
+  "hints": [
+   "makk",
+   "tél",
+   "rejt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "nadrág",
+  "display": null,
+  "hints": [
+   "szár",
+   "öv",
+   "slicc"
+  ],
+  "level": 1
+ },
+ {
+  "word": "nap",
+  "display": null,
+  "hints": [
+   "dél",
+   "kel",
+   "folt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "napraforgó",
+  "display": null,
+  "hints": [
+   "mag",
+   "fej",
+   "rét"
+  ],
+  "level": 1
+ },
+ {
+  "word": "narancs",
+  "display": null,
+  "hints": [
+   "cikk",
+   "prés",
+   "szín"
+  ],
+  "level": 1
+ },
+ {
+  "word": "nyak",
+  "display": null,
+  "hints": [
+   "sál",
+   "lánc",
+   "csont"
+  ],
+  "level": 1
+ },
+ {
+  "word": "nyakkendő",
+  "display": null,
+  "hints": [
+   "köt",
+   "csík",
+   "úr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "nyalóka",
+  "display": null,
+  "hints": [
+   "bot",
+   "csík",
+   "szív"
+  ],
+  "level": 1
+ },
+ {
+  "word": "nyelv",
+  "display": null,
+  "hints": [
+   "íz",
+   "ölt",
+   "szó"
+  ],
+  "level": 1
+ },
+ {
+  "word": "nyúl",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "kert",
+   "fut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "olló",
+  "display": null,
+  "hints": [
+   "két",
+   "rák",
+   "haj"
+  ],
+  "level": 1
+ },
+ {
+  "word": "oroszlán",
+  "display": null,
+  "hints": [
+   "úr",
+   "trón",
+   "bőg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "orr",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "hegy",
+   "nő"
+  ],
+  "level": 1
+ },
+ {
+  "word": "orvos",
+  "display": null,
+  "hints": [
+   "tű",
+   "kór",
+   "rend"
+  ],
+  "level": 1
+ },
+ {
+  "word": "palacsinta",
+  "display": null,
+  "hints": [
+   "dob",
+   "tölt",
+   "lap"
+  ],
+  "level": 1
+ },
+ {
+  "word": "panda",
+  "display": null,
+  "hints": [
+   "nád",
+   "folt",
+   "rág"
+  ],
+  "level": 1
+ },
+ {
+  "word": "papagáj",
+  "display": null,
+  "hints": [
+   "mond",
+   "váll",
+   "szó"
+  ],
+  "level": 1
+ },
+ {
+  "word": "paprika",
+  "display": null,
+  "hints": [
+   "por",
+   "tölt",
+   "fűz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "papucs",
+  "display": null,
+  "hints": [
+   "férj",
+   "strand",
+   "csap"
+  ],
+  "level": 1
+ },
+ {
+  "word": "paradicsom",
+  "display": null,
+  "hints": [
+   "lé",
+   "szósz",
+   "menny"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pelenka",
+  "display": null,
+  "hints": [
+   "far",
+   "szag",
+   "tép"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pezsgő",
+  "display": null,
+  "hints": [
+   "durr",
+   "gyöngy",
+   "nász"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pillangó",
+  "display": null,
+  "hints": [
+   "báb",
+   "por",
+   "rét"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pingpong",
+  "display": null,
+  "hints": [
+   "nyes",
+   "zöld",
+   "szett"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pingvin",
+  "display": null,
+  "hints": [
+   "frakk",
+   "dél",
+   "csőr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pizza",
+  "display": null,
+  "hints": [
+   "fa",
+   "szósz",
+   "lap"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pohár",
+  "display": null,
+  "hints": [
+   "talp",
+   "fél",
+   "tölt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "polip",
+  "display": null,
+  "hints": [
+   "nyolc",
+   "ész",
+   "tus"
+  ],
+  "level": 1
+ },
+ {
+  "word": "porszívó",
+  "display": null,
+  "hints": [
+   "zsák",
+   "cső",
+   "zúg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "párna",
+  "display": null,
+  "hints": [
+   "toll",
+   "harc",
+   "gyűr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "páva",
+  "display": null,
+  "hints": [
+   "szem",
+   "gőg",
+   "dísz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pék",
+  "display": null,
+  "hints": [
+   "kel",
+   "gyúr",
+   "szag"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pénztárca",
+  "display": null,
+  "hints": [
+   "zseb",
+   "bőr",
+   "lop"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pók",
+  "display": null,
+  "hints": [
+   "nyolc",
+   "fon",
+   "szál"
+  ],
+  "level": 1
+ },
+ {
+  "word": "póló",
+  "display": null,
+  "hints": [
+   "ujj",
+   "nyak",
+   "mez"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rendőr",
+  "display": null,
+  "hints": [
+   "kék",
+   "bűn",
+   "síp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "repülőgép",
+  "display": "repülő(gép)",
+  "hints": [
+   "szárny",
+   "száll",
+   "öv"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rák",
+  "display": null,
+  "hints": [
+   "hát",
+   "vért",
+   "főtt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "róka",
+  "display": null,
+  "hints": [
+   "tyúk",
+   "ól",
+   "csel"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rózsa",
+  "display": null,
+  "hints": [
+   "szúr",
+   "szív",
+   "csók"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sajt",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "szag",
+   "rég"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sakk",
+  "display": null,
+  "hints": [
+   "patt",
+   "sánc",
+   "ló"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sapka",
+  "display": null,
+  "hints": [
+   "bojt",
+   "fül",
+   "köt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "spagetti",
+  "display": null,
+  "hints": [
+   "szál",
+   "csók",
+   "szósz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "strucc",
+  "display": null,
+  "hints": [
+   "fej",
+   "föld",
+   "száll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szakáll",
+  "display": null,
+  "hints": [
+   "nyír",
+   "vén",
+   "szúr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szamár",
+  "display": null,
+  "hints": [
+   "zsák",
+   "dac",
+   "fül"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szappan",
+  "display": null,
+  "hints": [
+   "lúg",
+   "szag",
+   "tömb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szekrény",
+  "display": null,
+  "hints": [
+   "moly",
+   "polc",
+   "zár"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szelfi",
+  "display": null,
+  "hints": [
+   "bot",
+   "száj",
+   "szög"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szem",
+  "display": null,
+  "hints": [
+   "könny",
+   "vak",
+   "két"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szemüveg",
+  "display": null,
+  "hints": [
+   "orr",
+   "fül",
+   "tok"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szendvics",
+  "display": null,
+  "hints": [
+   "két",
+   "ken",
+   "út"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szerelem",
+  "display": null,
+  "hints": [
+   "nyíl",
+   "vak",
+   "frigy"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sziget",
+  "display": null,
+  "hints": [
+   "kincs",
+   "komp",
+   "rév"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szilveszter",
+  "display": null,
+  "hints": [
+   "durr",
+   "tíz",
+   "csók"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szivárvány",
+  "display": null,
+  "hints": [
+   "hét",
+   "üst",
+   "ív"
+  ],
+  "level": 1
+ },
+ {
+  "word": "száj",
+  "display": null,
+  "hints": [
+   "rúzs",
+   "csók",
+   "íny"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szék",
+  "display": null,
+  "hints": [
+   "hát",
+   "négy",
+   "trón"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szív",
+  "display": null,
+  "hints": [
+   "ver",
+   "ér",
+   "bal"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szúnyog",
+  "display": null,
+  "hints": [
+   "vér",
+   "láp",
+   "szív"
+  ],
+  "level": 1
+ },
+ {
+  "word": "születésnap",
+  "display": null,
+  "hints": [
+   "fúj",
+   "kor",
+   "vágy"
+  ],
+  "level": 1
+ },
+ {
+  "word": "szőlő",
+  "display": null,
+  "hints": [
+   "fürt",
+   "must",
+   "tő"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sál",
+  "display": null,
+  "hints": [
+   "köt",
+   "rojt",
+   "csík"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sárgarépa",
+  "display": "(sárga)répa",
+  "hints": [
+   "nyúl",
+   "szem",
+   "hó"
+  ],
+  "level": 1
+ },
+ {
+  "word": "só",
+  "display": null,
+  "hints": [
+   "kő",
+   "út",
+   "könny"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sör",
+  "display": null,
+  "hints": [
+   "hab",
+   "csap",
+   "pult"
+  ],
+  "level": 1
+ },
+ {
+  "word": "taxi",
+  "display": null,
+  "hints": [
+   "díj",
+   "int",
+   "éj"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tea",
+  "display": null,
+  "hints": [
+   "fű",
+   "öt",
+   "méz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tehén",
+  "display": null,
+  "hints": [
+   "tőgy",
+   "fej",
+   "bőg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tej",
+  "display": null,
+  "hints": [
+   "fej",
+   "tőgy",
+   "bőr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "teknős",
+  "display": null,
+  "hints": [
+   "vért",
+   "száz",
+   "nyúl"
+  ],
+  "level": 1
+ },
+ {
+  "word": "templom",
+  "display": null,
+  "hints": [
+   "hit",
+   "szent",
+   "nász"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tengeralattjáró",
+  "display": null,
+  "hints": [
+   "mély",
+   "cső",
+   "nyom"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tenisz",
+  "display": null,
+  "hints": [
+   "ász",
+   "szett",
+   "fű"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tetoválás",
+  "display": null,
+  "hints": [
+   "tű",
+   "tus",
+   "seb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "teve",
+  "display": null,
+  "hints": [
+   "köp",
+   "szomj",
+   "víz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tigris",
+  "display": null,
+  "hints": [
+   "csík",
+   "rőt",
+   "les"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tojás",
+  "display": null,
+  "hints": [
+   "fest",
+   "tyúk",
+   "lágy"
+  ],
+  "level": 1
+ },
+ {
+  "word": "torta",
+  "display": null,
+  "hints": [
+   "fúj",
+   "máz",
+   "lap"
+  ],
+  "level": 1
+ },
+ {
+  "word": "traktor",
+  "display": null,
+  "hints": [
+   "szánt",
+   "vet",
+   "sár"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tyúk",
+  "display": null,
+  "hints": [
+   "ül",
+   "ól",
+   "szem"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tányér",
+  "display": null,
+  "hints": [
+   "mély",
+   "mos",
+   "tört"
+  ],
+  "level": 1
+ },
+ {
+  "word": "térd",
+  "display": null,
+  "hints": [
+   "hajt",
+   "seb",
+   "rúg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tészta",
+  "display": null,
+  "hints": [
+   "gyúr",
+   "kel",
+   "nyújt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "törölköző",
+  "display": null,
+  "hints": [
+   "strand",
+   "haj",
+   "szív"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tüdő",
+  "display": null,
+  "hints": [
+   "két",
+   "füst",
+   "fúj"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tükör",
+  "display": null,
+  "hints": [
+   "hét",
+   "tör",
+   "mond"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tűzijáték",
+  "display": null,
+  "hints": [
+   "por",
+   "gyújt",
+   "durr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tűzoltó",
+  "display": null,
+  "hints": [
+   "cső",
+   "füst",
+   "hős"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tűzoltóautó",
+  "display": null,
+  "hints": [
+   "cső",
+   "víz",
+   "füst"
+  ],
+  "level": 1
+ },
+ {
+  "word": "uborka",
+  "display": null,
+  "hints": [
+   "hűs",
+   "víz",
+   "sós"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ujj",
+  "display": null,
+  "hints": [
+   "tíz",
+   "nyom",
+   "szám"
+  ],
+  "level": 1
+ },
+ {
+  "word": "vaj",
+  "display": null,
+  "hints": [
+   "ken",
+   "hűt",
+   "lágy"
+  ],
+  "level": 1
+ },
+ {
+  "word": "vicc",
+  "display": null,
+  "hints": [
+   "vég",
+   "skót",
+   "ül"
+  ],
+  "level": 1
+ },
+ {
+  "word": "villa",
+  "display": null,
+  "hints": [
+   "fog",
+   "szúr",
+   "ház"
+  ],
+  "level": 1
+ },
+ {
+  "word": "villamos",
+  "display": null,
+  "hints": [
+   "sín",
+   "hat",
+   "drót"
+  ],
+  "level": 1
+ },
+ {
+  "word": "villám",
+  "display": null,
+  "hints": [
+   "csap",
+   "menny",
+   "rúd"
+  ],
+  "level": 1
+ },
+ {
+  "word": "vonat",
+  "display": null,
+  "hints": [
+   "sín",
+   "füst",
+   "gőz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "vulkán",
+  "display": null,
+  "hints": [
+   "tör",
+   "kúp",
+   "kén"
+  ],
+  "level": 1
+ },
+ {
+  "word": "vár",
+  "display": null,
+  "hints": [
+   "őr",
+   "rom",
+   "híd"
+  ],
+  "level": 1
+ },
+ {
+  "word": "vásárlás",
+  "display": null,
+  "hints": [
+   "blokk",
+   "sor",
+   "pult"
+  ],
+  "level": 1
+ },
+ {
+  "word": "vécé",
+  "display": null,
+  "hints": [
+   "húz",
+   "kell",
+   "lyuk"
+  ],
+  "level": 1
+ },
+ {
+  "word": "víz",
+  "display": null,
+  "hints": [
+   "csap",
+   "kút",
+   "szomj"
+  ],
+  "level": 1
+ },
+ {
+  "word": "víziló",
+  "display": null,
+  "hints": [
+   "száj",
+   "súly",
+   "fog"
+  ],
+  "level": 1
+ },
+ {
+  "word": "wifi",
+  "display": null,
+  "hints": [
+   "jel",
+   "kód",
+   "csík"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zebra",
+  "display": null,
+  "hints": [
+   "út",
+   "gnú",
+   "sáv"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zene",
+  "display": null,
+  "hints": [
+   "dúr",
+   "moll",
+   "kulcs"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zokni",
+  "display": null,
+  "hints": [
+   "pár",
+   "lyuk",
+   "szag"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zseb",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "kés",
+   "lop"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zseblámpa",
+  "display": null,
+  "hints": [
+   "kúp",
+   "gomb",
+   "kéz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zsiráf",
+  "display": null,
+  "hints": [
+   "lomb",
+   "csúcs",
+   "folt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zuhany",
+  "display": null,
+  "hints": [
+   "fej",
+   "cső",
+   "csepp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ágy",
+  "display": null,
+  "hints": [
+   "éj",
+   "fej",
+   "két"
+  ],
+  "level": 1
+ },
+ {
+  "word": "óra",
+  "display": null,
+  "hints": [
+   "perc",
+   "hány",
+   "kar"
+  ],
+  "level": 1
+ },
+ {
+  "word": "úszás",
+  "display": null,
+  "hints": [
+   "gyors",
+   "mell",
+   "hát"
+  ],
+  "level": 1
+ },
+ {
+  "word": "adó",
+  "display": null,
+  "hints": [
+   "vall",
+   "sáv",
+   "vám"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ajak",
+  "display": null,
+  "hints": [
+   "rúzs",
+   "csók",
+   "rés"
+  ],
+  "level": 2
+ },
+ {
+  "word": "alkalmazás",
+  "display": null,
+  "hints": [
+   "bolt",
+   "gomb",
+   "tölt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ananász",
+  "display": null,
+  "hints": [
+   "csúcs",
+   "szúr",
+   "nyelv"
+  ],
+  "level": 2
+ },
+ {
+  "word": "arc",
+  "display": null,
+  "hints": [
+   "pír",
+   "ránc",
+   "kép"
+  ],
+  "level": 2
+ },
+ {
+  "word": "autóverseny",
+  "display": null,
+  "hints": [
+   "box",
+   "rajt",
+   "kör"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bab",
+  "display": null,
+  "hints": [
+   "szél",
+   "tok",
+   "pötty"
+  ],
+  "level": 2
+ },
+ {
+  "word": "balta",
+  "display": null,
+  "hints": [
+   "nyél",
+   "él",
+   "tönk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "barack",
+  "display": null,
+  "hints": [
+   "szőr",
+   "szesz",
+   "fej"
+  ],
+  "level": 2
+ },
+ {
+  "word": "biliárd",
+  "display": null,
+  "hints": [
+   "nyolc",
+   "zöld",
+   "csík"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bizonyítvány",
+  "display": null,
+  "hints": [
+   "vég",
+   "nyár",
+   "szül"
+  ],
+  "level": 2
+ },
+ {
+  "word": "blog",
+  "display": null,
+  "hints": [
+   "poszt",
+   "web",
+   "nap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "boka",
+  "display": null,
+  "hints": [
+   "lánc",
+   "ín",
+   "csont"
+  ],
+  "level": 2
+ },
+ {
+  "word": "boldogság",
+  "display": null,
+  "hints": [
+   "kék",
+   "menny",
+   "tánc"
+  ],
+  "level": 2
+ },
+ {
+  "word": "borotva",
+  "display": null,
+  "hints": [
+   "él",
+   "hab",
+   "seb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "borravaló",
+  "display": null,
+  "hints": [
+   "tíz",
+   "pult",
+   "zseb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bors",
+  "display": null,
+  "hints": [
+   "szem",
+   "orr",
+   "tört"
+  ],
+  "level": 2
+ },
+ {
+  "word": "borsó",
+  "display": null,
+  "hints": [
+   "tok",
+   "ágy",
+   "fejt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "buli",
+  "display": null,
+  "hints": [
+   "fröccs",
+   "fej",
+   "fény"
+  ],
+  "level": 2
+ },
+ {
+  "word": "béke",
+  "display": null,
+  "hints": [
+   "ág",
+   "kéz",
+   "jel"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bélyeg",
+  "display": null,
+  "hints": [
+   "nyál",
+   "gyűjt",
+   "fog"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bögre",
+  "display": null,
+  "hints": [
+   "fül",
+   "gőz",
+   "korty"
+  ],
+  "level": 2
+ },
+ {
+  "word": "búza",
+  "display": null,
+  "hints": [
+   "szem",
+   "rozs",
+   "mag"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bűvésztrükk",
+  "display": null,
+  "hints": [
+   "nyúl",
+   "ujj",
+   "sál"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cirkusz",
+  "display": null,
+  "hints": [
+   "rács",
+   "kard",
+   "orr"
+  ],
+  "level": 2
+ },
+ {
+  "word": "csap",
+  "display": null,
+  "hints": [
+   "cső",
+   "csöpp",
+   "sör"
+  ],
+  "level": 2
+ },
+ {
+  "word": "csónak",
+  "display": null,
+  "hints": [
+   "ring",
+   "lék",
+   "stég"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cukorka",
+  "display": null,
+  "hints": [
+   "fog",
+   "szív",
+   "csepp"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cumi",
+  "display": null,
+  "hints": [
+   "szív",
+   "sír",
+   "csend"
+  ],
+  "level": 2
+ },
+ {
+  "word": "darts",
+  "display": null,
+  "hints": [
+   "nyíl",
+   "húsz",
+   "pub"
+  ],
+  "level": 2
+ },
+ {
+  "word": "darázs",
+  "display": null,
+  "hints": [
+   "szúr",
+   "must",
+   "sör"
+  ],
+  "level": 2
+ },
+ {
+  "word": "divatbemutató",
+  "display": null,
+  "hints": [
+   "lép",
+   "fény",
+   "szab"
+  ],
+  "level": 2
+ },
+ {
+  "word": "döntetlen",
+  "display": null,
+  "hints": [
+   "iksz",
+   "patt",
+   "fél"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ecet",
+  "display": null,
+  "hints": [
+   "sav",
+   "bor",
+   "pác"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ecset",
+  "display": null,
+  "hints": [
+   "szőr",
+   "nyél",
+   "víz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "eljegyzés",
+  "display": null,
+  "hints": [
+   "térd",
+   "ujj",
+   "kő"
+  ],
+  "level": 2
+ },
+ {
+  "word": "esküvő",
+  "display": null,
+  "hints": [
+   "frigy",
+   "frakk",
+   "rizs"
+  ],
+  "level": 2
+ },
+ {
+  "word": "farmer",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "rojt",
+   "tyúk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "farsang",
+  "display": null,
+  "hints": [
+   "űz",
+   "fánk",
+   "báb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fenyő",
+  "display": null,
+  "hints": [
+   "tű",
+   "szúr",
+   "dísz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "festés",
+  "display": null,
+  "hints": [
+   "mű",
+   "táj",
+   "fal"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fizetés",
+  "display": null,
+  "hints": [
+   "hó",
+   "vég",
+   "bank"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fogkrém",
+  "display": null,
+  "hints": [
+   "nyom",
+   "csík",
+   "hűs"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fogócska",
+  "display": null,
+  "hints": [
+   "üt",
+   "ház",
+   "csel"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fotel",
+  "display": null,
+  "hints": [
+   "kar",
+   "egy",
+   "dől"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fotózás",
+  "display": null,
+  "hints": [
+   "zár",
+   "szög",
+   "fény"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fésű",
+  "display": null,
+  "hints": [
+   "fog",
+   "zseb",
+   "kóc"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fóka",
+  "display": null,
+  "hints": [
+   "jég",
+   "zsír",
+   "part"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fúró",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "fej",
+   "zúg"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fürdőkád",
+  "display": null,
+  "hints": [
+   "hab",
+   "lyuk",
+   "ül"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fűnyíró",
+  "display": null,
+  "hints": [
+   "zúg",
+   "gyep",
+   "kés"
+  ],
+  "level": 2
+ },
+ {
+  "word": "galamb",
+  "display": null,
+  "hints": [
+   "tér",
+   "búg",
+   "hír"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gesztenye",
+  "display": null,
+  "hints": [
+   "sült",
+   "ősz",
+   "tok"
+  ],
+  "level": 2
+ },
+ {
+  "word": "graffiti",
+  "display": null,
+  "hints": [
+   "spré",
+   "híd",
+   "éj"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gulyás",
+  "display": "gulyás(leves)",
+  "hints": [
+   "üst",
+   "tűz",
+   "nyáj"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gyilkosság",
+  "display": null,
+  "hints": [
+   "tett",
+   "ok",
+   "nyom"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gyomor",
+  "display": null,
+  "hints": [
+   "sav",
+   "ront",
+   "ég"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gyík",
+  "display": null,
+  "hints": [
+   "nő",
+   "rés",
+   "fark"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gól",
+  "display": null,
+  "hints": [
+   "les",
+   "fej",
+   "szög"
+  ],
+  "level": 2
+ },
+ {
+  "word": "görögdinnye",
+  "display": null,
+  "hints": [
+   "mag",
+   "köp",
+   "csík"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hajszárító",
+  "display": "(haj)szárító",
+  "hints": [
+   "fúj",
+   "zúg",
+   "drót"
+  ],
+  "level": 2
+ },
+ {
+  "word": "harisnya",
+  "display": null,
+  "hints": [
+   "szem",
+   "fut",
+   "comb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hattyú",
+  "display": null,
+  "hints": [
+   "rút",
+   "dal",
+   "pár"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hegymászás",
+  "display": null,
+  "hints": [
+   "szög",
+   "fal",
+   "jég"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hernyó",
+  "display": null,
+  "hints": [
+   "báb",
+   "sző",
+   "nő"
+  ],
+  "level": 2
+ },
+ {
+  "word": "himnusz",
+  "display": null,
+  "hints": [
+   "áll",
+   "meccs",
+   "áld"
+  ],
+  "level": 2
+ },
+ {
+  "word": "homlok",
+  "display": null,
+  "hints": [
+   "ránc",
+   "láz",
+   "csók"
+  ],
+  "level": 2
+ },
+ {
+  "word": "homok",
+  "display": null,
+  "hints": [
+   "vár",
+   "szem",
+   "szél"
+  ],
+  "level": 2
+ },
+ {
+  "word": "horror",
+  "display": null,
+  "hints": [
+   "frász",
+   "zug",
+   "lánc"
+  ],
+  "level": 2
+ },
+ {
+  "word": "háló",
+  "display": null,
+  "hints": [
+   "pók",
+   "szem",
+   "csap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hátizsák",
+  "display": null,
+  "hints": [
+   "pánt",
+   "váll",
+   "zseb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hétvége",
+  "display": null,
+  "hints": [
+   "két",
+   "ágy",
+   "rest"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hód",
+  "display": null,
+  "hints": [
+   "gát",
+   "rág",
+   "vár"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hópehely",
+  "display": null,
+  "hints": [
+   "hat",
+   "száll",
+   "nyelv"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hóvirág",
+  "display": null,
+  "hints": [
+   "tél",
+   "lóg",
+   "fagy"
+  ],
+  "level": 2
+ },
+ {
+  "word": "húsleves",
+  "display": null,
+  "hints": [
+   "tyúk",
+   "csont",
+   "szem"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hőmérő",
+  "display": null,
+  "hints": [
+   "fok",
+   "láz",
+   "száj"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hűtőszekrény",
+  "display": "hűtő(szekrény)",
+  "hints": [
+   "zúg",
+   "fény",
+   "polc"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ing",
+  "display": null,
+  "hints": [
+   "gomb",
+   "ujj",
+   "nyak"
+  ],
+  "level": 2
+ },
+ {
+  "word": "internet",
+  "display": null,
+  "hints": [
+   "web",
+   "drót",
+   "lap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "jelszó",
+  "display": null,
+  "hints": [
+   "kulcs",
+   "nyolc",
+   "zár"
+  ],
+  "level": 2
+ },
+ {
+  "word": "jégkorong",
+  "display": null,
+  "hints": [
+   "bot",
+   "kék",
+   "fog"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kagyló",
+  "display": null,
+  "hints": [
+   "gyöngy",
+   "zúg",
+   "fül"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kakaó",
+  "display": null,
+  "hints": [
+   "bab",
+   "bőr",
+   "por"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kakukk",
+  "display": null,
+  "hints": [
+   "más",
+   "csal",
+   "szól"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kamion",
+  "display": null,
+  "hints": [
+   "rak",
+   "súly",
+   "kürt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kaméleon",
+  "display": null,
+  "hints": [
+   "nyelv",
+   "szem",
+   "ág"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kandalló",
+  "display": null,
+  "hints": [
+   "rács",
+   "szén",
+   "füst"
+  ],
+  "level": 2
+ },
+ {
+  "word": "karaoke",
+  "display": null,
+  "hints": [
+   "bár",
+   "fals",
+   "est"
+  ],
+  "level": 2
+ },
+ {
+  "word": "karfiol",
+  "display": null,
+  "hints": [
+   "agy",
+   "sajt",
+   "gömb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kastély",
+  "display": null,
+  "hints": [
+   "gróf",
+   "bál",
+   "park"
+  ],
+  "level": 2
+ },
+ {
+  "word": "katicabogár",
+  "display": null,
+  "hints": [
+   "hét",
+   "ujj",
+   "lomb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "keksz",
+  "display": null,
+  "hints": [
+   "márt",
+   "tej",
+   "por"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kirakós",
+  "display": null,
+  "hints": [
+   "szél",
+   "fül",
+   "kék"
+  ],
+  "level": 2
+ },
+ {
+  "word": "koktél",
+  "display": null,
+  "hints": [
+   "ráz",
+   "szál",
+   "rum"
+  ],
+  "level": 2
+ },
+ {
+  "word": "koncert",
+  "display": null,
+  "hints": [
+   "jegy",
+   "fül",
+   "telt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "koponya",
+  "display": null,
+  "hints": [
+   "váz",
+   "rém",
+   "lyuk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kormány",
+  "display": null,
+  "hints": [
+   "pad",
+   "rend",
+   "fej"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kos",
+  "display": null,
+  "hints": [
+   "döf",
+   "jegy",
+   "hím"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kosár",
+  "display": null,
+  "hints": [
+   "fon",
+   "fül",
+   "szed"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kullancs",
+  "display": null,
+  "hints": [
+   "fej",
+   "kór",
+   "szív"
+  ],
+  "level": 2
+ },
+ {
+  "word": "káposzta",
+  "display": null,
+  "hints": [
+   "tölt",
+   "fej",
+   "gömb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kéményseprő",
+  "display": null,
+  "hints": [
+   "gomb",
+   "szén",
+   "füst"
+  ],
+  "level": 2
+ },
+ {
+  "word": "képregény",
+  "display": null,
+  "hints": [
+   "bumm",
+   "sor",
+   "hős"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kézilabda",
+  "display": "kézi(labda)",
+  "hints": [
+   "hét",
+   "fal",
+   "kör"
+  ],
+  "level": 2
+ },
+ {
+  "word": "köd",
+  "display": null,
+  "hints": [
+   "tej",
+   "vak",
+   "kürt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kölcsön",
+  "display": null,
+  "hints": [
+   "tart",
+   "szó",
+   "jár"
+  ],
+  "level": 2
+ },
+ {
+  "word": "köldök",
+  "display": null,
+  "hints": [
+   "gomb",
+   "lyuk",
+   "szösz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "költözés",
+  "display": null,
+  "hints": [
+   "kulcs",
+   "cím",
+   "lift"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kötél",
+  "display": null,
+  "hints": [
+   "szál",
+   "mász",
+   "tánc"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kötélhúzás",
+  "display": null,
+  "hints": [
+   "jel",
+   "sár",
+   "ránt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "követő",
+  "display": null,
+  "hints": [
+   "szám",
+   "nyáj",
+   "sztár"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kút",
+  "display": null,
+  "hints": [
+   "gém",
+   "lánc",
+   "pénz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lakat",
+  "display": null,
+  "hints": [
+   "híd",
+   "száj",
+   "kód"
+  ],
+  "level": 2
+ },
+ {
+  "word": "legénybúcsú",
+  "display": null,
+  "hints": [
+   "nász",
+   "jel",
+   "srác"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lekvár",
+  "display": null,
+  "hints": [
+   "íz",
+   "dunszt",
+   "fánk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lencse",
+  "display": null,
+  "hints": [
+   "pénz",
+   "szem",
+   "fény"
+  ],
+  "level": 2
+ },
+ {
+  "word": "levendula",
+  "display": null,
+  "hints": [
+   "moly",
+   "zsák",
+   "sor"
+  ],
+  "level": 2
+ },
+ {
+  "word": "liba",
+  "display": null,
+  "hints": [
+   "lúd",
+   "máj",
+   "töm"
+  ],
+  "level": 2
+ },
+ {
+  "word": "limonádé",
+  "display": null,
+  "hints": [
+   "prés",
+   "sav",
+   "szál"
+  ],
+  "level": 2
+ },
+ {
+  "word": "liszt",
+  "display": null,
+  "hints": [
+   "por",
+   "szem",
+   "zsák"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lopás",
+  "display": null,
+  "hints": [
+   "zseb",
+   "ujj",
+   "zsák"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lottó",
+  "display": null,
+  "hints": [
+   "tipp",
+   "húz",
+   "gömb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lovaglás",
+  "display": null,
+  "hints": [
+   "zab",
+   "pej",
+   "ül"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lájk",
+  "display": null,
+  "hints": [
+   "ujj",
+   "kék",
+   "szív"
+  ],
+  "level": 2
+ },
+ {
+  "word": "láma",
+  "display": null,
+  "hints": [
+   "köp",
+   "pap",
+   "hegy"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lánc",
+  "display": null,
+  "hints": [
+   "szem",
+   "rab",
+   "nyak"
+  ],
+  "level": 2
+ },
+ {
+  "word": "légy",
+  "display": null,
+  "hints": [
+   "csap",
+   "szem",
+   "dög"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lóhere",
+  "display": null,
+  "hints": [
+   "négy",
+   "méh",
+   "rét"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mandarin",
+  "display": null,
+  "hints": [
+   "tél",
+   "zsák",
+   "kéz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "maraton",
+  "display": null,
+  "hints": [
+   "fal",
+   "táv",
+   "hír"
+  ],
+  "level": 2
+ },
+ {
+  "word": "matek",
+  "display": null,
+  "hints": [
+   "gyök",
+   "tört",
+   "pí"
+  ],
+  "level": 2
+ },
+ {
+  "word": "medúza",
+  "display": null,
+  "hints": [
+   "ég",
+   "agy",
+   "sós"
+  ],
+  "level": 2
+ },
+ {
+  "word": "meglepetés",
+  "display": null,
+  "hints": [
+   "jé",
+   "hopp",
+   "szem"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mese",
+  "display": null,
+  "hints": [
+   "hét",
+   "volt",
+   "hol"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mikró",
+  "display": null,
+  "hints": [
+   "fém",
+   "kör",
+   "cseng"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mogyoró",
+  "display": null,
+  "hints": [
+   "szem",
+   "makk",
+   "sós"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mustár",
+  "display": null,
+  "hints": [
+   "mag",
+   "orr",
+   "könny"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mák",
+  "display": null,
+  "hints": [
+   "tok",
+   "szem",
+   "pék"
+  ],
+  "level": 2
+ },
+ {
+  "word": "málna",
+  "display": null,
+  "hints": [
+   "szörp",
+   "szúr",
+   "ág"
+  ],
+  "level": 2
+ },
+ {
+  "word": "nevetés",
+  "display": null,
+  "hints": [
+   "has",
+   "könny",
+   "fog"
+  ],
+  "level": 2
+ },
+ {
+  "word": "nyaklánc",
+  "display": null,
+  "hints": [
+   "gyöngy",
+   "csat",
+   "szív"
+  ],
+  "level": 2
+ },
+ {
+  "word": "nyaralás",
+  "display": null,
+  "hints": [
+   "krém",
+   "fröccs",
+   "part"
+  ],
+  "level": 2
+ },
+ {
+  "word": "nyugdíj",
+  "display": null,
+  "hints": [
+   "kor",
+   "vén",
+   "kert"
+  ],
+  "level": 2
+ },
+ {
+  "word": "nászút",
+  "display": null,
+  "hints": [
+   "méz",
+   "hét",
+   "strand"
+  ],
+  "level": 2
+ },
+ {
+  "word": "névnap",
+  "display": null,
+  "hints": [
+   "szent",
+   "bor",
+   "lap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "olaj",
+  "display": null,
+  "hints": [
+   "prés",
+   "mag",
+   "kút"
+  ],
+  "level": 2
+ },
+ {
+  "word": "olajbogyó",
+  "display": null,
+  "hints": [
+   "mag",
+   "sós",
+   "pác"
+  ],
+  "level": 2
+ },
+ {
+  "word": "olimpia",
+  "display": null,
+  "hints": [
+   "láng",
+   "négy",
+   "öt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "olvasás",
+  "display": null,
+  "hints": [
+   "sor",
+   "polc",
+   "ágy"
+  ],
+  "level": 2
+ },
+ {
+  "word": "orrszarvú",
+  "display": null,
+  "hints": [
+   "vért",
+   "bőr",
+   "ront"
+  ],
+  "level": 2
+ },
+ {
+  "word": "paplan",
+  "display": null,
+  "hints": [
+   "toll",
+   "tél",
+   "ráz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "papír",
+  "display": null,
+  "hints": [
+   "fa",
+   "gyűr",
+   "hajt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "patkány",
+  "display": null,
+  "hints": [
+   "kór",
+   "szenny",
+   "cső"
+  ],
+  "level": 2
+ },
+ {
+  "word": "perec",
+  "display": null,
+  "hints": [
+   "sör",
+   "köt",
+   "lúg"
+  ],
+  "level": 2
+ },
+ {
+  "word": "piac",
+  "display": null,
+  "hints": [
+   "sor",
+   "pult",
+   "mér"
+  ],
+  "level": 2
+ },
+ {
+  "word": "piknik",
+  "display": null,
+  "hints": [
+   "pléd",
+   "rét",
+   "kas"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pince",
+  "display": null,
+  "hints": [
+   "bor",
+   "nyirk",
+   "lom"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pirítós",
+  "display": null,
+  "hints": [
+   "gép",
+   "hopp",
+   "szén"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pizsama",
+  "display": null,
+  "hints": [
+   "csík",
+   "gomb",
+   "kel"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pogácsa",
+  "display": null,
+  "hints": [
+   "rács",
+   "út",
+   "sör"
+  ],
+  "level": 2
+ },
+ {
+  "word": "polc",
+  "display": null,
+  "hints": [
+   "por",
+   "sor",
+   "fúr"
+  ],
+  "level": 2
+ },
+ {
+  "word": "postás",
+  "display": null,
+  "hints": [
+   "cím",
+   "hír",
+   "pénz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pulóver",
+  "display": null,
+  "hints": [
+   "köt",
+   "szúr",
+   "fon"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pálinka",
+  "display": null,
+  "hints": [
+   "szesz",
+   "főz",
+   "fok"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pékség",
+  "display": null,
+  "hints": [
+   "szag",
+   "kel",
+   "pult"
+  ],
+  "level": 2
+ },
+ {
+  "word": "póker",
+  "display": null,
+  "hints": [
+   "blöff",
+   "flöss",
+   "sor"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pörkölt",
+  "display": null,
+  "hints": [
+   "szaft",
+   "márt",
+   "bor"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rablás",
+  "display": null,
+  "hints": [
+   "maszk",
+   "bank",
+   "túsz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "radír",
+  "display": null,
+  "hints": [
+   "nyom",
+   "folt",
+   "szösz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ragasztó",
+  "display": null,
+  "hints": [
+   "stift",
+   "ujj",
+   "köt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ragtapasz",
+  "display": null,
+  "hints": [
+   "seb",
+   "ujj",
+   "tép"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rajzfilm",
+  "display": null,
+  "hints": [
+   "hang",
+   "nyúl",
+   "est"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rajzolás",
+  "display": null,
+  "hints": [
+   "szén",
+   "ív",
+   "tus"
+  ],
+  "level": 2
+ },
+ {
+  "word": "reklám",
+  "display": null,
+  "hints": [
+   "spot",
+   "dal",
+   "fal"
+  ],
+  "level": 2
+ },
+ {
+  "word": "retek",
+  "display": null,
+  "hints": [
+   "vaj",
+   "kosz",
+   "gömb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rizs",
+  "display": null,
+  "hints": [
+   "víz",
+   "szem",
+   "tej"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ruha",
+  "display": null,
+  "hints": [
+   "varr",
+   "szab",
+   "bál"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rántotta",
+  "display": null,
+  "hints": [
+   "tört",
+   "vaj",
+   "lágy"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rétes",
+  "display": null,
+  "hints": [
+   "nyújt",
+   "lap",
+   "hossz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "röplabda",
+  "display": "röp(labda)",
+  "hints": [
+   "sánc",
+   "nyit",
+   "hat"
+  ],
+  "level": 2
+ },
+ {
+  "word": "saláta",
+  "display": null,
+  "hints": [
+   "fej",
+   "nyúl",
+   "tál"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sampon",
+  "display": null,
+  "hints": [
+   "csíp",
+   "szem",
+   "zsír"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sas",
+  "display": null,
+  "hints": [
+   "szirt",
+   "les",
+   "fönn"
+  ],
+  "level": 2
+ },
+ {
+  "word": "seprű",
+  "display": null,
+  "hints": [
+   "nyél",
+   "száll",
+   "szál"
+  ],
+  "level": 2
+ },
+ {
+  "word": "skorpió",
+  "display": null,
+  "hints": [
+   "ív",
+   "jegy",
+   "szúr"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sonka",
+  "display": null,
+  "hints": [
+   "comb",
+   "füst",
+   "csont"
+  ],
+  "level": 2
+ },
+ {
+  "word": "spenót",
+  "display": null,
+  "hints": [
+   "vas",
+   "pép",
+   "kar"
+  ],
+  "level": 2
+ },
+ {
+  "word": "stressz",
+  "display": null,
+  "hints": [
+   "haj",
+   "rág",
+   "szív"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szalonna",
+  "display": null,
+  "hints": [
+   "nyárs",
+   "tűz",
+   "bőr"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szalámi",
+  "display": null,
+  "hints": [
+   "szel",
+   "rúd",
+   "tél"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szarvas",
+  "display": null,
+  "hints": [
+   "bőg",
+   "gím",
+   "ősz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szemöldök",
+  "display": null,
+  "hints": [
+   "ív",
+   "szőr",
+   "húz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szilva",
+  "display": null,
+  "hints": [
+   "szesz",
+   "íz",
+   "ősz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szoknya",
+  "display": null,
+  "hints": [
+   "skót",
+   "rak",
+   "szél"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szán",
+  "display": null,
+  "hints": [
+   "rén",
+   "talp",
+   "cseng"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szél",
+  "display": null,
+  "hints": [
+   "zúg",
+   "lég",
+   "ősz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szóda",
+  "display": null,
+  "hints": [
+   "gáz",
+   "spricc",
+   "fröccs"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szög",
+  "display": null,
+  "hints": [
+   "fej",
+   "fok",
+   "hegy"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szörf",
+  "display": null,
+  "hints": [
+   "hab",
+   "csúcs",
+   "lap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szüret",
+  "display": null,
+  "hints": [
+   "prés",
+   "must",
+   "kád"
+  ],
+  "level": 2
+ },
+ {
+  "word": "szőnyeg",
+  "display": null,
+  "hints": [
+   "rojt",
+   "por",
+   "száll"
+  ],
+  "level": 2
+ },
+ {
+  "word": "síelés",
+  "display": null,
+  "hints": [
+   "bot",
+   "lift",
+   "léc"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sírás",
+  "display": null,
+  "hints": [
+   "orr",
+   "szem",
+   "jaj"
+  ],
+  "level": 2
+ },
+ {
+  "word": "súlyemelés",
+  "display": null,
+  "hints": [
+   "rúd",
+   "lök",
+   "szak"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sündisznó",
+  "display": null,
+  "hints": [
+   "szúr",
+   "gömb",
+   "kert"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sütő",
+  "display": null,
+  "hints": [
+   "rács",
+   "fok",
+   "gáz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "talp",
+  "display": null,
+  "hints": [
+   "lúd",
+   "nyom",
+   "sík"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tejföl",
+  "display": null,
+  "hints": [
+   "sav",
+   "hab",
+   "vaj"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tejszín",
+  "display": null,
+  "hints": [
+   "hab",
+   "ver",
+   "zsír"
+  ],
+  "level": 2
+ },
+ {
+  "word": "temetés",
+  "display": null,
+  "hints": [
+   "tor",
+   "rög",
+   "ás"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tenyér",
+  "display": null,
+  "hints": [
+   "jós",
+   "csap",
+   "nyom"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tesi",
+  "display": null,
+  "hints": [
+   "bak",
+   "mász",
+   "zsák"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tulipán",
+  "display": null,
+  "hints": [
+   "szár",
+   "dísz",
+   "tő"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tánc",
+  "display": null,
+  "hints": [
+   "lejt",
+   "rop",
+   "bál"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tök",
+  "display": null,
+  "hints": [
+   "mag",
+   "mécs",
+   "ősz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "törvény",
+  "display": null,
+  "hints": [
+   "cikk",
+   "pont",
+   "voks"
+  ],
+  "level": 2
+ },
+ {
+  "word": "túró",
+  "display": null,
+  "hints": [
+   "rög",
+   "zsák",
+   "prés"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tűzhely",
+  "display": null,
+  "hints": [
+   "láng",
+   "gáz",
+   "gomb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vaddisznó",
+  "display": null,
+  "hints": [
+   "kan",
+   "túr",
+   "makk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vadászat",
+  "display": null,
+  "hints": [
+   "les",
+   "nyom",
+   "szarv"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vakond",
+  "display": null,
+  "hints": [
+   "túr",
+   "domb",
+   "gyep"
+  ],
+  "level": 2
+ },
+ {
+  "word": "varrás",
+  "display": null,
+  "hints": [
+   "szeg",
+   "szab",
+   "mér"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vasaló",
+  "display": null,
+  "hints": [
+   "gőz",
+   "ránc",
+   "ég"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vers",
+  "display": null,
+  "hints": [
+   "rím",
+   "láb",
+   "szak"
+  ],
+  "level": 2
+ },
+ {
+  "word": "veréb",
+  "display": null,
+  "hints": [
+   "csip",
+   "tél",
+   "por"
+  ],
+  "level": 2
+ },
+ {
+  "word": "videojáték",
+  "display": null,
+  "hints": [
+   "szint",
+   "ment",
+   "hős"
+  ],
+  "level": 2
+ },
+ {
+  "word": "villanykörte",
+  "display": null,
+  "hints": [
+   "ég",
+   "szál",
+   "watt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "világítótorony",
+  "display": null,
+  "hints": [
+   "őr",
+   "szirt",
+   "köd"
+  ],
+  "level": 2
+ },
+ {
+  "word": "virsli",
+  "display": null,
+  "hints": [
+   "pár",
+   "bél",
+   "gőz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vitorlázás",
+  "display": null,
+  "hints": [
+   "far",
+   "orr",
+   "kék"
+  ],
+  "level": 2
+ },
+ {
+  "word": "váll",
+  "display": null,
+  "hints": [
+   "lap",
+   "zsák",
+   "sír"
+  ],
+  "level": 2
+ },
+ {
+  "word": "váza",
+  "display": null,
+  "hints": [
+   "szár",
+   "tör",
+   "nyak"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vízesés",
+  "display": null,
+  "hints": [
+   "zúg",
+   "hab",
+   "szirt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vízilabda",
+  "display": null,
+  "hints": [
+   "fül",
+   "hét",
+   "mély"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vödör",
+  "display": null,
+  "hints": [
+   "kút",
+   "lyuk",
+   "rúg"
+  ],
+  "level": 2
+ },
+ {
+  "word": "zenekar",
+  "display": null,
+  "hints": [
+   "pult",
+   "dob",
+   "kürt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "zsebpénz",
+  "display": null,
+  "hints": [
+   "hét",
+   "kér",
+   "rág"
+  ],
+  "level": 2
+ },
+ {
+  "word": "zsír",
+  "display": null,
+  "hints": [
+   "háj",
+   "pörc",
+   "ken"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ásványvíz",
+  "display": null,
+  "hints": [
+   "szén",
+   "kő",
+   "mély"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ébresztőóra",
+  "display": null,
+  "hints": [
+   "cseng",
+   "kel",
+   "hat"
+  ],
+  "level": 2
+ },
+ {
+  "word": "éneklés",
+  "display": null,
+  "hints": [
+   "kar",
+   "lég",
+   "dúr"
+  ],
+  "level": 2
+ },
+ {
+  "word": "érettségi",
+  "display": null,
+  "hints": [
+   "húz",
+   "szó",
+   "tét"
+  ],
+  "level": 2
+ },
+ {
+  "word": "öltöny",
+  "display": null,
+  "hints": [
+   "szab",
+   "nász",
+   "két"
+  ],
+  "level": 2
+ },
+ {
+  "word": "öngyújtó",
+  "display": null,
+  "hints": [
+   "kő",
+   "gáz",
+   "zseb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "összeadás",
+  "display": null,
+  "hints": [
+   "plusz",
+   "tag",
+   "ujj"
+  ],
+  "level": 2
+ },
+ {
+  "word": "öv",
+  "display": null,
+  "hints": [
+   "csat",
+   "lyuk",
+   "szíj"
+  ],
+  "level": 2
+ },
+ {
+  "word": "újév",
+  "display": null,
+  "hints": [
+   "terv",
+   "fej",
+   "kezd"
+  ],
+  "level": 2
+ },
+ {
+  "word": "üveg",
+  "display": null,
+  "hints": [
+   "fúj",
+   "tör",
+   "sör"
+  ],
+  "level": 2
+ },
+ {
+  "word": "üzenet",
+  "display": null,
+  "hints": [
+   "ping",
+   "kék",
+   "pötty"
+  ],
+  "level": 2
+ },
+ {
+  "word": "adomány",
+  "display": null,
+  "hints": [
+   "csekk",
+   "gyűjt",
+   "egy"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ajándékozás",
+  "display": null,
+  "hints": [
+   "bont",
+   "fa",
+   "blokk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "akác",
+  "display": null,
+  "hints": [
+   "méz",
+   "szúr",
+   "fürt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "altatódal",
+  "display": null,
+  "hints": [
+   "ring",
+   "csitt",
+   "hold"
+  ],
+  "level": 3
+ },
+ {
+  "word": "aratás",
+  "display": null,
+  "hints": [
+   "rozs",
+   "szem",
+   "csép"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bableves",
+  "display": null,
+  "hints": [
+   "füst",
+   "szél",
+   "tél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bajnokság",
+  "display": null,
+  "hints": [
+   "tét",
+   "kör",
+   "rang"
+  ],
+  "level": 3
+ },
+ {
+  "word": "balett",
+  "display": null,
+  "hints": [
+   "spicc",
+   "rúd",
+   "tüll"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ballagás",
+  "display": null,
+  "hints": [
+   "só",
+   "vén",
+   "sor"
+  ],
+  "level": 3
+ },
+ {
+  "word": "barátság",
+  "display": null,
+  "hints": [
+   "vér",
+   "kar",
+   "hű"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bejgli",
+  "display": null,
+  "hints": [
+   "rúd",
+   "csík",
+   "rés"
+  ],
+  "level": 3
+ },
+ {
+  "word": "betlehemezés",
+  "display": null,
+  "hints": [
+   "nyáj",
+   "ház",
+   "báb"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bingó",
+  "display": null,
+  "hints": [
+   "sor",
+   "húz",
+   "lap"
+  ],
+  "level": 3
+ },
+ {
+  "word": "biológia",
+  "display": null,
+  "hints": [
+   "sejt",
+   "gén",
+   "faj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "birkózás",
+  "display": null,
+  "hints": [
+   "váll",
+   "fog",
+   "tus"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bivaly",
+  "display": null,
+  "hints": [
+   "sár",
+   "tej",
+   "láp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bográcsozás",
+  "display": null,
+  "hints": [
+   "üst",
+   "gally",
+   "lánc"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bolha",
+  "display": null,
+  "hints": [
+   "vér",
+   "kór",
+   "szőr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "borz",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "csík",
+   "éj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "boríték",
+  "display": null,
+  "hints": [
+   "nyál",
+   "cím",
+   "zár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "brokkoli",
+  "display": null,
+  "hints": [
+   "fa",
+   "gőz",
+   "vas"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bátorság",
+  "display": null,
+  "hints": [
+   "szív",
+   "mer",
+   "dac"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bélyeggyűjtés",
+  "display": null,
+  "hints": [
+   "fog",
+   "nyál",
+   "rég"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bölcső",
+  "display": null,
+  "hints": [
+   "ring",
+   "dal",
+   "kéz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bölény",
+  "display": null,
+  "hints": [
+   "ős",
+   "sztyepp",
+   "púp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "böngésző",
+  "display": null,
+  "hints": [
+   "fül",
+   "cím",
+   "lap"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bújócska",
+  "display": null,
+  "hints": [
+   "huny",
+   "tíz",
+   "les"
+  ],
+  "level": 3
+ },
+ {
+  "word": "búvárkodás",
+  "display": null,
+  "hints": [
+   "nyom",
+   "roncs",
+   "súly"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csalán",
+  "display": null,
+  "hints": [
+   "ég",
+   "gyom",
+   "szőr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csalás",
+  "display": null,
+  "hints": [
+   "trükk",
+   "blöff",
+   "kár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csavar",
+  "display": null,
+  "hints": [
+   "fej",
+   "rés",
+   "kör"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csetelés",
+  "display": null,
+  "hints": [
+   "pötty",
+   "ping",
+   "név"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csikó",
+  "display": null,
+  "hints": [
+   "pej",
+   "tej",
+   "rét"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csikóhal",
+  "display": null,
+  "hints": [
+   "hím",
+   "fark",
+   "csőr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csuka",
+  "display": null,
+  "hints": [
+   "les",
+   "nád",
+   "hossz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csárdás",
+  "display": null,
+  "hints": [
+   "friss",
+   "csap",
+   "dob"
+  ],
+  "level": 3
+ },
+ {
+  "word": "csőd",
+  "display": null,
+  "hints": [
+   "zár",
+   "rom",
+   "per"
+  ],
+  "level": 3
+ },
+ {
+  "word": "datolya",
+  "display": null,
+  "hints": [
+   "ráncs",
+   "mag",
+   "böjt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "disznóvágás",
+  "display": null,
+  "hints": [
+   "bél",
+   "tor",
+   "zsír"
+  ],
+  "level": 3
+ },
+ {
+  "word": "dobostorta",
+  "display": null,
+  "hints": [
+   "hat",
+   "lap",
+   "máz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "duett",
+  "display": null,
+  "hints": [
+   "pár",
+   "fél",
+   "vált"
+  ],
+  "level": 3
+ },
+ {
+  "word": "dugóhúzó",
+  "display": null,
+  "hints": [
+   "bor",
+   "kar",
+   "szúr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "dzseki",
+  "display": null,
+  "hints": [
+   "bőr",
+   "rock",
+   "váll"
+  ],
+  "level": 3
+ },
+ {
+  "word": "düh",
+  "display": null,
+  "hints": [
+   "hab",
+   "fúj",
+   "tör"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ellenzék",
+  "display": null,
+  "hints": [
+   "kis",
+   "árny",
+   "pad"
+  ],
+  "level": 3
+ },
+ {
+  "word": "evezés",
+  "display": null,
+  "hints": [
+   "nyolc",
+   "sín",
+   "hát"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fasírt",
+  "display": null,
+  "hints": [
+   "gyúr",
+   "lap",
+   "tört"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fecske",
+  "display": null,
+  "hints": [
+   "dél",
+   "sár",
+   "ősz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "felvételi",
+  "display": null,
+  "hints": [
+   "szak",
+   "kar",
+   "rang"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fesztivál",
+  "display": null,
+  "hints": [
+   "sár",
+   "zsák",
+   "hét"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fizika",
+  "display": null,
+  "hints": [
+   "tér",
+   "nyom",
+   "lég"
+  ],
+  "level": 3
+ },
+ {
+  "word": "flamingó",
+  "display": null,
+  "hints": [
+   "rák",
+   "sós",
+   "raj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "frissítés",
+  "display": null,
+  "hints": [
+   "kör",
+   "nyíl",
+   "folt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fröccs",
+  "display": null,
+  "hints": [
+   "spricc",
+   "gáz",
+   "nyár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fácán",
+  "display": null,
+  "hints": [
+   "lő",
+   "hím",
+   "vad"
+  ],
+  "level": 3
+ },
+ {
+  "word": "félelem",
+  "display": null,
+  "hints": [
+   "frász",
+   "pók",
+   "bőr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "féltékenység",
+  "display": null,
+  "hints": [
+   "zöld",
+   "les",
+   "kém"
+  ],
+  "level": 3
+ },
+ {
+  "word": "földrajz",
+  "display": null,
+  "hints": [
+   "fok",
+   "tér",
+   "sík"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fösvénység",
+  "display": null,
+  "hints": [
+   "skót",
+   "fog",
+   "zár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "füge",
+  "display": null,
+  "hints": [
+   "ujj",
+   "lomb",
+   "mag"
+  ],
+  "level": 3
+ },
+ {
+  "word": "főzelék",
+  "display": null,
+  "hints": [
+   "pép",
+   "tört",
+   "ránt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fűzfa",
+  "display": null,
+  "hints": [
+   "sír",
+   "part",
+   "fon"
+  ],
+  "level": 3
+ },
+ {
+  "word": "gazdagság",
+  "display": null,
+  "hints": [
+   "kincs",
+   "jacht",
+   "dús"
+  ],
+  "level": 3
+ },
+ {
+  "word": "gerinc",
+  "display": null,
+  "hints": [
+   "porc",
+   "tart",
+   "sérv"
+  ],
+  "level": 3
+ },
+ {
+  "word": "giliszta",
+  "display": null,
+  "hints": [
+   "hal",
+   "két",
+   "gyep"
+  ],
+  "level": 3
+ },
+ {
+  "word": "gokart",
+  "display": null,
+  "hints": [
+   "fal",
+   "kis",
+   "lap"
+  ],
+  "level": 3
+ },
+ {
+  "word": "grillezés",
+  "display": null,
+  "hints": [
+   "pác",
+   "rács",
+   "szén"
+  ],
+  "level": 3
+ },
+ {
+  "word": "gránátalma",
+  "display": null,
+  "hints": [
+   "szem",
+   "vér",
+   "gyöngy"
+  ],
+  "level": 3
+ },
+ {
+  "word": "gyávaság",
+  "display": null,
+  "hints": [
+   "nyúl",
+   "ín",
+   "rejt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "habverő",
+  "display": null,
+  "hints": [
+   "drót",
+   "kar",
+   "tál"
+  ],
+  "level": 3
+ },
+ {
+  "word": "halászlé",
+  "display": null,
+  "hints": [
+   "ponty",
+   "üst",
+   "tűz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hangjegy",
+  "display": null,
+  "hints": [
+   "szár",
+   "fej",
+   "fél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "harag",
+  "display": null,
+  "hints": [
+   "vér",
+   "gőz",
+   "fog"
+  ],
+  "level": 3
+ },
+ {
+  "word": "harcsa",
+  "display": null,
+  "hints": [
+   "száj",
+   "mély",
+   "ős"
+  ],
+  "level": 3
+ },
+ {
+  "word": "harkály",
+  "display": null,
+  "hints": [
+   "kopp",
+   "fúr",
+   "lyuk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hintázás",
+  "display": null,
+  "hints": [
+   "lánc",
+   "ív",
+   "szél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hitel",
+  "display": null,
+  "hints": [
+   "rész",
+   "ház",
+   "frank"
+  ],
+  "level": 3
+ },
+ {
+  "word": "holló",
+  "display": null,
+  "hints": [
+   "kár",
+   "dög",
+   "gyász"
+  ],
+  "level": 3
+ },
+ {
+  "word": "honlap",
+  "display": null,
+  "hints": [
+   "web",
+   "cím",
+   "gomb"
+  ],
+  "level": 3
+ },
+ {
+  "word": "horog",
+  "display": null,
+  "hints": [
+   "kéz",
+   "bot",
+   "ív"
+  ],
+  "level": 3
+ },
+ {
+  "word": "horoszkóp",
+  "display": null,
+  "hints": [
+   "kos",
+   "szűz",
+   "ház"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hurka",
+  "display": null,
+  "hints": [
+   "máj",
+   "vér",
+   "bél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "házibuli",
+  "display": null,
+  "hints": [
+   "rend",
+   "mos",
+   "nincs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hörcsög",
+  "display": null,
+  "hints": [
+   "gyűjt",
+   "mag",
+   "kör"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hűség",
+  "display": null,
+  "hints": [
+   "eb",
+   "nász",
+   "szó"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ibolya",
+  "display": null,
+  "hints": [
+   "szag",
+   "bújt",
+   "tő"
+  ],
+  "level": 3
+ },
+ {
+  "word": "irodalom",
+  "display": null,
+  "hints": [
+   "mű",
+   "polc",
+   "kor"
+  ],
+  "level": 3
+ },
+ {
+  "word": "izgalom",
+  "display": null,
+  "hints": [
+   "drukk",
+   "tét",
+   "láz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "joghurt",
+  "display": null,
+  "hints": [
+   "has",
+   "sav",
+   "zab"
+  ],
+  "level": 3
+ },
+ {
+  "word": "juhász",
+  "display": null,
+  "hints": [
+   "bot",
+   "szűr",
+   "kos"
+  ],
+  "level": 3
+ },
+ {
+  "word": "jégcsap",
+  "display": null,
+  "hints": [
+   "lóg",
+   "hegy",
+   "csöpp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "jóga",
+  "display": null,
+  "hints": [
+   "om",
+   "fej",
+   "lég"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kajak",
+  "display": null,
+  "hints": [
+   "ül",
+   "két",
+   "tó"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kakaóscsiga",
+  "display": null,
+  "hints": [
+   "kör",
+   "pék",
+   "tej"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kalács",
+  "display": null,
+  "hints": [
+   "fon",
+   "kel",
+   "fény"
+  ],
+  "level": 3
+ },
+ {
+  "word": "karnevál",
+  "display": null,
+  "hints": [
+   "toll",
+   "dob",
+   "dél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kasza",
+  "display": null,
+  "hints": [
+   "fen",
+   "ív",
+   "rém"
+  ],
+  "level": 3
+ },
+ {
+  "word": "keresztelő",
+  "display": null,
+  "hints": [
+   "kút",
+   "név",
+   "hit"
+  ],
+  "level": 3
+ },
+ {
+  "word": "keresztrejtvény",
+  "display": null,
+  "hints": [
+   "függ",
+   "rács",
+   "toll"
+  ],
+  "level": 3
+ },
+ {
+  "word": "keresés",
+  "display": null,
+  "hints": [
+   "kulcs",
+   "szűr",
+   "rang"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kertészkedés",
+  "display": null,
+  "hints": [
+   "gyom",
+   "ás",
+   "vet"
+  ],
+  "level": 3
+ },
+ {
+  "word": "keselyű",
+  "display": null,
+  "hints": [
+   "dög",
+   "kör",
+   "tar"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kilincs",
+  "display": null,
+  "hints": [
+   "nyom",
+   "réz",
+   "fog"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kivi",
+  "display": null,
+  "hints": [
+   "szőr",
+   "csőr",
+   "mag"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kivonás",
+  "display": null,
+  "hints": [
+   "fogy",
+   "vesz",
+   "el"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kiállítás",
+  "display": null,
+  "hints": [
+   "nyit",
+   "fal",
+   "csend"
+  ],
+  "level": 3
+ },
+ {
+  "word": "koala",
+  "display": null,
+  "hints": [
+   "húsz",
+   "zseb",
+   "ág"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kolibri",
+  "display": null,
+  "hints": [
+   "szív",
+   "zúg",
+   "áll"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kommunizmus",
+  "display": null,
+  "hints": [
+   "párt",
+   "sor",
+   "vas"
+  ],
+  "level": 3
+ },
+ {
+  "word": "korcsolyázás",
+  "display": null,
+  "hints": [
+   "él",
+   "tó",
+   "pár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "korrupció",
+  "display": null,
+  "hints": [
+   "ken",
+   "zseb",
+   "kéz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kotta",
+  "display": null,
+  "hints": [
+   "kulcs",
+   "öt",
+   "szár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kovács",
+  "display": null,
+  "hints": [
+   "fúj",
+   "ló",
+   "kard"
+  ],
+  "level": 3
+ },
+ {
+  "word": "krimi",
+  "display": null,
+  "hints": [
+   "nyom",
+   "tett",
+   "ujj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kriptovaluta",
+  "display": null,
+  "hints": [
+   "lánc",
+   "bit",
+   "ás"
+  ],
+  "level": 3
+ },
+ {
+  "word": "krumplipüré",
+  "display": "(krumpli)püré",
+  "hints": [
+   "tör",
+   "pép",
+   "vaj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kutatás",
+  "display": null,
+  "hints": [
+   "cikk",
+   "pénz",
+   "mér"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kártyázás",
+  "display": null,
+  "hints": [
+   "oszt",
+   "tromf",
+   "blöff"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kémia",
+  "display": null,
+  "hints": [
+   "mól",
+   "sav",
+   "lúg"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kísérlet",
+  "display": null,
+  "hints": [
+   "cső",
+   "nyúl",
+   "durr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kórus",
+  "display": null,
+  "hints": [
+   "kar",
+   "alt",
+   "pult"
+  ],
+  "level": 3
+ },
+ {
+  "word": "költségvetés",
+  "display": null,
+  "hints": [
+   "terv",
+   "lyuk",
+   "sor"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kötény",
+  "display": null,
+  "hints": [
+   "folt",
+   "pék",
+   "zseb"
+  ],
+  "level": 3
+ },
+ {
+  "word": "köztársaság",
+  "display": null,
+  "hints": [
+   "voks",
+   "nincs",
+   "trón"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kürtőskalács",
+  "display": null,
+  "hints": [
+   "nyárs",
+   "cső",
+   "szén"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lazac",
+  "display": null,
+  "hints": [
+   "ár",
+   "ív",
+   "füst"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lecsó",
+  "display": null,
+  "hints": [
+   "nyár",
+   "rizs",
+   "tál"
+  ],
+  "level": 3
+ },
+ {
+  "word": "leopárd",
+  "display": null,
+  "hints": [
+   "fán",
+   "les",
+   "pötty"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lepedő",
+  "display": null,
+  "hints": [
+   "rém",
+   "gyűr",
+   "sík"
+  ],
+  "level": 3
+ },
+ {
+  "word": "letöltés",
+  "display": null,
+  "hints": [
+   "sáv",
+   "fájl",
+   "zip"
+  ],
+  "level": 3
+ },
+ {
+  "word": "leárazás",
+  "display": null,
+  "hints": [
+   "sor",
+   "fél",
+   "csík"
+  ],
+  "level": 3
+ },
+ {
+  "word": "liliom",
+  "display": null,
+  "hints": [
+   "szűz",
+   "szag",
+   "sír"
+  ],
+  "level": 3
+ },
+ {
+  "word": "locsolkodás",
+  "display": null,
+  "hints": [
+   "kút",
+   "pénz",
+   "szag"
+  ],
+  "level": 3
+ },
+ {
+  "word": "locsolókanna",
+  "display": null,
+  "hints": [
+   "cső",
+   "lyuk",
+   "fül"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lustaság",
+  "display": null,
+  "hints": [
+   "rest",
+   "bűn",
+   "kéz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lóverseny",
+  "display": null,
+  "hints": [
+   "tét",
+   "tipp",
+   "mén"
+  ],
+  "level": 3
+ },
+ {
+  "word": "madártej",
+  "display": null,
+  "hints": [
+   "hab",
+   "hűs",
+   "lágy"
+  ],
+  "level": 3
+ },
+ {
+  "word": "magány",
+  "display": null,
+  "hints": [
+   "fal",
+   "szék",
+   "hold"
+  ],
+  "level": 3
+ },
+ {
+  "word": "majonéz",
+  "display": null,
+  "hints": [
+   "zsír",
+   "ken",
+   "hab"
+  ],
+  "level": 3
+ },
+ {
+  "word": "mandula",
+  "display": null,
+  "hints": [
+   "szem",
+   "tej",
+   "fáj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "meccs",
+  "display": null,
+  "hints": [
+   "fél",
+   "jegy",
+   "tét"
+  ],
+  "level": 3
+ },
+ {
+  "word": "meggy",
+  "display": null,
+  "hints": [
+   "lé",
+   "hűs",
+   "folt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "meggyleves",
+  "display": null,
+  "hints": [
+   "hűs",
+   "mag",
+   "tej"
+  ],
+  "level": 3
+ },
+ {
+  "word": "mindenszentek",
+  "display": null,
+  "hints": [
+   "sír",
+   "egy",
+   "láng"
+  ],
+  "level": 3
+ },
+ {
+  "word": "moha",
+  "display": null,
+  "hints": [
+   "nyirk",
+   "kő",
+   "hűs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "májusfa",
+  "display": null,
+  "hints": [
+   "nyír",
+   "kap",
+   "éj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "nokedli",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "víz",
+   "csepp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "nyelvtörő",
+  "display": null,
+  "hints": [
+   "szűcs",
+   "sós",
+   "süt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "nyugalom",
+  "display": null,
+  "hints": [
+   "tó",
+   "mély",
+   "hűs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "nőnap",
+  "display": null,
+  "hints": [
+   "nyolc",
+   "csók",
+   "bók"
+  ],
+  "level": 3
+ },
+ {
+  "word": "opera",
+  "display": null,
+  "hints": [
+   "alt",
+   "kar",
+   "frakk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "osztálykirándulás",
+  "display": null,
+  "hints": [
+   "ül",
+   "hány",
+   "vár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "osztályzat",
+  "display": null,
+  "hints": [
+   "toll",
+   "szint",
+   "mér"
+  ],
+  "level": 3
+ },
+ {
+  "word": "osztás",
+  "display": null,
+  "hints": [
+   "tört",
+   "fél",
+   "per"
+  ],
+  "level": 3
+ },
+ {
+  "word": "padlás",
+  "display": null,
+  "hints": [
+   "lom",
+   "por",
+   "pók"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pantomim",
+  "display": null,
+  "hints": [
+   "fal",
+   "fest",
+   "csík"
+  ],
+  "level": 3
+ },
+ {
+  "word": "paprikáscsirke",
+  "display": null,
+  "hints": [
+   "szaft",
+   "comb",
+   "mell"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pelikán",
+  "display": null,
+  "hints": [
+   "zsák",
+   "száj",
+   "raj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pipacs",
+  "display": null,
+  "hints": [
+   "mák",
+   "gyom",
+   "rőt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pitypang",
+  "display": null,
+  "hints": [
+   "fúj",
+   "lánc",
+   "száll"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pletyka",
+  "display": null,
+  "hints": [
+   "súg",
+   "nyelv",
+   "lánc"
+  ],
+  "level": 3
+ },
+ {
+  "word": "podcast",
+  "display": null,
+  "hints": [
+   "fül",
+   "rész",
+   "út"
+  ],
+  "level": 3
+ },
+ {
+  "word": "politika",
+  "display": null,
+  "hints": [
+   "párt",
+   "jobb",
+   "bal"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ponty",
+  "display": null,
+  "hints": [
+   "kád",
+   "lé",
+   "sár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pop",
+  "display": null,
+  "hints": [
+   "csúcs",
+   "klip",
+   "tíz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "portré",
+  "display": null,
+  "hints": [
+   "ül",
+   "váll",
+   "fény"
+  ],
+  "level": 3
+ },
+ {
+  "word": "postaláda",
+  "display": null,
+  "hints": [
+   "rés",
+   "név",
+   "kulcs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "poszt",
+  "display": null,
+  "hints": [
+   "fal",
+   "tag",
+   "hír"
+  ],
+  "level": 3
+ },
+ {
+  "word": "premier",
+  "display": null,
+  "hints": [
+   "frakk",
+   "sztár",
+   "hír"
+  ],
+  "level": 3
+ },
+ {
+  "word": "programozás",
+  "display": null,
+  "hints": [
+   "kód",
+   "sor",
+   "bug"
+  ],
+  "level": 3
+ },
+ {
+  "word": "puding",
+  "display": null,
+  "hints": [
+   "por",
+   "reng",
+   "bőr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pulyka",
+  "display": null,
+  "hints": [
+   "mell",
+   "sült",
+   "gőg"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pánik",
+  "display": null,
+  "hints": [
+   "lég",
+   "gomb",
+   "rém"
+  ],
+  "level": 3
+ },
+ {
+  "word": "párt",
+  "display": null,
+  "hints": [
+   "tag",
+   "szín",
+   "jel"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rap",
+  "display": null,
+  "hints": [
+   "rím",
+   "lánc",
+   "szleng"
+  ],
+  "level": 3
+ },
+ {
+  "word": "regény",
+  "display": null,
+  "hints": [
+   "szál",
+   "száz",
+   "vég"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rekord",
+  "display": null,
+  "hints": [
+   "dönt",
+   "mér",
+   "könyv"
+  ],
+  "level": 3
+ },
+ {
+  "word": "remény",
+  "display": null,
+  "hints": [
+   "zöld",
+   "fény",
+   "hal"
+  ],
+  "level": 3
+ },
+ {
+  "word": "reszelő",
+  "display": null,
+  "hints": [
+   "sajt",
+   "ujj",
+   "tök"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ribizli",
+  "display": null,
+  "hints": [
+   "fürt",
+   "szörp",
+   "gyöngy"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rigó",
+  "display": null,
+  "hints": [
+   "fütty",
+   "dal",
+   "kert"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rock",
+  "display": null,
+  "hints": [
+   "riff",
+   "punk",
+   "bőr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "serpenyő",
+  "display": null,
+  "hints": [
+   "nyél",
+   "dob",
+   "sík"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sirály",
+  "display": null,
+  "hints": [
+   "stég",
+   "lop",
+   "sós"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sorozat",
+  "display": null,
+  "hints": [
+   "szál",
+   "rész",
+   "hét"
+  ],
+  "level": 3
+ },
+ {
+  "word": "spórolás",
+  "display": null,
+  "hints": [
+   "szűk",
+   "zseb",
+   "tél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "statisztika",
+  "display": null,
+  "hints": [
+   "fő",
+   "kör",
+   "hány"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sudoku",
+  "display": null,
+  "hints": [
+   "blokk",
+   "rács",
+   "sor"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szabály",
+  "display": null,
+  "hints": [
+   "pont",
+   "ház",
+   "síp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szandál",
+  "display": null,
+  "hints": [
+   "szíj",
+   "csat",
+   "ujj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szeder",
+  "display": null,
+  "hints": [
+   "szúr",
+   "folt",
+   "ág"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szegénység",
+  "display": null,
+  "hints": [
+   "rongy",
+   "híd",
+   "éh"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szentjánosbogár",
+  "display": null,
+  "hints": [
+   "gyúl",
+   "éj",
+   "nyár"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szeretet",
+  "display": null,
+  "hints": [
+   "kar",
+   "hő",
+   "ad"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szomorúság",
+  "display": null,
+  "hints": [
+   "bú",
+   "kék",
+   "csepp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szorzás",
+  "display": null,
+  "hints": [
+   "pont",
+   "iksz",
+   "száz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sztrájk",
+  "display": null,
+  "hints": [
+   "bér",
+   "szak",
+   "sín"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szurkolás",
+  "display": null,
+  "hints": [
+   "drukk",
+   "sál",
+   "dob"
+  ],
+  "level": 3
+ },
+ {
+  "word": "számla",
+  "display": null,
+  "hints": [
+   "blokk",
+   "csekk",
+   "hó"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szánkózás",
+  "display": null,
+  "hints": [
+   "talp",
+   "bob",
+   "húz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "százalék",
+  "display": null,
+  "hints": [
+   "rész",
+   "kör",
+   "fél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szégyen",
+  "display": null,
+  "hints": [
+   "pír",
+   "föld",
+   "fül"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szélmalom",
+  "display": null,
+  "hints": [
+   "liszt",
+   "kő",
+   "harc"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szóló",
+  "display": null,
+  "hints": [
+   "egy",
+   "fény",
+   "taps"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szöcske",
+  "display": null,
+  "hints": [
+   "rét",
+   "comb",
+   "hopp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szörp",
+  "display": null,
+  "hints": [
+   "híg",
+   "tölt",
+   "szín"
+  ],
+  "level": 3
+ },
+ {
+  "word": "szövetség",
+  "display": null,
+  "hints": [
+   "frigy",
+   "hű",
+   "kéz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sárgadinnye",
+  "display": null,
+  "hints": [
+   "rács",
+   "mag",
+   "szag"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sólyom",
+  "display": null,
+  "hints": [
+   "csap",
+   "kéz",
+   "les"
+  ],
+  "level": 3
+ },
+ {
+  "word": "talicska",
+  "display": null,
+  "hints": [
+   "egy",
+   "tol",
+   "rak"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tejberizs",
+  "display": null,
+  "hints": [
+   "pép",
+   "szór",
+   "lágy"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tintahal",
+  "display": null,
+  "hints": [
+   "tus",
+   "tíz",
+   "sült"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tizenegyes",
+  "display": null,
+  "hints": [
+   "pont",
+   "kéz",
+   "lök"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tudomány",
+  "display": null,
+  "hints": [
+   "cikk",
+   "tény",
+   "díj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tutaj",
+  "display": null,
+  "hints": [
+   "köt",
+   "ár",
+   "sík"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tábor",
+  "display": null,
+  "hints": [
+   "őrs",
+   "tűz",
+   "éj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "társasjáték",
+  "display": "társas(játék)",
+  "hints": [
+   "báb",
+   "est",
+   "sor"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tölgy",
+  "display": null,
+  "hints": [
+   "makk",
+   "bor",
+   "vén"
+  ],
+  "level": 3
+ },
+ {
+  "word": "történelem",
+  "display": null,
+  "hints": [
+   "szám",
+   "had",
+   "trón"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tücsök",
+  "display": null,
+  "hints": [
+   "dal",
+   "éj",
+   "lyuk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tüntetés",
+  "display": null,
+  "hints": [
+   "gáz",
+   "rend",
+   "síp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "türelem",
+  "display": null,
+  "hints": [
+   "sor",
+   "mély",
+   "hal"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tőzsde",
+  "display": null,
+  "hints": [
+   "krach",
+   "gong",
+   "zöld"
+  ],
+  "level": 3
+ },
+ {
+  "word": "unalom",
+  "display": null,
+  "hints": [
+   "fád",
+   "fal",
+   "perc"
+  ],
+  "level": 3
+ },
+ {
+  "word": "utazás",
+  "display": null,
+  "hints": [
+   "jegy",
+   "vám",
+   "táj"
+  ],
+  "level": 3
+ },
+ {
+  "word": "varjú",
+  "display": null,
+  "hints": [
+   "kár",
+   "szánt",
+   "tél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "videóhívás",
+  "display": null,
+  "hints": [
+   "kép",
+   "kód",
+   "fül"
+  ],
+  "level": 3
+ },
+ {
+  "word": "vidra",
+  "display": null,
+  "hints": [
+   "hát",
+   "kő",
+   "part"
+  ],
+  "level": 3
+ },
+ {
+  "word": "vizsga",
+  "display": null,
+  "hints": [
+   "húz",
+   "pót",
+   "szó"
+  ],
+  "level": 3
+ },
+ {
+  "word": "választás",
+  "display": null,
+  "hints": [
+   "voks",
+   "iksz",
+   "jel"
+  ],
+  "level": 3
+ },
+ {
+  "word": "válás",
+  "display": null,
+  "hints": [
+   "per",
+   "tart",
+   "fél"
+  ],
+  "level": 3
+ },
+ {
+  "word": "végrendelet",
+  "display": null,
+  "hints": [
+   "hagy",
+   "zár",
+   "név"
+  ],
+  "level": 3
+ },
+ {
+  "word": "vírus",
+  "display": null,
+  "hints": [
+   "kór",
+   "sejt",
+   "maszk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "vívás",
+  "display": null,
+  "hints": [
+   "kard",
+   "tőr",
+   "szúr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "vízforraló",
+  "display": null,
+  "hints": [
+   "fütty",
+   "kő",
+   "zúg"
+  ],
+  "level": 3
+ },
+ {
+  "word": "zab",
+  "display": null,
+  "hints": [
+   "ló",
+   "tej",
+   "pép"
+  ],
+  "level": 3
+ },
+ {
+  "word": "zsemle",
+  "display": null,
+  "hints": [
+   "gömb",
+   "héj",
+   "pék"
+  ],
+  "level": 3
+ },
+ {
+  "word": "zsíroskenyér",
+  "display": null,
+  "hints": [
+   "rég",
+   "szór",
+   "só"
+  ],
+  "level": 3
+ },
+ {
+  "word": "áfonya",
+  "display": null,
+  "hints": [
+   "szem",
+   "hegy",
+   "láp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "álhír",
+  "display": null,
+  "hints": [
+   "troll",
+   "bot",
+   "csel"
+  ],
+  "level": 3
+ },
+ {
+  "word": "állásinterjú",
+  "display": null,
+  "hints": [
+   "bér",
+   "cég",
+   "ing"
+  ],
+  "level": 3
+ },
+ {
+  "word": "árulás",
+  "display": null,
+  "hints": [
+   "csók",
+   "hát",
+   "pénz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "árverés",
+  "display": null,
+  "hints": [
+   "kéz",
+   "mű",
+   "egy"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ásó",
+  "display": null,
+  "hints": [
+   "nyél",
+   "láb",
+   "kincs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "élesztő",
+  "display": null,
+  "hints": [
+   "kel",
+   "sör",
+   "hab"
+  ],
+  "level": 3
+ },
+ {
+  "word": "íjászat",
+  "display": null,
+  "hints": [
+   "húr",
+   "hun",
+   "ló"
+  ],
+  "level": 3
+ },
+ {
+  "word": "örökség",
+  "display": null,
+  "hints": [
+   "hagy",
+   "gén",
+   "per"
+  ],
+  "level": 3
+ },
+ {
+  "word": "öröm",
+  "display": null,
+  "hints": [
+   "tánc",
+   "hopp",
+   "taps"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ünnep",
+  "display": null,
+  "hints": [
+   "dísz",
+   "fény",
+   "nincs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "őz",
+  "display": null,
+  "hints": [
+   "bak",
+   "folt",
+   "les"
+  ],
+  "level": 3
+ },
+ {
+  "word": "adatbázis",
+  "display": null,
+  "hints": [
+   "sor",
+   "kulcs",
+   "kér"
+  ],
+  "level": 4
+ },
+ {
+  "word": "adathalászat",
+  "display": null,
+  "hints": [
+   "link",
+   "kém",
+   "csel"
+  ],
+  "level": 4
+ },
+ {
+  "word": "advent",
+  "display": null,
+  "hints": [
+   "négy",
+   "vár",
+   "láng"
+  ],
+  "level": 4
+ },
+ {
+  "word": "akkord",
+  "display": null,
+  "hints": [
+   "terc",
+   "dúr",
+   "fog"
+  ],
+  "level": 4
+ },
+ {
+  "word": "algoritmus",
+  "display": null,
+  "hints": [
+   "lép",
+   "sor",
+   "ha"
+  ],
+  "level": 4
+ },
+ {
+  "word": "alkotmány",
+  "display": null,
+  "hints": [
+   "cikk",
+   "elv",
+   "kő"
+  ],
+  "level": 4
+ },
+ {
+  "word": "alázat",
+  "display": null,
+  "hints": [
+   "térd",
+   "szent",
+   "por"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ambíció",
+  "display": null,
+  "hints": [
+   "csúcs",
+   "lép",
+   "rang"
+  ],
+  "level": 4
+ },
+ {
+  "word": "anekdota",
+  "display": null,
+  "hints": [
+   "hír",
+   "rég",
+   "pár"
+  ],
+  "level": 4
+ },
+ {
+  "word": "avokádó",
+  "display": null,
+  "hints": [
+   "mag",
+   "vaj",
+   "pép"
+  ],
+  "level": 4
+ },
+ {
+  "word": "babona",
+  "display": null,
+  "hints": [
+   "kopp",
+   "só",
+   "bal"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bakancs",
+  "display": null,
+  "hints": [
+   "fűz",
+   "hegy",
+   "had"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ballada",
+  "display": null,
+  "hints": [
+   "bűn",
+   "skót",
+   "vég"
+  ],
+  "level": 4
+ },
+ {
+  "word": "barkácsolás",
+  "display": null,
+  "hints": [
+   "fúr",
+   "léc",
+   "polc"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bazsalikom",
+  "display": null,
+  "hints": [
+   "szósz",
+   "sajt",
+   "lomb"
+  ],
+  "level": 4
+ },
+ {
+  "word": "becsület",
+  "display": null,
+  "hints": [
+   "szó",
+   "folt",
+   "kard"
+  ],
+  "level": 4
+ },
+ {
+  "word": "befektetés",
+  "display": null,
+  "hints": [
+   "hoz",
+   "tét",
+   "hossz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bemelegítés",
+  "display": null,
+  "hints": [
+   "kör",
+   "hő",
+   "ráz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "birodalom",
+  "display": null,
+  "hints": [
+   "cár",
+   "had",
+   "kán"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bizalom",
+  "display": null,
+  "hints": [
+   "kulcs",
+   "hát",
+   "szó"
+  ],
+  "level": 4
+ },
+ {
+  "word": "botrány",
+  "display": null,
+  "hints": [
+   "lap",
+   "zűr",
+   "sztár"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bundáskenyér",
+  "display": null,
+  "hints": [
+   "márt",
+   "tört",
+   "szel"
+  ],
+  "level": 4
+ },
+ {
+  "word": "busójárás",
+  "display": null,
+  "hints": [
+   "szarv",
+   "bőr",
+   "zúg"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bábjáték",
+  "display": null,
+  "hints": [
+   "szál",
+   "ujj",
+   "rúd"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bál",
+  "display": null,
+  "hints": [
+   "frakk",
+   "bók",
+   "nyit"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bánat",
+  "display": null,
+  "hints": [
+   "bú",
+   "fűz",
+   "dal"
+  ],
+  "level": 4
+ },
+ {
+  "word": "búcsú",
+  "display": null,
+  "hints": [
+   "szent",
+   "kör",
+   "lő"
+  ],
+  "level": 4
+ },
+ {
+  "word": "búcsúzás",
+  "display": null,
+  "hints": [
+   "könny",
+   "rég",
+   "szív"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bürokrácia",
+  "display": null,
+  "hints": [
+   "ügy",
+   "sor",
+   "lap"
+  ],
+  "level": 4
+ },
+ {
+  "word": "büszkeség",
+  "display": null,
+  "hints": [
+   "gőg",
+   "mell",
+   "toll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bűntudat",
+  "display": null,
+  "hints": [
+   "rág",
+   "kín",
+   "súly"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bűnözés",
+  "display": null,
+  "hints": [
+   "rács",
+   "rab",
+   "zsák"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cenzúra",
+  "display": null,
+  "hints": [
+   "csík",
+   "vág",
+   "síp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cinege",
+  "display": null,
+  "hints": [
+   "szén",
+   "zsír",
+   "tél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cinizmus",
+  "display": null,
+  "hints": [
+   "hit",
+   "gúny",
+   "hűs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "csalódás",
+  "display": null,
+  "hints": [
+   "vár",
+   "pukk",
+   "kép"
+  ],
+  "level": 4
+ },
+ {
+  "word": "csavarkulcs",
+  "display": null,
+  "hints": [
+   "szám",
+   "hat",
+   "cső"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cselgáncs",
+  "display": null,
+  "hints": [
+   "öv",
+   "dob",
+   "fog"
+  ],
+  "level": 4
+ },
+ {
+  "word": "csendélet",
+  "display": null,
+  "hints": [
+   "tál",
+   "kés",
+   "fürt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "csülök",
+  "display": null,
+  "hints": [
+   "láb",
+   "bőr",
+   "sör"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cékla",
+  "display": null,
+  "hints": [
+   "lé",
+   "vér",
+   "folt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "dallam",
+  "display": null,
+  "hints": [
+   "fütty",
+   "ív",
+   "fül"
+  ],
+  "level": 4
+ },
+ {
+  "word": "demokrácia",
+  "display": null,
+  "hints": [
+   "voks",
+   "fék",
+   "több"
+  ],
+  "level": 4
+ },
+ {
+  "word": "digitalizáció",
+  "display": null,
+  "hints": [
+   "bit",
+   "kód",
+   "fájl"
+  ],
+  "level": 4
+ },
+ {
+  "word": "diktatúra",
+  "display": null,
+  "hints": [
+   "kém",
+   "tank",
+   "fél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "diplomácia",
+  "display": null,
+  "hints": [
+   "csúcs",
+   "bók",
+   "frakk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "divat",
+  "display": null,
+  "hints": [
+   "trend",
+   "szab",
+   "sikk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "dokumentumfilm",
+  "display": null,
+  "hints": [
+   "tény",
+   "hang",
+   "táj"
+  ],
+  "level": 4
+ },
+ {
+  "word": "dolgozat",
+  "display": null,
+  "hints": [
+   "csal",
+   "csend",
+   "toll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "dzsessz",
+  "display": null,
+  "hints": [
+   "füst",
+   "kürt",
+   "szving"
+  ],
+  "level": 4
+ },
+ {
+  "word": "edzés",
+  "display": null,
+  "hints": [
+   "terv",
+   "szett",
+   "kör"
+  ],
+  "level": 4
+ },
+ {
+  "word": "egyenlet",
+  "display": null,
+  "hints": [
+   "iksz",
+   "gyök",
+   "fok"
+  ],
+  "level": 4
+ },
+ {
+  "word": "egyenlőség",
+  "display": null,
+  "hints": [
+   "jel",
+   "bér",
+   "nem"
+  ],
+  "level": 4
+ },
+ {
+  "word": "elmélet",
+  "display": null,
+  "hints": [
+   "tény",
+   "húr",
+   "váz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "embargó",
+  "display": null,
+  "hints": [
+   "zár",
+   "vám",
+   "gáz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "empátia",
+  "display": null,
+  "hints": [
+   "bőr",
+   "más",
+   "fül"
+  ],
+  "level": 4
+ },
+ {
+  "word": "eposz",
+  "display": null,
+  "hints": [
+   "had",
+   "kard",
+   "lant"
+  ],
+  "level": 4
+ },
+ {
+  "word": "fazék",
+  "display": null,
+  "hints": [
+   "fül",
+   "üst",
+   "gőz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "felelés",
+  "display": null,
+  "hints": [
+   "név",
+   "áll",
+   "szó"
+  ],
+  "level": 4
+ },
+ {
+  "word": "felvonulás",
+  "display": null,
+  "hints": [
+   "sor",
+   "dob",
+   "tank"
+  ],
+  "level": 4
+ },
+ {
+  "word": "flódni",
+  "display": null,
+  "hints": [
+   "négy",
+   "lap",
+   "dús"
+  ],
+  "level": 4
+ },
+ {
+  "word": "fogó",
+  "display": null,
+  "hints": [
+   "csíp",
+   "drót",
+   "száj"
+  ],
+  "level": 4
+ },
+ {
+  "word": "fonó",
+  "display": null,
+  "hints": [
+   "len",
+   "ház",
+   "tél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "forradalom",
+  "display": null,
+  "hints": [
+   "vers",
+   "trón",
+   "lánc"
+  ],
+  "level": 4
+ },
+ {
+  "word": "freskó",
+  "display": null,
+  "hints": [
+   "mész",
+   "ég",
+   "szent"
+  ],
+  "level": 4
+ },
+ {
+  "word": "fürj",
+  "display": null,
+  "hints": [
+   "pötty",
+   "sült",
+   "fű"
+  ],
+  "level": 4
+ },
+ {
+  "word": "geometria",
+  "display": null,
+  "hints": [
+   "szög",
+   "sík",
+   "kúp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gepárd",
+  "display": null,
+  "hints": [
+   "száz",
+   "sprint",
+   "könny"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gereblye",
+  "display": null,
+  "hints": [
+   "fog",
+   "lomb",
+   "lép"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gesztenyepüré",
+  "display": null,
+  "hints": [
+   "hab",
+   "rum",
+   "szál"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gumi",
+  "display": null,
+  "hints": [
+   "rág",
+   "nyúl",
+   "fa"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gyanú",
+  "display": null,
+  "hints": [
+   "nyom",
+   "szag",
+   "les"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gyarmat",
+  "display": null,
+  "hints": [
+   "brit",
+   "rab",
+   "dél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gyereknap",
+  "display": null,
+  "hints": [
+   "arc",
+   "fest",
+   "vár"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gyász",
+  "display": null,
+  "hints": [
+   "tor",
+   "év",
+   "kar"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gőg",
+  "display": null,
+  "hints": [
+   "orr",
+   "bűn",
+   "trón"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hagyomány",
+  "display": null,
+  "hints": [
+   "ős",
+   "át",
+   "gyök"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hangverseny",
+  "display": null,
+  "hints": [
+   "frakk",
+   "pult",
+   "jegy"
+  ],
+  "level": 4
+ },
+ {
+  "word": "harmónia",
+  "display": null,
+  "hints": [
+   "terc",
+   "kvint",
+   "dúr"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hazaszeretet",
+  "display": null,
+  "hints": [
+   "hű",
+   "ős",
+   "föld"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hekk",
+  "display": null,
+  "hints": [
+   "strand",
+   "tó",
+   "sör"
+  ],
+  "level": 4
+ },
+ {
+  "word": "helyesírás",
+  "display": null,
+  "hints": [
+   "nagy",
+   "kis",
+   "rend"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hiéna",
+  "display": null,
+  "hints": [
+   "dög",
+   "gúny",
+   "csont"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hiúság",
+  "display": null,
+  "hints": [
+   "smink",
+   "toll",
+   "kép"
+  ],
+  "level": 4
+ },
+ {
+  "word": "honvágy",
+  "display": null,
+  "hints": [
+   "ház",
+   "táv",
+   "rég"
+  ],
+  "level": 4
+ },
+ {
+  "word": "horgolás",
+  "display": null,
+  "hints": [
+   "lánc",
+   "szem",
+   "lyuk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "humor",
+  "display": null,
+  "hints": [
+   "élc",
+   "ész",
+   "brit"
+  ],
+  "level": 4
+ },
+ {
+  "word": "házavató",
+  "display": null,
+  "hints": [
+   "kulcs",
+   "só",
+   "kert"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hímzés",
+  "display": null,
+  "hints": [
+   "dob",
+   "nép",
+   "len"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ihlet",
+  "display": null,
+  "hints": [
+   "csók",
+   "láng",
+   "toll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "illem",
+  "display": null,
+  "hints": [
+   "kés",
+   "frakk",
+   "szék"
+  ],
+  "level": 4
+ },
+ {
+  "word": "improvizáció",
+  "display": null,
+  "hints": [
+   "dzsessz",
+   "most",
+   "nincs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "infláció",
+  "display": null,
+  "hints": [
+   "bank",
+   "nyom",
+   "bér"
+  ],
+  "level": 4
+ },
+ {
+  "word": "informatika",
+  "display": null,
+  "hints": [
+   "kód",
+   "bit",
+   "bájt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "intuíció",
+  "display": null,
+  "hints": [
+   "has",
+   "nő",
+   "súg"
+  ],
+  "level": 4
+ },
+ {
+  "word": "irigység",
+  "display": null,
+  "hints": [
+   "zöld",
+   "fű",
+   "szem"
+  ],
+  "level": 4
+ },
+ {
+  "word": "irónia",
+  "display": null,
+  "hints": [
+   "gúny",
+   "csíp",
+   "élc"
+  ],
+  "level": 4
+ },
+ {
+  "word": "jóslás",
+  "display": null,
+  "hints": [
+   "zacc",
+   "gömb",
+   "kéz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "jótékonyság",
+  "display": null,
+  "hints": [
+   "bál",
+   "csekk",
+   "kéz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kamat",
+  "display": null,
+  "hints": [
+   "láb",
+   "jegy",
+   "rés"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kampány",
+  "display": null,
+  "hints": [
+   "fal",
+   "lap",
+   "pénz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kapa",
+  "display": null,
+  "hints": [
+   "gyom",
+   "nyél",
+   "sor"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kapitalizmus",
+  "display": null,
+  "hints": [
+   "gyár",
+   "bér",
+   "cég"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kapor",
+  "display": null,
+  "hints": [
+   "tök",
+   "lé",
+   "szál"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kapzsiság",
+  "display": null,
+  "hints": [
+   "bűn",
+   "zsák",
+   "több"
+  ],
+  "level": 4
+ },
+ {
+  "word": "karikatúra",
+  "display": null,
+  "hints": [
+   "torz",
+   "orr",
+   "lap"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kedvesség",
+  "display": null,
+  "hints": [
+   "bók",
+   "tart",
+   "méz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kempingezés",
+  "display": null,
+  "hints": [
+   "zsák",
+   "tűz",
+   "gáz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kenu",
+  "display": null,
+  "hints": [
+   "térd",
+   "egy",
+   "fa"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kirándulás",
+  "display": null,
+  "hints": [
+   "zsák",
+   "jel",
+   "pléd"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kocogás",
+  "display": null,
+  "hints": [
+   "szusz",
+   "fül",
+   "táv"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kocsonya",
+  "display": null,
+  "hints": [
+   "reng",
+   "láb",
+   "fagy"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kombájn",
+  "display": null,
+  "hints": [
+   "szem",
+   "nyár",
+   "por"
+  ],
+  "level": 4
+ },
+ {
+  "word": "konnektor",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "két",
+   "ujj"
+  ],
+  "level": 4
+ },
+ {
+  "word": "konzervnyitó",
+  "display": null,
+  "hints": [
+   "kör",
+   "hal",
+   "bab"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kreativitás",
+  "display": null,
+  "hints": [
+   "jobb",
+   "mű",
+   "szín"
+  ],
+  "level": 4
+ },
+ {
+  "word": "krémes",
+  "display": null,
+  "hints": [
+   "lap",
+   "reng",
+   "por"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kvíz",
+  "display": null,
+  "hints": [
+   "pub",
+   "kör",
+   "tipp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "képlet",
+  "display": null,
+  "hints": [
+   "jel",
+   "tag",
+   "gyök"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kíváncsiság",
+  "display": null,
+  "hints": [
+   "les",
+   "orr",
+   "fül"
+  ],
+  "level": 4
+ },
+ {
+  "word": "költészet",
+  "display": null,
+  "hints": [
+   "rím",
+   "láb",
+   "lant"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kötés",
+  "display": null,
+  "hints": [
+   "szem",
+   "tű",
+   "sor"
+  ],
+  "level": 4
+ },
+ {
+  "word": "közmondás",
+  "display": null,
+  "hints": [
+   "kel",
+   "bölcs",
+   "ős"
+  ],
+  "level": 4
+ },
+ {
+  "word": "lakodalom",
+  "display": null,
+  "hints": [
+   "konty",
+   "pénz",
+   "vers"
+  ],
+  "level": 4
+ },
+ {
+  "word": "lecke",
+  "display": null,
+  "hints": [
+   "kész",
+   "toll",
+   "szül"
+  ],
+  "level": 4
+ },
+ {
+  "word": "legenda",
+  "display": null,
+  "hints": [
+   "szent",
+   "száj",
+   "kincs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "lelkesedés",
+  "display": null,
+  "hints": [
+   "láng",
+   "taps",
+   "drukk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "lelkiismeret",
+  "display": null,
+  "hints": [
+   "hang",
+   "rág",
+   "tiszt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "lucázás",
+  "display": null,
+  "hints": [
+   "szék",
+   "tyúk",
+   "rém"
+  ],
+  "level": 4
+ },
+ {
+  "word": "majális",
+  "display": null,
+  "hints": [
+   "egy",
+   "rét",
+   "dob"
+  ],
+  "level": 4
+ },
+ {
+  "word": "makacsság",
+  "display": null,
+  "hints": [
+   "kos",
+   "fal",
+   "fül"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mangalica",
+  "display": null,
+  "hints": [
+   "zsír",
+   "fürt",
+   "háj"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mangó",
+  "display": null,
+  "hints": [
+   "mag",
+   "szál",
+   "hő"
+  ],
+  "level": 4
+ },
+ {
+  "word": "megbánás",
+  "display": null,
+  "hints": [
+   "kár",
+   "ha",
+   "rág"
+  ],
+  "level": 4
+ },
+ {
+  "word": "megkönnyebbülés",
+  "display": null,
+  "hints": [
+   "kő",
+   "fúj",
+   "váll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mellény",
+  "display": null,
+  "hints": [
+   "ujj",
+   "zseb",
+   "nincs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "merőkanál",
+  "display": null,
+  "hints": [
+   "nyél",
+   "mély",
+   "üst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "metszőolló",
+  "display": null,
+  "hints": [
+   "ág",
+   "tő",
+   "csíp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "migráció",
+  "display": null,
+  "hints": [
+   "drót",
+   "őr",
+   "dél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mitológia",
+  "display": null,
+  "hints": [
+   "sors",
+   "rém",
+   "ég"
+  ],
+  "level": 4
+ },
+ {
+  "word": "monarchia",
+  "display": null,
+  "hints": [
+   "trón",
+   "vér",
+   "cár"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mondóka",
+  "display": null,
+  "hints": [
+   "ujj",
+   "taps",
+   "rím"
+  ],
+  "level": 4
+ },
+ {
+  "word": "monopólium",
+  "display": null,
+  "hints": [
+   "egy",
+   "kéz",
+   "tröszt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "motiváció",
+  "display": null,
+  "hints": [
+   "hajt",
+   "bot",
+   "tűz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mozaik",
+  "display": null,
+  "hints": [
+   "kő",
+   "rész",
+   "pont"
+  ],
+  "level": 4
+ },
+ {
+  "word": "munkanélküliség",
+  "display": null,
+  "hints": [
+   "áll",
+   "szint",
+   "gyár"
+  ],
+  "level": 4
+ },
+ {
+  "word": "márka",
+  "display": null,
+  "hints": [
+   "jel",
+   "név",
+   "gyár"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mém",
+  "display": null,
+  "hints": [
+   "gén",
+   "száll",
+   "sor"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mérőszalag",
+  "display": null,
+  "hints": [
+   "cent",
+   "szab",
+   "has"
+  ],
+  "level": 4
+ },
+ {
+  "word": "műalkotás",
+  "display": null,
+  "hints": [
+   "ér",
+   "fal",
+   "mély"
+  ],
+  "level": 4
+ },
+ {
+  "word": "nagylelkűség",
+  "display": null,
+  "hints": [
+   "bő",
+   "szent",
+   "csekk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "nosztalgia",
+  "display": null,
+  "hints": [
+   "kép",
+   "volt",
+   "film"
+  ],
+  "level": 4
+ },
+ {
+  "word": "novella",
+  "display": null,
+  "hints": [
+   "vég",
+   "kis",
+   "lap"
+  ],
+  "level": 4
+ },
+ {
+  "word": "nyelvtan",
+  "display": null,
+  "hints": [
+   "rag",
+   "tő",
+   "jel"
+  ],
+  "level": 4
+ },
+ {
+  "word": "nyírfa",
+  "display": null,
+  "hints": [
+   "lé",
+   "csík",
+   "tél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "népdal",
+  "display": null,
+  "hints": [
+   "gyűjt",
+   "ős",
+   "rím"
+  ],
+  "level": 4
+ },
+ {
+  "word": "népmese",
+  "display": null,
+  "hints": [
+   "hét",
+   "kincs",
+   "vas"
+  ],
+  "level": 4
+ },
+ {
+  "word": "népszavazás",
+  "display": null,
+  "hints": [
+   "ügy",
+   "tét",
+   "fél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "néptánc",
+  "display": null,
+  "hints": [
+   "csap",
+   "rop",
+   "dob"
+  ],
+  "level": 4
+ },
+ {
+  "word": "operett",
+  "display": null,
+  "hints": [
+   "gróf",
+   "báj",
+   "szív"
+  ],
+  "level": 4
+ },
+ {
+  "word": "optimizmus",
+  "display": null,
+  "hints": [
+   "fél",
+   "lesz",
+   "fény"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pacal",
+  "display": null,
+  "hints": [
+   "szag",
+   "csík",
+   "rág"
+  ],
+  "level": 4
+ },
+ {
+  "word": "paródia",
+  "display": null,
+  "hints": [
+   "torz",
+   "gúny",
+   "maszk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "per",
+  "display": null,
+  "hints": [
+   "vád",
+   "ügy",
+   "kár"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pesszimizmus",
+  "display": null,
+  "hints": [
+   "fél",
+   "rém",
+   "sír"
+  ],
+  "level": 4
+ },
+ {
+  "word": "petrezselyem",
+  "display": null,
+  "hints": [
+   "bál",
+   "tő",
+   "lomb"
+  ],
+  "level": 4
+ },
+ {
+  "word": "piskóta",
+  "display": null,
+  "hints": [
+   "ujj",
+   "hab",
+   "lyuk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "propaganda",
+  "display": null,
+  "hints": [
+   "agy",
+   "mos",
+   "fal"
+  ],
+  "level": 4
+ },
+ {
+  "word": "puli",
+  "display": null,
+  "hints": [
+   "kóc",
+   "nyáj",
+   "hajt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "punk",
+  "display": null,
+  "hints": [
+   "lánc",
+   "szög",
+   "dac"
+  ],
+  "level": 4
+ },
+ {
+  "word": "páfrány",
+  "display": null,
+  "hints": [
+   "ős",
+   "éj",
+   "árny"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pálinkafőzés",
+  "display": null,
+  "hints": [
+   "üst",
+   "fok",
+   "cső"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pünkösd",
+  "display": null,
+  "hints": [
+   "láng",
+   "nyelv",
+   "szél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "radiátor",
+  "display": null,
+  "hints": [
+   "cső",
+   "víz",
+   "kopp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "refrén",
+  "display": null,
+  "hints": [
+   "kar",
+   "fül",
+   "még"
+  ],
+  "level": 4
+ },
+ {
+  "word": "regölés",
+  "display": null,
+  "hints": [
+   "bot",
+   "rejt",
+   "szarv"
+  ],
+  "level": 4
+ },
+ {
+  "word": "rejtvény",
+  "display": null,
+  "hints": [
+   "fejt",
+   "kulcs",
+   "csel"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ritmus",
+  "display": null,
+  "hints": [
+   "szív",
+   "kopp",
+   "lép"
+  ],
+  "level": 4
+ },
+ {
+  "word": "romantika",
+  "display": null,
+  "hints": [
+   "hold",
+   "bor",
+   "bók"
+  ],
+  "level": 4
+ },
+ {
+  "word": "rozs",
+  "display": null,
+  "hints": [
+   "szem",
+   "liszt",
+   "pék"
+  ],
+  "level": 4
+ },
+ {
+  "word": "részvény",
+  "display": null,
+  "hints": [
+   "cég",
+   "hoz",
+   "jegy"
+  ],
+  "level": 4
+ },
+ {
+  "word": "römi",
+  "display": null,
+  "hints": [
+   "sor",
+   "szín",
+   "rak"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sajnálat",
+  "display": null,
+  "hints": [
+   "kár",
+   "jaj",
+   "könny"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sajtószabadság",
+  "display": null,
+  "hints": [
+   "toll",
+   "pont",
+   "rang"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sarló",
+  "display": null,
+  "hints": [
+   "hold",
+   "ív",
+   "jel"
+  ],
+  "level": 4
+ },
+ {
+  "word": "satu",
+  "display": null,
+  "hints": [
+   "fog",
+   "pad",
+   "nyom"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sodrófa",
+  "display": null,
+  "hints": [
+   "nyújt",
+   "fej",
+   "rúd"
+  ],
+  "level": 4
+ },
+ {
+  "word": "somlóigaluska",
+  "display": null,
+  "hints": [
+   "rum",
+   "hab",
+   "tál"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sorsolás",
+  "display": null,
+  "hints": [
+   "húz",
+   "gömb",
+   "vak"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szakszervezet",
+  "display": null,
+  "hints": [
+   "sztrájk",
+   "tag",
+   "bér"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szalagavató",
+  "display": null,
+  "hints": [
+   "tűz",
+   "frakk",
+   "kék"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szappanopera",
+  "display": null,
+  "hints": [
+   "dél",
+   "könny",
+   "csók"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szarkazmus",
+  "display": null,
+  "hints": [
+   "mar",
+   "szúr",
+   "hang"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szatíra",
+  "display": null,
+  "hints": [
+   "gúny",
+   "csíp",
+   "élc"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szenvedély",
+  "display": null,
+  "hints": [
+   "láng",
+   "vér",
+   "kín"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szerénység",
+  "display": null,
+  "hints": [
+   "árny",
+   "halk",
+   "kis"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szimfónia",
+  "display": null,
+  "hints": [
+   "négy",
+   "pult",
+   "öt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szoftver",
+  "display": null,
+  "hints": [
+   "kód",
+   "bug",
+   "cég"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szorgalom",
+  "display": null,
+  "hints": [
+   "méh",
+   "cél",
+   "rend"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szorongás",
+  "display": null,
+  "hints": [
+   "mell",
+   "lég",
+   "éj"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szünidő",
+  "display": null,
+  "hints": [
+   "strand",
+   "tél",
+   "kész"
+  ],
+  "level": 4
+ },
+ {
+  "word": "szűrő",
+  "display": null,
+  "hints": [
+   "lyuk",
+   "csepp",
+   "zacc"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tanulás",
+  "display": null,
+  "hints": [
+   "mag",
+   "fej",
+   "ül"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tanév",
+  "display": null,
+  "hints": [
+   "fél",
+   "két",
+   "nyit"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tarhonya",
+  "display": null,
+  "hints": [
+   "szem",
+   "gríz",
+   "rög"
+  ],
+  "level": 4
+ },
+ {
+  "word": "teke",
+  "display": null,
+  "hints": [
+   "báb",
+   "tíz",
+   "sáv"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tengerimalac",
+  "display": null,
+  "hints": [
+   "teszt",
+   "nyikk",
+   "fű"
+  ],
+  "level": 4
+ },
+ {
+  "word": "testépítés",
+  "display": null,
+  "hints": [
+   "por",
+   "has",
+   "bronz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tisztelet",
+  "display": null,
+  "hints": [
+   "fej",
+   "mély",
+   "rang"
+  ],
+  "level": 4
+ },
+ {
+  "word": "titkosítás",
+  "display": null,
+  "hints": [
+   "kulcs",
+   "zár",
+   "bit"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tolerancia",
+  "display": null,
+  "hints": [
+   "tűr",
+   "nyílt",
+   "szín"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tollfosztás",
+  "display": null,
+  "hints": [
+   "lúd",
+   "ágy",
+   "szár"
+  ],
+  "level": 4
+ },
+ {
+  "word": "torna",
+  "display": null,
+  "hints": [
+   "ló",
+   "szer",
+   "híd"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tragédia",
+  "display": null,
+  "hints": [
+   "kar",
+   "sors",
+   "tőr"
+  ],
+  "level": 4
+ },
+ {
+  "word": "turmix",
+  "display": null,
+  "hints": [
+   "gép",
+   "kés",
+   "zúz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tájkép",
+  "display": null,
+  "hints": [
+   "domb",
+   "sík",
+   "fény"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tálca",
+  "display": null,
+  "hints": [
+   "visz",
+   "ágy",
+   "sík"
+  ],
+  "level": 4
+ },
+ {
+  "word": "táncház",
+  "display": null,
+  "hints": [
+   "rop",
+   "lejt",
+   "prím"
+  ],
+  "level": 4
+ },
+ {
+  "word": "töpörtyű",
+  "display": null,
+  "hints": [
+   "pörc",
+   "bőr",
+   "prés"
+  ],
+  "level": 4
+ },
+ {
+  "word": "túrázás",
+  "display": null,
+  "hints": [
+   "jel",
+   "kék",
+   "zsák"
+  ],
+  "level": 4
+ },
+ {
+  "word": "túrógombóc",
+  "display": null,
+  "hints": [
+   "gömb",
+   "vaj",
+   "por"
+  ],
+  "level": 4
+ },
+ {
+  "word": "udvariasság",
+  "display": null,
+  "hints": [
+   "bók",
+   "tart",
+   "csók"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ulti",
+  "display": null,
+  "hints": [
+   "makk",
+   "tök",
+   "száz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "undor",
+  "display": null,
+  "hints": [
+   "nyál",
+   "hány",
+   "fúj"
+  ],
+  "level": 4
+ },
+ {
+  "word": "valószínűség",
+  "display": null,
+  "hints": [
+   "fej",
+   "dob",
+   "tipp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vargabéles",
+  "display": null,
+  "hints": [
+   "lap",
+   "szál",
+   "sült"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vas",
+  "display": null,
+  "hints": [
+   "szög",
+   "vér",
+   "sín"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vasvilla",
+  "display": null,
+  "hints": [
+   "szúr",
+   "ól",
+   "csűr"
+  ],
+  "level": 4
+ },
+ {
+  "word": "verbunk",
+  "display": null,
+  "hints": [
+   "had",
+   "csap",
+   "pénz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vetélkedő",
+  "display": null,
+  "hints": [
+   "gomb",
+   "szék",
+   "kör"
+  ],
+  "level": 4
+ },
+ {
+  "word": "virrasztás",
+  "display": null,
+  "hints": [
+   "éj",
+   "tor",
+   "őr"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vlog",
+  "display": null,
+  "hints": [
+   "film",
+   "bot",
+   "nap"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vágy",
+  "display": null,
+  "hints": [
+   "szomj",
+   "éh",
+   "kéj"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vállalkozás",
+  "display": null,
+  "hints": [
+   "cég",
+   "rajt",
+   "tét"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vállfa",
+  "display": null,
+  "hints": [
+   "drót",
+   "rúd",
+   "lóg"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vám",
+  "display": null,
+  "hints": [
+   "sor",
+   "rejt",
+   "őr"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vásár",
+  "display": null,
+  "hints": [
+   "pult",
+   "sült",
+   "kincs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "véső",
+  "display": null,
+  "hints": [
+   "kő",
+   "ék",
+   "fej"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vígjáték",
+  "display": null,
+  "hints": [
+   "kín",
+   "zűr",
+   "hopp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vízmérték",
+  "display": null,
+  "hints": [
+   "sík",
+   "gömb",
+   "sín"
+  ],
+  "level": 4
+ },
+ {
+  "word": "zserbó",
+  "display": null,
+  "hints": [
+   "máz",
+   "lap",
+   "tél"
+  ],
+  "level": 4
+ },
+ {
+  "word": "árpa",
+  "display": null,
+  "hints": [
+   "sör",
+   "gyöngy",
+   "szem"
+  ],
+  "level": 4
+ },
+ {
+  "word": "évforduló",
+  "display": null,
+  "hints": [
+   "kör",
+   "száz",
+   "rég"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ítélet",
+  "display": null,
+  "hints": [
+   "vád",
+   "fel",
+   "sors"
+  ],
+  "level": 4
+ },
+ {
+  "word": "önarckép",
+  "display": null,
+  "hints": [
+   "fül",
+   "én",
+   "fény"
+  ],
+  "level": 4
+ },
+ {
+  "word": "önkéntesség",
+  "display": null,
+  "hints": [
+   "bér",
+   "tett",
+   "nincs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "önzés",
+  "display": null,
+  "hints": [
+   "én",
+   "rész",
+   "bűn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "öszvér",
+  "display": null,
+  "hints": [
+   "fél",
+   "dac",
+   "hord"
+  ],
+  "level": 4
+ },
+ {
+  "word": "öttusa",
+  "display": null,
+  "hints": [
+   "vív",
+   "ló",
+   "lő"
+  ],
+  "level": 4
+ },
+ {
+  "word": "őszinteség",
+  "display": null,
+  "hints": [
+   "nyílt",
+   "szem",
+   "száj"
+  ],
+  "level": 4
+ }
+]

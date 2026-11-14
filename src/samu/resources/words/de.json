@@ -1,70 +1,10002 @@
-{
-  "1": [
-    "Hund", "Katze", "Pferd", "Kuh", "Schwein", "Schaf", "Ziege", "Ente", "Huhn", "Maus",
-    "Hase", "Bär", "Löwe", "Tiger", "Elefant", "Affe", "Fisch", "Vogel", "Frosch", "Schlange",
-    "Biene", "Eule", "Igel", "Pinguin", "Giraffe",
-    "Apfel", "Banane", "Birne", "Zitrone", "Kirsche", "Erdbeere", "Karotte", "Kartoffel", "Tomate", "Brot",
-    "Brezel", "Käse", "Butter", "Milch", "Ei", "Kuchen", "Keks", "Pizza", "Suppe", "Wurst",
-    "Wasser", "Kaffee", "Tee", "Honig", "Schokolade",
-    "Stuhl", "Tisch", "Bett", "Tür", "Fenster", "Lampe", "Uhr", "Handy", "Buch", "Stift",
-    "Tasse", "Teller", "Löffel", "Gabel", "Messer", "Flasche", "Ball", "Puppe", "Spiegel", "Kissen",
-    "Decke", "Kerze", "Schlüssel", "Tasche", "Brille",
-    "Auto", "Bus", "Zug", "Flugzeug", "Schiff", "Fahrrad", "Haus", "Schule", "Garten", "Baum",
-    "Blume", "Gras", "Sonne", "Mond", "Stern", "Regen", "Schnee", "Wolke", "Meer", "Fluss",
-    "Berg", "Strand", "Insel", "Wald", "Regenbogen",
-    "Hand", "Fuß", "Kopf", "Auge", "Nase", "Mund", "Ohr", "Haar", "Zahn", "Schuh",
-    "Socke", "Hut", "Hemd", "Kleid", "Jacke", "Geld", "Baby", "Mutter", "Vater", "König",
-    "Königin", "Gespenst", "Geburtstag", "Weihnachten", "Ostern"
+[
+ {
+  "word": "Affe",
+  "display": null,
+  "hints": [
+   "laust",
+   "Zoo",
+   "Mensch"
   ],
-  "2": [
-    "Küche", "Badezimmer", "Keller", "Dach", "Treppe", "Zaun", "Brücke", "Straße", "Dorf", "Stadt",
-    "Burg", "Kirche", "Krankenhaus", "Bibliothek", "Museum", "Flughafen", "Bahnhof", "Markt", "Restaurant", "Hotel",
-    "Bauernhof", "Zoo", "Spielplatz", "Kino", "Bäckerei",
-    "Gitarre", "Klavier", "Trommel", "Geige", "Kamera", "Computer", "Fernseher", "Radio", "Tastatur", "Kopfhörer",
-    "Batterie", "Magnet", "Leiter", "Hammer", "Schere", "Nadel", "Geldbörse", "Armbanduhr", "Ring", "Halskette",
-    "Rucksack", "Koffer", "Zelt", "Landkarte", "Regenschirm",
-    "Pilot", "Bauer", "Bäcker", "Polizist", "Feuerwehrmann", "Krankenpfleger", "Zahnarzt", "Kellner", "Sänger", "Maler",
-    "Tänzer", "Soldat", "Pirat", "Zauberer", "Hexe", "Prinzessin", "Roboter", "Astronaut", "Cowboy", "Clown",
-    "Koch", "Richter", "Lehrer", "Arzt", "Oma",
-    "Fußball", "Tennis", "Schwimmen", "Skifahren", "Joggen", "Schach", "Puzzle", "Picknick", "Urlaub", "Hochzeit",
-    "Party", "Konzert", "Zirkus", "Volksfest", "Frühstück", "Abendessen", "Mittagessen", "Butterbrot", "Hamburger", "Pfannkuchen",
-    "Popcorn", "Salat", "Spaghetti", "Joghurt", "Schnitzel",
-    "Vulkan", "Wüste", "Dschungel", "See", "Wasserfall", "Höhle", "Sturm", "Donner", "Blitz", "Wind",
-    "Nebel", "Eis", "Feuer", "Rauch", "Schatten", "Winter", "Sommer", "Herbst", "Frühling", "Morgen",
-    "Nacht", "Wochenende", "Kalender", "Zeitung", "Briefumschlag"
+  "level": 1
+ },
+ {
+  "word": "Angeln",
+  "display": null,
+  "hints": [
+   "Wurm",
+   "Schnur",
+   "Biss"
   ],
-  "3": [
-    "Dinosaurier", "Drache", "Einhorn", "Krake", "Hai", "Wal", "Delfin", "Krokodil", "Känguru", "Kamel",
-    "Papagei", "Eichhörnchen", "Schmetterling", "Spinne", "Mücke", "Schnecke", "Schildkröte", "Qualle", "Fledermaus", "Wolf",
-    "Fuchs", "Hirsch", "Adler", "Pfau", "Maulwurf",
-    "Leuchtturm", "Wolkenkratzer", "Tunnel", "Hafen", "Gefängnis", "Fabrik", "Labor", "Schloss", "Pyramide", "Tempel",
-    "Stadion", "Friedhof", "Supermarkt", "Apotheke", "Botschaft", "Parlament", "Universität", "Kindergarten", "Aufzug", "Rolltreppe",
-    "Schornstein", "Balkon", "Dachboden", "Tankstelle", "Rathaus",
-    "Mikroskop", "Fernrohr", "Kompass", "Thermometer", "Taschenrechner", "Drucker", "Staubsauger", "Spülmaschine", "Kühlschrank", "Mikrowelle",
-    "Toaster", "Wasserkocher", "Mixer", "Zahnbürste", "Zahnpasta", "Shampoo", "Seife", "Handtuch", "Schwamm", "Besen",
-    "Eimer", "Schubkarre", "Rasenmäher", "Schraubenzieher", "Vorhängeschloss",
-    "Reisepass", "Fahrkarte", "Quittung", "Rechnung", "Passwort", "Webseite", "Smartphone", "Selfie", "Podcast", "Video",
-    "Emoji", "Satellit", "Rakete", "Hubschrauber", "Unterseeboot", "Traktor", "Krankenwagen", "Motorrad", "Skateboard", "Fallschirm",
-    "Luftballon", "Anker", "Segel", "Motor", "Briefmarke",
-    "Erdbeben", "Tornado", "Hochwasser", "Lawine", "Sonnenfinsternis", "Sonnenaufgang", "Sonnenuntergang", "Horizont", "Galaxie", "Planet",
-    "Komet", "Schwerkraft", "Sauerstoff", "Diamant", "Gold", "Silber", "Kristall", "Marmor", "Gletscher", "Koralle",
-    "Perle", "Fossil", "Skelett", "Muskel", "Weltall"
+  "level": 1
+ },
+ {
+  "word": "Angst",
+  "display": null,
+  "hints": [
+   "Puls",
+   "bang",
+   "Schweiß"
   ],
-  "4": [
-    "Demokratie", "Freiheit", "Gerechtigkeit", "Ehrlichkeit", "Eifersucht", "Heimweh", "Neugier", "Geduld", "Mut", "Einsamkeit",
-    "Dankbarkeit", "Ehrgeiz", "Langeweile", "Peinlichkeit", "Rache", "Freundschaft", "Glück", "Wut", "Angst", "Hoffnung",
-    "Liebe", "Vertrauen", "Stolz", "Schuld", "Gemütlichkeit",
-    "Inflation", "Steuer", "Kredit", "Gehalt", "Haushalt", "Versicherung", "Pleite", "Investition", "Zinsen", "Gewinn",
-    "Versteigerung", "Werbung", "Wahl", "Regierung", "Präsident", "Verfassung", "Revolution", "Monarchie", "Diplomatie", "Vertrag",
-    "Demonstration", "Volksabstimmung", "Bürokratie", "Korruption", "Bundeskanzler",
-    "Evolution", "Photosynthese", "Elektrizität", "Strahlung", "Impfung", "Antibiotikum", "Allergie", "Stoffwechsel", "Gen", "Atom",
-    "Molekül", "Algorithmus", "Software", "Internet", "Verschlüsselung", "Hologramm", "Virus", "Bakterien", "Klima", "Umweltverschmutzung",
-    "Recycling", "Energie", "Magnetismus", "Reibung", "Echo",
-    "Philosophie", "Psychologie", "Mathematik", "Erdkunde", "Geschichte", "Dichtung", "Grammatik", "Archäologie", "Astronomie", "Architektur",
-    "Wirtschaft", "Biologie", "Chemie", "Physik", "Bildhauerei", "Oper", "Ballett", "Theater", "Orchester", "Sinfonie",
-    "Dokumentarfilm", "Biografie", "Roman", "Märchen", "Mythologie",
-    "Zufall", "Frist", "Aufschieberitis", "Alltag", "Tradition", "Aberglaube", "Gerücht", "Klatsch", "Kompromiss", "Entschuldigung",
-    "Versprechen", "Geheimnis", "Rätsel", "Abenteuer", "Erinnerung", "Traum", "Albtraum", "Fantasie", "Bauchgefühl", "Gewohnheit",
-    "Fehler", "Überraschung", "Meinung", "Streit", "Feierabend"
-  ]
-}
+  "level": 1
+ },
+ {
+  "word": "Apfel",
+  "display": null,
+  "hints": [
+   "Stamm",
+   "Most",
+   "Wurm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Arm",
+  "display": null,
+  "hints": [
+   "Reif",
+   "Band",
+   "Gips"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Arzt",
+  "display": null,
+  "hints": [
+   "Puls",
+   "Schein",
+   "Eid"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Aufzug",
+  "display": null,
+  "hints": [
+   "Lift",
+   "Schacht",
+   "Seil"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Auge",
+  "display": null,
+  "hints": [
+   "Lid",
+   "Blick",
+   "Netz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Auto",
+  "display": "Auto(mobil)",
+  "hints": [
+   "Blech",
+   "Stau",
+   "hupt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Axt",
+  "display": null,
+  "hints": [
+   "Beil",
+   "fällt",
+   "Klotz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Backen",
+  "display": null,
+  "hints": [
+   "Blech",
+   "Form",
+   "Grad"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bagger",
+  "display": null,
+  "hints": [
+   "Arm",
+   "See",
+   "Kies"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bahnhof",
+  "display": null,
+  "hints": [
+   "Gleis",
+   "Steig",
+   "Uhr"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Banane",
+  "display": null,
+  "hints": [
+   "krumm",
+   "Split",
+   "Mus"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Band",
+  "display": null,
+  "hints": [
+   "Gig",
+   "Tour",
+   "Crew"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bart",
+  "display": null,
+  "hints": [
+   "Schaum",
+   "Kinn",
+   "Zwerg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Basketball",
+  "display": null,
+  "hints": [
+   "Dunk",
+   "Brett",
+   "drei"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bauch",
+  "display": null,
+  "hints": [
+   "Speck",
+   "Bier",
+   "Tanz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bauer",
+  "display": null,
+  "hints": [
+   "Pflug",
+   "Mist",
+   "Schach"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bauernhof",
+  "display": null,
+  "hints": [
+   "Mist",
+   "Gut",
+   "Land"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Baum",
+  "display": null,
+  "hints": [
+   "Ring",
+   "Stamm",
+   "Harz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bein",
+  "display": null,
+  "hints": [
+   "Knie",
+   "Bruch",
+   "Stuhl"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Berg",
+  "display": null,
+  "hints": [
+   "Grat",
+   "Kreuz",
+   "Pass"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Besen",
+  "display": null,
+  "hints": [
+   "fegt",
+   "Flug",
+   "Stroh"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bett",
+  "display": null,
+  "hints": [
+   "Rost",
+   "Tuch",
+   "Schaf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Biene",
+  "display": null,
+  "hints": [
+   "Wachs",
+   "Stock",
+   "Schwarm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bier",
+  "display": null,
+  "hints": [
+   "Malz",
+   "Fass",
+   "Schaum"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bikini",
+  "display": null,
+  "hints": [
+   "zwei",
+   "Teil",
+   "knapp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Blitz",
+  "display": null,
+  "hints": [
+   "Strom",
+   "schlägt",
+   "Turm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Blume",
+  "display": null,
+  "hints": [
+   "Strauß",
+   "Beet",
+   "Duft"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Blut",
+  "display": null,
+  "hints": [
+   "Druck",
+   "Wurst",
+   "Spur"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Boot",
+  "display": null,
+  "hints": [
+   "Steg",
+   "Leck",
+   "Floß"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Boxen",
+  "display": null,
+  "hints": [
+   "Gong",
+   "Kinn",
+   "Seil"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Briefkasten",
+  "display": null,
+  "hints": [
+   "Schlitz",
+   "Schloss",
+   "Zeit"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Briefträger",
+  "display": null,
+  "hints": [
+   "Hund",
+   "Rad",
+   "Sack"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Brille",
+  "display": null,
+  "hints": [
+   "Steg",
+   "Horn",
+   "Sicht"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Brot",
+  "display": null,
+  "hints": [
+   "Laib",
+   "Teig",
+   "Schnitt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Brücke",
+  "display": null,
+  "hints": [
+   "Steg",
+   "Troll",
+   "Joch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bus",
+  "display": null,
+  "hints": [
+   "Halt",
+   "Schein",
+   "Spur"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bäcker",
+  "display": null,
+  "hints": [
+   "Mehl",
+   "vier",
+   "schiebt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bäckerei",
+  "display": null,
+  "hints": [
+   "Mehl",
+   "Duft",
+   "Blech"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Bär",
+  "display": null,
+  "hints": [
+   "Lachs",
+   "Bern",
+   "Pelz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Chat",
+  "display": null,
+  "hints": [
+   "Raum",
+   "Bot",
+   "blau"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Daumen",
+  "display": null,
+  "hints": [
+   "hoch",
+   "drückt",
+   "dreht"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Donner",
+  "display": null,
+  "hints": [
+   "grollt",
+   "Hall",
+   "Bass"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Dusche",
+  "display": null,
+  "hints": [
+   "Strahl",
+   "Gel",
+   "Kopf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Ehe",
+  "display": null,
+  "hints": [
+   "Bund",
+   "Schwur",
+   "Amt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Ei",
+  "display": null,
+  "hints": [
+   "Schaum",
+   "Nest",
+   "Hahn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Eis",
+  "display": null,
+  "hints": [
+   "Stiel",
+   "schleckt",
+   "Pol"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Eisbär",
+  "display": null,
+  "hints": [
+   "Pol",
+   "Nord",
+   "Haut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Elefant",
+  "display": null,
+  "hints": [
+   "Stoß",
+   "Zahn",
+   "merkt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Ente",
+  "display": null,
+  "hints": [
+   "Gans",
+   "Schwan",
+   "Flaum"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fahrrad",
+  "display": null,
+  "hints": [
+   "tritt",
+   "Gang",
+   "Schlauch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fallschirm",
+  "display": null,
+  "hints": [
+   "Seil",
+   "Tuch",
+   "Gurt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Familie",
+  "display": null,
+  "hints": [
+   "Stamm",
+   "Blut",
+   "Clan"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fenster",
+  "display": null,
+  "hints": [
+   "Sims",
+   "Kreuz",
+   "Bank"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fernsehen",
+  "display": null,
+  "hints": [
+   "Couch",
+   "Spot",
+   "Knopf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fernseher",
+  "display": null,
+  "hints": [
+   "zappt",
+   "Schirm",
+   "Film"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Feuerwehrauto",
+  "display": null,
+  "hints": [
+   "Schlauch",
+   "Brand",
+   "Tank"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Feuerwehrmann",
+  "display": null,
+  "hints": [
+   "Schlauch",
+   "Helm",
+   "Brand"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Feuerwerk",
+  "display": null,
+  "hints": [
+   "Rauch",
+   "Docht",
+   "Glanz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Finger",
+  "display": null,
+  "hints": [
+   "Ring",
+   "Druck",
+   "Hut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Flughafen",
+  "display": null,
+  "hints": [
+   "Zoll",
+   "Turm",
+   "Band"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Flugzeug",
+  "display": null,
+  "hints": [
+   "Jet",
+   "Bord",
+   "Gurt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fluss",
+  "display": null,
+  "hints": [
+   "Bett",
+   "Lauf",
+   "Furt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Friedhof",
+  "display": null,
+  "hints": [
+   "Gruft",
+   "Kranz",
+   "still"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Friseur",
+  "display": null,
+  "hints": [
+   "Schnitt",
+   "Klatsch",
+   "Stuhl"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Frosch",
+  "display": null,
+  "hints": [
+   "Prinz",
+   "Laich",
+   "Kuss"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fuchs",
+  "display": null,
+  "hints": [
+   "Gans",
+   "List",
+   "Bau"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fuß",
+  "display": null,
+  "hints": [
+   "Zeh",
+   "Ball",
+   "Pilz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Fußball",
+  "display": null,
+  "hints": [
+   "Elf",
+   "Pass",
+   "Pfiff"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Föhn",
+  "display": null,
+  "hints": [
+   "Berg",
+   "Süd",
+   "Wind"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Gabel",
+  "display": null,
+  "hints": [
+   "vier",
+   "Heu",
+   "Weg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Geburtstag",
+  "display": null,
+  "hints": [
+   "Jahr",
+   "Wunsch",
+   "alt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Gefängnis",
+  "display": null,
+  "hints": [
+   "Knast",
+   "Hof",
+   "Flucht"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Giraffe",
+  "display": null,
+  "hints": [
+   "Baum",
+   "Laub",
+   "Fleck"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Gold",
+  "display": null,
+  "hints": [
+   "Rausch",
+   "Sieb",
+   "Zahn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Golf",
+  "display": null,
+  "hints": [
+   "Par",
+   "Tee",
+   "Grün"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Grillen",
+  "display": null,
+  "hints": [
+   "Rost",
+   "Glut",
+   "Spieß"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Haar",
+  "display": null,
+  "hints": [
+   "Spalt",
+   "Zopf",
+   "grau"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Hai",
+  "display": null,
+  "hints": [
+   "Riff",
+   "Blut",
+   "weiß"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Halloween",
+  "display": null,
+  "hints": [
+   "süß",
+   "Streich",
+   "Herbst"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Hammer",
+  "display": null,
+  "hints": [
+   "Hai",
+   "Schmied",
+   "Stiel"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Hand",
+  "display": null,
+  "hints": [
+   "fünf",
+   "Faust",
+   "Druck"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Handschuh",
+  "display": null,
+  "hints": [
+   "wirft",
+   "Box",
+   "fünf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Hase",
+  "display": null,
+  "hints": [
+   "Ei",
+   "Wild",
+   "Kohl"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Haus",
+  "display": null,
+  "hints": [
+   "First",
+   "Heim",
+   "Bau"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Herz",
+  "display": null,
+  "hints": [
+   "Puls",
+   "Takt",
+   "pumpt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Himmel",
+  "display": null,
+  "hints": [
+   "Reich",
+   "Bett",
+   "Zelt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Honig",
+  "display": null,
+  "hints": [
+   "Wachs",
+   "Met",
+   "Topf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Hose",
+  "display": null,
+  "hints": [
+   "Bund",
+   "Latz",
+   "Schlag"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Hubschrauber",
+  "display": null,
+  "hints": [
+   "schwebt",
+   "Not",
+   "Berg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Huhn",
+  "display": null,
+  "hints": [
+   "Kamm",
+   "Brust",
+   "Grill"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Hund",
+  "display": null,
+  "hints": [
+   "Wolf",
+   "Sitz",
+   "Platz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Igel",
+  "display": null,
+  "hints": [
+   "Laub",
+   "Ball",
+   "Nacht"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Insel",
+  "display": null,
+  "hints": [
+   "Riff",
+   "Floß",
+   "Schatz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kaffee",
+  "display": null,
+  "hints": [
+   "Satz",
+   "Klatsch",
+   "Haus"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kartoffel",
+  "display": null,
+  "hints": [
+   "Keim",
+   "Brei",
+   "Sack"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Katze",
+  "display": null,
+  "hints": [
+   "Luchs",
+   "Korb",
+   "Streu"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kerze",
+  "display": null,
+  "hints": [
+   "Docht",
+   "Wachs",
+   "Stumpf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Ketchup",
+  "display": null,
+  "hints": [
+   "klopft",
+   "Mark",
+   "Klecks"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kindergarten",
+  "display": null,
+  "hints": [
+   "Sand",
+   "Bau",
+   "drei"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kino",
+  "display": null,
+  "hints": [
+   "Rang",
+   "Saal",
+   "Spot"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kirche",
+  "display": null,
+  "hints": [
+   "Schiff",
+   "Dorf",
+   "Maus"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kissen",
+  "display": null,
+  "hints": [
+   "Schlacht",
+   "Flaum",
+   "Zier"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Klo",
+  "display": null,
+  "hints": [
+   "spült",
+   "Thron",
+   "Pott"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Klopapier",
+  "display": null,
+  "hints": [
+   "Kauf",
+   "Blatt",
+   "drei"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Koch",
+  "display": null,
+  "hints": [
+   "Herd",
+   "Brei",
+   "Stern"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kochen",
+  "display": null,
+  "hints": [
+   "Herd",
+   "gar",
+   "Sud"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kopf",
+  "display": null,
+  "hints": [
+   "Hirn",
+   "Ball",
+   "Nuss"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Krankenhaus",
+  "display": null,
+  "hints": [
+   "Not",
+   "Gips",
+   "Saal"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Krankenwagen",
+  "display": null,
+  "hints": [
+   "Not",
+   "blau",
+   "Horn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Krawatte",
+  "display": null,
+  "hints": [
+   "Schlips",
+   "Chef",
+   "Bank"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Krieg",
+  "display": null,
+  "hints": [
+   "Front",
+   "Heer",
+   "Sold"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Krokodil",
+  "display": null,
+  "hints": [
+   "Nil",
+   "Sumpf",
+   "Ei"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kuh",
+  "display": null,
+  "hints": [
+   "Kalb",
+   "Stier",
+   "Alm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Käse",
+  "display": null,
+  "hints": [
+   "Loch",
+   "Schweiz",
+   "Lab"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Kühlschrank",
+  "display": null,
+  "hints": [
+   "Licht",
+   "brummt",
+   "Strom"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Lachen",
+  "display": null,
+  "hints": [
+   "Bauch",
+   "Gag",
+   "Hohn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Lampe",
+  "display": null,
+  "hints": [
+   "Schirm",
+   "Watt",
+   "Docht"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Lehrer",
+  "display": null,
+  "hints": [
+   "Pult",
+   "rot",
+   "Stoff"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Leiter",
+  "display": null,
+  "hints": [
+   "Holm",
+   "Pech",
+   "Dach"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Lesen",
+  "display": null,
+  "hints": [
+   "Satz",
+   "Blick",
+   "Text"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Liebe",
+  "display": null,
+  "hints": [
+   "Pfeil",
+   "Rausch",
+   "Bauch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Lied",
+  "display": null,
+  "hints": [
+   "Vers",
+   "Volk",
+   "Text"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Löffel",
+  "display": null,
+  "hints": [
+   "stirbt",
+   "Ohr",
+   "Holz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Löwe",
+  "display": null,
+  "hints": [
+   "Sphinx",
+   "Mut",
+   "Thron"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Malen",
+  "display": null,
+  "hints": [
+   "Strich",
+   "Öl",
+   "Wand"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Maus",
+  "display": null,
+  "hints": [
+   "Klick",
+   "Nest",
+   "Korn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Meer",
+  "display": null,
+  "hints": [
+   "Salz",
+   "Flut",
+   "Gischt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Messer",
+  "display": null,
+  "hints": [
+   "Heft",
+   "Schweiz",
+   "Stahl"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Miete",
+  "display": null,
+  "hints": [
+   "kalt",
+   "warm",
+   "Zins"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Milch",
+  "display": null,
+  "hints": [
+   "Rahm",
+   "Haut",
+   "Zahn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Mond",
+  "display": null,
+  "hints": [
+   "Flut",
+   "Wolf",
+   "neu"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Motorrad",
+  "display": null,
+  "hints": [
+   "Helm",
+   "Kluft",
+   "Bock"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Mund",
+  "display": null,
+  "hints": [
+   "Kuss",
+   "Maul",
+   "Schlund"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Nagel",
+  "display": null,
+  "hints": [
+   "trifft",
+   "Bett",
+   "Lack"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Nase",
+  "display": null,
+  "hints": [
+   "Rotz",
+   "Loch",
+   "lang"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Nudel",
+  "display": null,
+  "hints": [
+   "Grieß",
+   "Sieb",
+   "Biss"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Ohr",
+  "display": null,
+  "hints": [
+   "Schmalz",
+   "Ring",
+   "Wurm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Ohrring",
+  "display": null,
+  "hints": [
+   "Loch",
+   "Stich",
+   "Clip"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Oktoberfest",
+  "display": null,
+  "hints": [
+   "Zelt",
+   "Maß",
+   "Prost"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Ostern",
+  "display": null,
+  "hints": [
+   "Grab",
+   "Kreuz",
+   "Lamm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Palme",
+  "display": null,
+  "hints": [
+   "Nuss",
+   "Öl",
+   "Wut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Papier",
+  "display": null,
+  "hints": [
+   "Brei",
+   "Holz",
+   "Flug"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Park",
+  "display": null,
+  "hints": [
+   "Bank",
+   "Teich",
+   "Hain"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Party",
+  "display": null,
+  "hints": [
+   "Gast",
+   "Snack",
+   "Klub"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pfeffer",
+  "display": null,
+  "hints": [
+   "Korn",
+   "niest",
+   "Land"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pferd",
+  "display": null,
+  "hints": [
+   "Hengst",
+   "Ross",
+   "Gaul"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pilot",
+  "display": null,
+  "hints": [
+   "Jet",
+   "Funk",
+   "Kurs"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pilz",
+  "display": null,
+  "hints": [
+   "Hut",
+   "Gift",
+   "Korb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pinguin",
+  "display": null,
+  "hints": [
+   "Frack",
+   "Pol",
+   "Krill"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pinsel",
+  "display": null,
+  "hints": [
+   "Haar",
+   "Dachs",
+   "Strich"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pirat",
+  "display": null,
+  "hints": [
+   "Rum",
+   "Holz",
+   "Bein"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pizza",
+  "display": null,
+  "hints": [
+   "Holz",
+   "Rand",
+   "Box"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Polizeiauto",
+  "display": null,
+  "hints": [
+   "blau",
+   "Funk",
+   "Knast"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Polizist",
+  "display": null,
+  "hints": [
+   "Funk",
+   "Dienst",
+   "blau"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pommes",
+  "display": null,
+  "hints": [
+   "Stand",
+   "rot",
+   "weiß"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Popcorn",
+  "display": null,
+  "hints": [
+   "Mais",
+   "platzt",
+   "Box"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Puzzle",
+  "display": null,
+  "hints": [
+   "Rand",
+   "Form",
+   "Rest"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Pyramide",
+  "display": null,
+  "hints": [
+   "Grab",
+   "Sphinx",
+   "Nil"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Rakete",
+  "display": null,
+  "hints": [
+   "Mond",
+   "Schub",
+   "Mars"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Regen",
+  "display": null,
+  "hints": [
+   "Guss",
+   "Schirm",
+   "Wurm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Regenbogen",
+  "display": null,
+  "hints": [
+   "Topf",
+   "Gold",
+   "Strahl"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Regenschirm",
+  "display": null,
+  "hints": [
+   "Stock",
+   "spannt",
+   "Griff"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Rose",
+  "display": null,
+  "hints": [
+   "Dorn",
+   "Strauß",
+   "Kuss"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Salat",
+  "display": null,
+  "hints": [
+   "Kopf",
+   "Bar",
+   "Mix"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Salz",
+  "display": null,
+  "hints": [
+   "Meer",
+   "Sud",
+   "Gold"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Sand",
+  "display": null,
+  "hints": [
+   "Uhr",
+   "Burg",
+   "Korn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schach",
+  "display": null,
+  "hints": [
+   "Zug",
+   "Turm",
+   "matt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schaf",
+  "display": null,
+  "hints": [
+   "Hirt",
+   "Garn",
+   "zählt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schere",
+  "display": null,
+  "hints": [
+   "Stein",
+   "Krebs",
+   "Schnitt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schiff",
+  "display": null,
+  "hints": [
+   "Bug",
+   "Heck",
+   "Kiel"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schildkröte",
+  "display": null,
+  "hints": [
+   "Schutz",
+   "alt",
+   "Meer"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schlafanzug",
+  "display": null,
+  "hints": [
+   "Knopf",
+   "Hemd",
+   "Gast"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schlange",
+  "display": null,
+  "hints": [
+   "Gift",
+   "Haut",
+   "Biss"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schlitten",
+  "display": null,
+  "hints": [
+   "Hund",
+   "Ren",
+   "Bob"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schloss",
+  "display": null,
+  "hints": [
+   "Park",
+   "Prunk",
+   "Saal"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schlüssel",
+  "display": null,
+  "hints": [
+   "Bart",
+   "Bund",
+   "Loch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schnarchen",
+  "display": null,
+  "hints": [
+   "Holz",
+   "Krach",
+   "Mann"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schnecke",
+  "display": null,
+  "hints": [
+   "Schleim",
+   "Spur",
+   "Kohl"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schnee",
+  "display": null,
+  "hints": [
+   "Mann",
+   "schippt",
+   "Pflug"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schokolade",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "weiß",
+   "Stück"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schreiben",
+  "display": null,
+  "hints": [
+   "Kiel",
+   "Satz",
+   "Hand"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schuh",
+  "display": null,
+  "hints": [
+   "Horn",
+   "Paar",
+   "drückt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schule",
+  "display": null,
+  "hints": [
+   "Gong",
+   "Hof",
+   "Bank"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schwein",
+  "display": null,
+  "hints": [
+   "Sau",
+   "Schmalz",
+   "Glück"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Schwimmen",
+  "display": null,
+  "hints": [
+   "Bahn",
+   "Brust",
+   "Chlor"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Seife",
+  "display": null,
+  "hints": [
+   "Schaum",
+   "Duft",
+   "Kern"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Selfie",
+  "display": null,
+  "hints": [
+   "Stab",
+   "Arm",
+   "Mund"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Silvester",
+  "display": null,
+  "hints": [
+   "Blei",
+   "zwölf",
+   "Sekt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Singen",
+  "display": null,
+  "hints": [
+   "Ton",
+   "Hals",
+   "Chor"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Skifahren",
+  "display": null,
+  "hints": [
+   "Lift",
+   "Stock",
+   "Schwung"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Socke",
+  "display": null,
+  "hints": [
+   "Loch",
+   "Paar",
+   "fehlt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Sofa",
+  "display": null,
+  "hints": [
+   "faul",
+   "Film",
+   "Stoff"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Sonne",
+  "display": null,
+  "hints": [
+   "Stern",
+   "Brand",
+   "Fleck"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Spiegel",
+  "display": null,
+  "hints": [
+   "Wand",
+   "Pech",
+   "Glanz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Spielplatz",
+  "display": null,
+  "hints": [
+   "Sand",
+   "Turm",
+   "Netz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Spinne",
+  "display": null,
+  "hints": [
+   "acht",
+   "Fang",
+   "Gift"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Stadion",
+  "display": null,
+  "hints": [
+   "Fan",
+   "Rang",
+   "Flut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Stadt",
+  "display": null,
+  "hints": [
+   "Tor",
+   "Wall",
+   "Kern"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Staubsauger",
+  "display": null,
+  "hints": [
+   "Rohr",
+   "Schlauch",
+   "Krach"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Stern",
+  "display": null,
+  "hints": [
+   "Bild",
+   "Nord",
+   "fünf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Strand",
+  "display": null,
+  "hints": [
+   "Burg",
+   "Korb",
+   "Flut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Stuhl",
+  "display": null,
+  "hints": [
+   "Thron",
+   "Bank",
+   "Gang"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Supermarkt",
+  "display": null,
+  "hints": [
+   "Korb",
+   "Pfand",
+   "Gang"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Suppe",
+  "display": null,
+  "hints": [
+   "schöpft",
+   "Haar",
+   "Topf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Säge",
+  "display": null,
+  "hints": [
+   "Zahn",
+   "Kreis",
+   "Blatt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Tanzen",
+  "display": null,
+  "hints": [
+   "Takt",
+   "Schritt",
+   "Paar"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Taschenlampe",
+  "display": null,
+  "hints": [
+   "Zelt",
+   "Strahl",
+   "Wald"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Tauchen",
+  "display": null,
+  "hints": [
+   "Druck",
+   "Riff",
+   "Luft"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Taxi",
+  "display": null,
+  "hints": [
+   "Uhr",
+   "winkt",
+   "Stand"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Tee",
+  "display": null,
+  "hints": [
+   "zieht",
+   "Kraut",
+   "Sieb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Tennis",
+  "display": null,
+  "hints": [
+   "Ass",
+   "Satz",
+   "Sand"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Tiger",
+  "display": null,
+  "hints": [
+   "Strich",
+   "Sprung",
+   "Wald"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Tisch",
+  "display": null,
+  "hints": [
+   "Tuch",
+   "vier",
+   "Platz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Toaster",
+  "display": null,
+  "hints": [
+   "Schlitz",
+   "springt",
+   "Draht"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Tomate",
+  "display": null,
+  "hints": [
+   "Mark",
+   "Strauch",
+   "Wurf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Traktor",
+  "display": null,
+  "hints": [
+   "Pflug",
+   "Spur",
+   "Mist"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Tür",
+  "display": null,
+  "hints": [
+   "Knauf",
+   "Spalt",
+   "Schloss"
+  ],
+  "level": 1
+ },
+ {
+  "word": "U-Bahn",
+  "display": null,
+  "hints": [
+   "Schacht",
+   "Netz",
+   "Gleis"
+  ],
+  "level": 1
+ },
+ {
+  "word": "U-Boot",
+  "display": null,
+  "hints": [
+   "Turm",
+   "Rohr",
+   "Krieg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Uhr",
+  "display": null,
+  "hints": [
+   "Sand",
+   "Turm",
+   "Werk"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Urlaub",
+  "display": null,
+  "hints": [
+   "Pass",
+   "Flug",
+   "Chef"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Verstecken",
+  "display": null,
+  "hints": [
+   "Busch",
+   "Schrank",
+   "zehn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Vulkan",
+  "display": null,
+  "hints": [
+   "Schlot",
+   "Glut",
+   "Bims"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wahl",
+  "display": null,
+  "hints": [
+   "Kreuz",
+   "Sitz",
+   "Amt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wald",
+  "display": null,
+  "hints": [
+   "Forst",
+   "Hain",
+   "Specht"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Waschmaschine",
+  "display": null,
+  "hints": [
+   "dreht",
+   "Schaum",
+   "Bad"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wasserfall",
+  "display": null,
+  "hints": [
+   "Gischt",
+   "stürzt",
+   "Fels"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wecker",
+  "display": null,
+  "hints": [
+   "sechs",
+   "Schlag",
+   "Knopf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Weihnachten",
+  "display": null,
+  "hints": [
+   "Stall",
+   "Christ",
+   "Gans"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wein",
+  "display": null,
+  "hints": [
+   "Fass",
+   "Kork",
+   "Hang"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Weinen",
+  "display": null,
+  "hints": [
+   "Kloß",
+   "Salz",
+   "Rotz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wind",
+  "display": null,
+  "hints": [
+   "Bö",
+   "Rad",
+   "Föhn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wolf",
+  "display": null,
+  "hints": [
+   "Rom",
+   "Schaf",
+   "Fang"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wolke",
+  "display": null,
+  "hints": [
+   "Schaf",
+   "Dunst",
+   "Bruch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wurst",
+  "display": null,
+  "hints": [
+   "Darm",
+   "Senf",
+   "Brät"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Wüste",
+  "display": null,
+  "hints": [
+   "Durst",
+   "Dorn",
+   "Sturm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zahn",
+  "display": null,
+  "hints": [
+   "Fee",
+   "Milch",
+   "Gold"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zahnarzt",
+  "display": null,
+  "hints": [
+   "bohrt",
+   "Stuhl",
+   "Gold"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zahnbürste",
+  "display": null,
+  "hints": [
+   "Mund",
+   "Schaum",
+   "Stiel"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zebra",
+  "display": null,
+  "hints": [
+   "Weg",
+   "Gnu",
+   "Strich"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zelt",
+  "display": null,
+  "hints": [
+   "Pflock",
+   "Bier",
+   "Schnur"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zirkus",
+  "display": null,
+  "hints": [
+   "Zelt",
+   "Sand",
+   "Tusch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zitrone",
+  "display": null,
+  "hints": [
+   "Tee",
+   "Fisch",
+   "Gin"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zoo",
+  "display": null,
+  "hints": [
+   "Zaun",
+   "Gnu",
+   "Pfau"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zug",
+  "display": null,
+  "hints": [
+   "Lok",
+   "Takt",
+   "Plan"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zunge",
+  "display": null,
+  "hints": [
+   "Kuss",
+   "streckt",
+   "Rind"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Zwiebel",
+  "display": null,
+  "hints": [
+   "Schicht",
+   "Turm",
+   "Ring"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Adler",
+  "display": null,
+  "hints": [
+   "Horst",
+   "Bund",
+   "Fels"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Adventskalender",
+  "display": null,
+  "hints": [
+   "Zahl",
+   "Fach",
+   "Tag"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Ameise",
+  "display": null,
+  "hints": [
+   "Staat",
+   "Bau",
+   "trägt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Apotheke",
+  "display": null,
+  "hints": [
+   "rot",
+   "Not",
+   "Dienst"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Armbanduhr",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "tickt",
+   "Glied"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Autogramm",
+  "display": null,
+  "hints": [
+   "Zug",
+   "Wert",
+   "Schwung"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Backofen",
+  "display": null,
+  "hints": [
+   "Rohr",
+   "Blech",
+   "Grill"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Badewanne",
+  "display": null,
+  "hints": [
+   "Schaum",
+   "Rand",
+   "liegt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Balkon",
+  "display": null,
+  "hints": [
+   "Rang",
+   "Grill",
+   "Sims"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Ballett",
+  "display": null,
+  "hints": [
+   "Tüll",
+   "Schwan",
+   "spitz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Bambus",
+  "display": null,
+  "hints": [
+   "Rohr",
+   "Stab",
+   "hohl"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Basteln",
+  "display": null,
+  "hints": [
+   "Leim",
+   "Kork",
+   "Draht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Beerdigung",
+  "display": null,
+  "hints": [
+   "Gruft",
+   "Kranz",
+   "Psalm"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Bibliothek",
+  "display": null,
+  "hints": [
+   "leiht",
+   "still",
+   "Saal"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Biergarten",
+  "display": null,
+  "hints": [
+   "Maß",
+   "Kies",
+   "Bank"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Birne",
+  "display": null,
+  "hints": [
+   "Licht",
+   "Kopf",
+   "Schnaps"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Blumentopf",
+  "display": null,
+  "hints": [
+   "Ton",
+   "Loch",
+   "Sims"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Bonbon",
+  "display": null,
+  "hints": [
+   "lutscht",
+   "Hals",
+   "Glas"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Bratwurst",
+  "display": null,
+  "hints": [
+   "Rost",
+   "Senf",
+   "Kraut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Brettspiel",
+  "display": null,
+  "hints": [
+   "Feld",
+   "Box",
+   "Zug"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Burg",
+  "display": null,
+  "hints": [
+   "Wall",
+   "Sand",
+   "Pech"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Butter",
+  "display": null,
+  "hints": [
+   "Fass",
+   "Rahm",
+   "Alm"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Bügeln",
+  "display": null,
+  "hints": [
+   "Dampf",
+   "Brett",
+   "Knick"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Bürgermeister",
+  "display": null,
+  "hints": [
+   "Amt",
+   "Wahl",
+   "Band"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Camping",
+  "display": null,
+  "hints": [
+   "Pflock",
+   "Gas",
+   "Platz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Chor",
+  "display": null,
+  "hints": [
+   "Alt",
+   "Bass",
+   "Satz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Christkind",
+  "display": null,
+  "hints": [
+   "blond",
+   "Glanz",
+   "Wunsch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Comic",
+  "display": null,
+  "hints": [
+   "Strip",
+   "Peng",
+   "Held"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Dachboden",
+  "display": null,
+  "hints": [
+   "Staub",
+   "First",
+   "Geist"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Darts",
+  "display": null,
+  "hints": [
+   "Bull",
+   "Pub",
+   "null"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Diamant",
+  "display": null,
+  "hints": [
+   "Schliff",
+   "Druck",
+   "Blut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Diebstahl",
+  "display": null,
+  "hints": [
+   "Griff",
+   "Schloss",
+   "Nacht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Dirndl",
+  "display": null,
+  "hints": [
+   "links",
+   "rechts",
+   "Zelt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Disco",
+  "display": null,
+  "hints": [
+   "Fox",
+   "Glanz",
+   "Dreh"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Döner",
+  "display": null,
+  "hints": [
+   "Spieß",
+   "dreht",
+   "Brot"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Eichhörnchen",
+  "display": null,
+  "hints": [
+   "Nuss",
+   "Ast",
+   "Wald"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Einkaufen",
+  "display": null,
+  "hints": [
+   "Bon",
+   "Korb",
+   "Gang"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Einmaleins",
+  "display": null,
+  "hints": [
+   "zehn",
+   "Kopf",
+   "Drill"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Eishockey",
+  "display": null,
+  "hints": [
+   "Puck",
+   "Check",
+   "Bank"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Elektriker",
+  "display": null,
+  "hints": [
+   "Schlag",
+   "Volt",
+   "Pol"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Elfmeter",
+  "display": null,
+  "hints": [
+   "Punkt",
+   "Foul",
+   "Nerv"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Ellbogen",
+  "display": null,
+  "hints": [
+   "Stoß",
+   "Knick",
+   "drängt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Emoji",
+  "display": null,
+  "hints": [
+   "gelb",
+   "rund",
+   "Gruß"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Erdbeere",
+  "display": null,
+  "hints": [
+   "Sekt",
+   "Rahm",
+   "Kern"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Erde",
+  "display": null,
+  "hints": [
+   "Kern",
+   "Grund",
+   "Pol"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Esel",
+  "display": null,
+  "hints": [
+   "Maul",
+   "Pack",
+   "Stroh"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Eule",
+  "display": null,
+  "hints": [
+   "Kauz",
+   "klug",
+   "Maus"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Fangen",
+  "display": null,
+  "hints": [
+   "dran",
+   "Klaps",
+   "Hof"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Fasching",
+  "display": null,
+  "hints": [
+   "Narr",
+   "Prunk",
+   "Zug"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Federball",
+  "display": null,
+  "hints": [
+   "Kork",
+   "Gans",
+   "Wind"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Ferien",
+  "display": null,
+  "hints": [
+   "sechs",
+   "Schluss",
+   "Kind"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Fernglas",
+  "display": null,
+  "hints": [
+   "Feld",
+   "Zoom",
+   "Jagd"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Fernweh",
+  "display": null,
+  "hints": [
+   "Pass",
+   "Flug",
+   "Ruf"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Festival",
+  "display": null,
+  "hints": [
+   "Zelt",
+   "Schlamm",
+   "Camp"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Fischer",
+  "display": null,
+  "hints": [
+   "Netz",
+   "Kahn",
+   "Butt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Flamingo",
+  "display": null,
+  "hints": [
+   "Krebs",
+   "Salz",
+   "Schlamm"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Flasche",
+  "display": null,
+  "hints": [
+   "Hals",
+   "Kork",
+   "Pfand"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Fledermaus",
+  "display": null,
+  "hints": [
+   "Schall",
+   "Graf",
+   "Blut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Flitterwochen",
+  "display": null,
+  "hints": [
+   "Mond",
+   "frisch",
+   "Braut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Floh",
+  "display": null,
+  "hints": [
+   "Markt",
+   "Sack",
+   "Ohr"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Flohmarkt",
+  "display": null,
+  "hints": [
+   "Tand",
+   "Kram",
+   "Ramsch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Flüstern",
+  "display": null,
+  "hints": [
+   "Hauch",
+   "Ohr",
+   "Nacht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Freude",
+  "display": null,
+  "hints": [
+   "Sprung",
+   "Glanz",
+   "Schrei"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Freundschaft",
+  "display": null,
+  "hints": [
+   "Band",
+   "Pakt",
+   "Blut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Frieden",
+  "display": null,
+  "hints": [
+   "Pakt",
+   "Zweig",
+   "Schluss"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Garage",
+  "display": null,
+  "hints": [
+   "Tor",
+   "Band",
+   "Werk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Garten",
+  "display": null,
+  "hints": [
+   "Zaun",
+   "Zwerg",
+   "Laub"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Gedicht",
+  "display": null,
+  "hints": [
+   "Vers",
+   "Maß",
+   "Takt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Gehirn",
+  "display": null,
+  "hints": [
+   "grau",
+   "Nerv",
+   "Schmalz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Geldbeutel",
+  "display": null,
+  "hints": [
+   "Cent",
+   "Schein",
+   "Fach"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Geschichte",
+  "display": null,
+  "hints": [
+   "Burg",
+   "einst",
+   "Spur"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Gewitter",
+  "display": null,
+  "hints": [
+   "schwül",
+   "Front",
+   "Strom"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Glas",
+  "display": null,
+  "hints": [
+   "Sand",
+   "Prost",
+   "bricht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Glück",
+  "display": null,
+  "hints": [
+   "Klee",
+   "Schwein",
+   "Pilz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Glühbirne",
+  "display": null,
+  "hints": [
+   "Watt",
+   "Draht",
+   "Gas"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Glühwein",
+  "display": null,
+  "hints": [
+   "Markt",
+   "Zimt",
+   "Stand"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Gummibär",
+  "display": null,
+  "hints": [
+   "kaut",
+   "Rind",
+   "Bonn"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Gähnen",
+  "display": null,
+  "hints": [
+   "Hand",
+   "Maul",
+   "Luft"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Gänseblümchen",
+  "display": null,
+  "hints": [
+   "Kranz",
+   "zupft",
+   "liebt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Gürtel",
+  "display": null,
+  "hints": [
+   "Loch",
+   "schwarz",
+   "eng"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hagel",
+  "display": null,
+  "hints": [
+   "Korn",
+   "Blech",
+   "Golf"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hals",
+  "display": null,
+  "hints": [
+   "Schal",
+   "Bruch",
+   "Weh"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Halskette",
+  "display": null,
+  "hints": [
+   "Glied",
+   "Kreuz",
+   "Schloss"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hamster",
+  "display": null,
+  "hints": [
+   "Back",
+   "Rad",
+   "Kauf"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Handball",
+  "display": null,
+  "hints": [
+   "Kreis",
+   "Harz",
+   "Sprung"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Handtasche",
+  "display": null,
+  "hints": [
+   "kramt",
+   "Gurt",
+   "Lack"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Handtuch",
+  "display": null,
+  "hints": [
+   "wirft",
+   "Strand",
+   "Pool"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hass",
+  "display": null,
+  "hints": [
+   "Gift",
+   "Groll",
+   "Feind"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hausaufgaben",
+  "display": null,
+  "hints": [
+   "Hund",
+   "Frist",
+   "Heft"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Heiligabend",
+  "display": null,
+  "hints": [
+   "Stall",
+   "Wurst",
+   "still"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Heimweh",
+  "display": null,
+  "hints": [
+   "Nest",
+   "Brief",
+   "Bett"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hemd",
+  "display": null,
+  "hints": [
+   "Schlips",
+   "Hals",
+   "steif"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hirsch",
+  "display": null,
+  "hints": [
+   "Brunft",
+   "röhrt",
+   "Kuh"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hochzeit",
+  "display": null,
+  "hints": [
+   "Bund",
+   "Schwur",
+   "Reis"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Holz",
+  "display": null,
+  "hints": [
+   "Span",
+   "Ring",
+   "Wurm"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Homeoffice",
+  "display": null,
+  "hints": [
+   "Couch",
+   "Hund",
+   "Cam"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hotel",
+  "display": null,
+  "hints": [
+   "Stern",
+   "Lift",
+   "Spa"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Hut",
+  "display": null,
+  "hints": [
+   "ab",
+   "Filz",
+   "Band"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Höhle",
+  "display": null,
+  "hints": [
+   "Tropf",
+   "Bär",
+   "Ur"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Iglu",
+  "display": null,
+  "hints": [
+   "Block",
+   "Nord",
+   "Hund"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Internet",
+  "display": null,
+  "hints": [
+   "Web",
+   "Link",
+   "Funk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Jagd",
+  "display": null,
+  "hints": [
+   "Pirsch",
+   "Horn",
+   "Sitz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Joggen",
+  "display": null,
+  "hints": [
+   "Puls",
+   "Park",
+   "früh"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Jonglieren",
+  "display": null,
+  "hints": [
+   "drei",
+   "Takt",
+   "Fang"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Jäger",
+  "display": null,
+  "hints": [
+   "Horn",
+   "Pirsch",
+   "Hund"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kakao",
+  "display": null,
+  "hints": [
+   "Haut",
+   "Baum",
+   "Schaum"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kaktus",
+  "display": null,
+  "hints": [
+   "Sand",
+   "Durst",
+   "Hut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kamel",
+  "display": null,
+  "hints": [
+   "Fett",
+   "spuckt",
+   "zwei"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kamm",
+  "display": null,
+  "hints": [
+   "Hahn",
+   "Laus",
+   "Berg"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kapitän",
+  "display": null,
+  "hints": [
+   "Bord",
+   "Kurs",
+   "Bart"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Karaoke",
+  "display": null,
+  "hints": [
+   "Text",
+   "Bar",
+   "schief"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Karotte",
+  "display": null,
+  "hints": [
+   "Schnee",
+   "Pferd",
+   "Sicht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Keller",
+  "display": null,
+  "hints": [
+   "Wein",
+   "Kohl",
+   "feucht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kinderwagen",
+  "display": null,
+  "hints": [
+   "schiebt",
+   "Schlaf",
+   "Park"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kirsche",
+  "display": null,
+  "hints": [
+   "Stein",
+   "Wald",
+   "Paar"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kitzeln",
+  "display": null,
+  "hints": [
+   "Zeh",
+   "Reiz",
+   "Bauch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Klassenfahrt",
+  "display": null,
+  "hints": [
+   "Heim",
+   "Bett",
+   "Streich"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kleid",
+  "display": null,
+  "hints": [
+   "Saum",
+   "Braut",
+   "Ball"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Klettern",
+  "display": null,
+  "hints": [
+   "Griff",
+   "Gurt",
+   "Tritt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Klingel",
+  "display": null,
+  "hints": [
+   "Knopf",
+   "Schild",
+   "Streich"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Knie",
+  "display": null,
+  "hints": [
+   "Strumpf",
+   "Band",
+   "Fall"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Knoblauch",
+  "display": null,
+  "hints": [
+   "Graf",
+   "Zeh",
+   "Mund"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Knochen",
+  "display": null,
+  "hints": [
+   "Mark",
+   "Kalk",
+   "Gips"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Knopf",
+  "display": null,
+  "hints": [
+   "Loch",
+   "Druck",
+   "Ohr"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kohle",
+  "display": null,
+  "hints": [
+   "Ruß",
+   "Geld",
+   "Pott"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kompass",
+  "display": null,
+  "hints": [
+   "Pfad",
+   "Kurs",
+   "Pol"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Konzert",
+  "display": null,
+  "hints": [
+   "Saal",
+   "Tour",
+   "Gig"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kran",
+  "display": null,
+  "hints": [
+   "Seil",
+   "Turm",
+   "Kai"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kreuzworträtsel",
+  "display": null,
+  "hints": [
+   "Feld",
+   "quer",
+   "Spalt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Krimi",
+  "display": null,
+  "hints": [
+   "Spur",
+   "Tat",
+   "Fall"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kutsche",
+  "display": null,
+  "hints": [
+   "Bock",
+   "Braut",
+   "Prinz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Känguru",
+  "display": null,
+  "hints": [
+   "boxt",
+   "Schwanz",
+   "Kind"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Kürbis",
+  "display": null,
+  "hints": [
+   "Kern",
+   "Licht",
+   "Geist"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Leder",
+  "display": null,
+  "hints": [
+   "gerbt",
+   "Lack",
+   "Gurt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Lederhose",
+  "display": null,
+  "hints": [
+   "Hirsch",
+   "Gams",
+   "Latz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Leuchtturm",
+  "display": null,
+  "hints": [
+   "Riff",
+   "Kap",
+   "dreht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Liebeskummer",
+  "display": null,
+  "hints": [
+   "Eis",
+   "Song",
+   "Couch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Lotto",
+  "display": null,
+  "hints": [
+   "Schein",
+   "sechs",
+   "Fee"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Lupe",
+  "display": null,
+  "hints": [
+   "brennt",
+   "Spur",
+   "Mark"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Löwenzahn",
+  "display": null,
+  "hints": [
+   "bläst",
+   "Schirm",
+   "Milch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Mais",
+  "display": null,
+  "hints": [
+   "Pop",
+   "Bart",
+   "Chips"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Maler",
+  "display": null,
+  "hints": [
+   "Lack",
+   "Kalk",
+   "Gips"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Marathon",
+  "display": null,
+  "hints": [
+   "Wand",
+   "Durst",
+   "Zeit"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Marienkäfer",
+  "display": null,
+  "hints": [
+   "Glück",
+   "Laus",
+   "Hand"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Markt",
+  "display": null,
+  "hints": [
+   "Stand",
+   "Floh",
+   "Korb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Marmelade",
+  "display": null,
+  "hints": [
+   "Glas",
+   "Mus",
+   "Keks"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Mathe",
+  "display": "Mathe(matik)",
+  "hints": [
+   "Pi",
+   "Bruch",
+   "Kreis"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Mauerfall",
+  "display": null,
+  "hints": [
+   "Ost",
+   "neun",
+   "Sekt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Maulwurf",
+  "display": null,
+  "hints": [
+   "Bau",
+   "blind",
+   "Gang"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Metzger",
+  "display": null,
+  "hints": [
+   "Beil",
+   "Block",
+   "Darm"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Mikrowelle",
+  "display": null,
+  "hints": [
+   "dreht",
+   "Ding",
+   "Watt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Minigolf",
+  "display": null,
+  "hints": [
+   "Bahn",
+   "Park",
+   "Schlag"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Museum",
+  "display": null,
+  "hints": [
+   "Saal",
+   "Glas",
+   "Schau"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Musik",
+  "display": null,
+  "hints": [
+   "Klang",
+   "Takt",
+   "Dur"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Muttertag",
+  "display": null,
+  "hints": [
+   "Mai",
+   "Strauß",
+   "Dank"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Märchen",
+  "display": null,
+  "hints": [
+   "einst",
+   "Grimm",
+   "Schloss"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Mücke",
+  "display": null,
+  "hints": [
+   "Netz",
+   "Moor",
+   "Haut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Mülleimer",
+  "display": null,
+  "hints": [
+   "Fuß",
+   "Sack",
+   "trennt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Müsli",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "Korn",
+   "Brei"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Mütze",
+  "display": null,
+  "hints": [
+   "strickt",
+   "Ohr",
+   "Schild"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Nabel",
+  "display": null,
+  "hints": [
+   "Schnur",
+   "Welt",
+   "Ring"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Nashorn",
+  "display": null,
+  "hints": [
+   "Stirn",
+   "Wild",
+   "Schlamm"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Nationalhymne",
+  "display": null,
+  "hints": [
+   "Hand",
+   "Stand",
+   "Text"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Nebel",
+  "display": null,
+  "hints": [
+   "Dunst",
+   "Bank",
+   "Horn"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Nähen",
+  "display": null,
+  "hints": [
+   "Saum",
+   "Zwirn",
+   "Stich"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Orange",
+  "display": null,
+  "hints": [
+   "Spalt",
+   "Schnitz",
+   "Punsch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Panik",
+  "display": null,
+  "hints": [
+   "Puls",
+   "Flucht",
+   "Kopf"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Panzer",
+  "display": null,
+  "hints": [
+   "Turm",
+   "Rohr",
+   "Schutz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Papagei",
+  "display": null,
+  "hints": [
+   "spricht",
+   "Schiff",
+   "Lied"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Passwort",
+  "display": null,
+  "hints": [
+   "Stern",
+   "Hash",
+   "Schloss"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Perle",
+  "display": null,
+  "hints": [
+   "Sand",
+   "Schnur",
+   "Sau"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Pfanne",
+  "display": null,
+  "hints": [
+   "Stiel",
+   "haut",
+   "Guss"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Pfannkuchen",
+  "display": null,
+  "hints": [
+   "wirft",
+   "Turm",
+   "dünn"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Pfau",
+  "display": null,
+  "hints": [
+   "Rad",
+   "stolz",
+   "schreit"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Pfeifen",
+  "display": null,
+  "hints": [
+   "spitz",
+   "Hund",
+   "Ruf"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Pfütze",
+  "display": null,
+  "hints": [
+   "spritzt",
+   "springt",
+   "Schuh"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Picknick",
+  "display": null,
+  "hints": [
+   "Korb",
+   "Plaid",
+   "Gras"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Poker",
+  "display": null,
+  "hints": [
+   "Bluff",
+   "Flush",
+   "Blind"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Prüfung",
+  "display": null,
+  "hints": [
+   "Nerv",
+   "Stoff",
+   "Frist"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Puppentheater",
+  "display": null,
+  "hints": [
+   "Schnur",
+   "Hand",
+   "Dieb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Putzen",
+  "display": null,
+  "hints": [
+   "Schwamm",
+   "Glanz",
+   "Mopp"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Rap",
+  "display": null,
+  "hints": [
+   "Flow",
+   "Reim",
+   "Gang"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Reißverschluss",
+  "display": null,
+  "hints": [
+   "Zahn",
+   "Zug",
+   "klemmt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Richter",
+  "display": null,
+  "hints": [
+   "Spruch",
+   "Saal",
+   "Bank"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Roller",
+  "display": null,
+  "hints": [
+   "tritt",
+   "Strom",
+   "Helm"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Rollstuhl",
+  "display": null,
+  "hints": [
+   "Rad",
+   "schiebt",
+   "Lift"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Rucksack",
+  "display": null,
+  "hints": [
+   "Gurt",
+   "Tour",
+   "Berg"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Rudern",
+  "display": null,
+  "hints": [
+   "Takt",
+   "Acht",
+   "Blatt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schal",
+  "display": null,
+  "hints": [
+   "Fan",
+   "strickt",
+   "Club"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schaukeln",
+  "display": null,
+  "hints": [
+   "Seil",
+   "Schwung",
+   "Brett"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Scheidung",
+  "display": null,
+  "hints": [
+   "Recht",
+   "Teil",
+   "halb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schlamm",
+  "display": null,
+  "hints": [
+   "Sumpf",
+   "Bad",
+   "Schwein"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schmetterling",
+  "display": null,
+  "hints": [
+   "Stil",
+   "Staub",
+   "Bauch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schnitzel",
+  "display": null,
+  "hints": [
+   "Wien",
+   "Kalb",
+   "klopft"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schnitzeljagd",
+  "display": null,
+  "hints": [
+   "Pfeil",
+   "Spur",
+   "Code"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schornsteinfeger",
+  "display": null,
+  "hints": [
+   "Glück",
+   "Ruß",
+   "Hut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schrank",
+  "display": null,
+  "hints": [
+   "Fach",
+   "Wand",
+   "Spind"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schraube",
+  "display": null,
+  "hints": [
+   "Kreuz",
+   "Schlitz",
+   "Gang"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Schwan",
+  "display": null,
+  "hints": [
+   "Tanz",
+   "Hals",
+   "stolz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "See",
+  "display": null,
+  "hints": [
+   "Steg",
+   "Schilf",
+   "Bucht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Segelboot",
+  "display": null,
+  "hints": [
+   "Mast",
+   "Kiel",
+   "Bö"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Segeln",
+  "display": null,
+  "hints": [
+   "Bug",
+   "Luv",
+   "Lee"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Senf",
+  "display": null,
+  "hints": [
+   "Korn",
+   "gibt",
+   "scharf"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Silber",
+  "display": null,
+  "hints": [
+   "Platz",
+   "zwei",
+   "Schmied"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Skispringen",
+  "display": null,
+  "hints": [
+   "Tisch",
+   "Wind",
+   "Punkt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Sonnenblume",
+  "display": null,
+  "hints": [
+   "Kern",
+   "Öl",
+   "dreht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Speck",
+  "display": null,
+  "hints": [
+   "Rauch",
+   "Maus",
+   "Bauch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Stabhochsprung",
+  "display": null,
+  "hints": [
+   "Box",
+   "Glas",
+   "Schwung"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Staffel",
+  "display": null,
+  "hints": [
+   "Stab",
+   "Hand",
+   "Teil"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Steak",
+  "display": null,
+  "hints": [
+   "Rind",
+   "Blut",
+   "Rost"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Stein",
+  "display": null,
+  "hints": [
+   "Kies",
+   "Zeit",
+   "Bruch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Stiefel",
+  "display": null,
+  "hints": [
+   "Schaft",
+   "Sankt",
+   "Bier"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Storch",
+  "display": null,
+  "hints": [
+   "Nest",
+   "Kind",
+   "Dach"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Straßenbahn",
+  "display": null,
+  "hints": [
+   "Tram",
+   "Draht",
+   "Wien"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Stress",
+  "display": null,
+  "hints": [
+   "Puls",
+   "Frist",
+   "Takt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Stricken",
+  "display": null,
+  "hints": [
+   "links",
+   "rechts",
+   "Garn"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Sturm",
+  "display": null,
+  "hints": [
+   "Bö",
+   "Tief",
+   "Glas"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Surfen",
+  "display": null,
+  "hints": [
+   "Riff",
+   "Gischt",
+   "Brett"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Tanne",
+  "display": null,
+  "hints": [
+   "Harz",
+   "Christ",
+   "Fest"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Taschengeld",
+  "display": null,
+  "hints": [
+   "Schwein",
+   "Eis",
+   "Cent"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Taschenmesser",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "klappt",
+   "rot"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Taufe",
+  "display": null,
+  "hints": [
+   "Fluss",
+   "Bund",
+   "Christ"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Tauziehen",
+  "display": null,
+  "hints": [
+   "Strick",
+   "Band",
+   "Fall"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Teppich",
+  "display": null,
+  "hints": [
+   "fliegt",
+   "knüpft",
+   "rot"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Theater",
+  "display": null,
+  "hints": [
+   "Akt",
+   "Rang",
+   "Text"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Tischtennis",
+  "display": null,
+  "hints": [
+   "Schnitt",
+   "Spin",
+   "Satz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Traube",
+  "display": null,
+  "hints": [
+   "Most",
+   "Hang",
+   "Fuchs"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Treppe",
+  "display": null,
+  "hints": [
+   "Witz",
+   "Lauf",
+   "Flur"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Trinkgeld",
+  "display": null,
+  "hints": [
+   "Wirt",
+   "Bar",
+   "rund"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Turm",
+  "display": null,
+  "hints": [
+   "schief",
+   "Uhr",
+   "Wacht"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Umarmung",
+  "display": null,
+  "hints": [
+   "Bär",
+   "fest",
+   "Brust"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Valentinstag",
+  "display": null,
+  "hints": [
+   "Paar",
+   "Pfeil",
+   "rot"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Verlobung",
+  "display": null,
+  "hints": [
+   "Knie",
+   "ja",
+   "Braut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Volleyball",
+  "display": null,
+  "hints": [
+   "Block",
+   "Sand",
+   "Satz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Vorhang",
+  "display": null,
+  "hints": [
+   "Ring",
+   "fällt",
+   "Akt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Wal",
+  "display": null,
+  "hints": [
+   "Tran",
+   "Krill",
+   "Bart"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Wandern",
+  "display": null,
+  "hints": [
+   "Pfad",
+   "Rast",
+   "Stock"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Weihnachtsmarkt",
+  "display": null,
+  "hints": [
+   "Punsch",
+   "Stand",
+   "Zimt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Weltmeisterschaft",
+  "display": null,
+  "hints": [
+   "vier",
+   "Cup",
+   "Stern"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Windmühle",
+  "display": null,
+  "hints": [
+   "Kampf",
+   "Korn",
+   "Strom"
+  ],
+  "level": 2
+ },
+ {
+  "word": "WLAN",
+  "display": null,
+  "hints": [
+   "Funk",
+   "Code",
+   "Box"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Wohnmobil",
+  "display": null,
+  "hints": [
+   "Camp",
+   "Klo",
+   "Herd"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Wolkenkratzer",
+  "display": null,
+  "hints": [
+   "Lift",
+   "Stock",
+   "Bau"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Wolle",
+  "display": null,
+  "hints": [
+   "Schur",
+   "spinnt",
+   "Filz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Wut",
+  "display": null,
+  "hints": [
+   "Bauch",
+   "Puls",
+   "Dampf"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Yoga",
+  "display": null,
+  "hints": [
+   "Om",
+   "Hund",
+   "Baum"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Zaubern",
+  "display": null,
+  "hints": [
+   "Hut",
+   "Tuch",
+   "Stab"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Zeh",
+  "display": null,
+  "hints": [
+   "Ring",
+   "Sand",
+   "Tanz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Ziege",
+  "display": null,
+  "hints": [
+   "Geiß",
+   "Alm",
+   "Kitz"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Zocken",
+  "display": null,
+  "hints": [
+   "Pad",
+   "Boss",
+   "Lag"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Abi",
+  "display": "Abi(tur)",
+  "hints": [
+   "Streich",
+   "Ball",
+   "Schnitt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Abseits",
+  "display": null,
+  "hints": [
+   "Pass",
+   "Strich",
+   "Arm"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Absturz",
+  "display": null,
+  "hints": [
+   "blau",
+   "Bug",
+   "Rausch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Advent",
+  "display": null,
+  "hints": [
+   "vier",
+   "Kranz",
+   "Christ"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Amboss",
+  "display": null,
+  "hints": [
+   "Schmied",
+   "Ohr",
+   "Glut"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Anzug",
+  "display": null,
+  "hints": [
+   "Maß",
+   "Schlips",
+   "Chef"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Applaus",
+  "display": null,
+  "hints": [
+   "Lob",
+   "Saal",
+   "Dank"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Arbeitslosigkeit",
+  "display": null,
+  "hints": [
+   "Amt",
+   "Zahl",
+   "kurz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Armut",
+  "display": null,
+  "hints": [
+   "Schicht",
+   "Rand",
+   "Pfand"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Astronomie",
+  "display": null,
+  "hints": [
+   "Rohr",
+   "Bahn",
+   "Jahr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Aufräumen",
+  "display": null,
+  "hints": [
+   "Platz",
+   "Schrank",
+   "Kram"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Batterie",
+  "display": null,
+  "hints": [
+   "Pol",
+   "Plus",
+   "Zink"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Bauarbeiter",
+  "display": null,
+  "hints": [
+   "Helm",
+   "Kran",
+   "Schutt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Bergsteigen",
+  "display": null,
+  "hints": [
+   "Kreuz",
+   "Seil",
+   "dünn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Bernstein",
+  "display": null,
+  "hints": [
+   "Harz",
+   "Strand",
+   "Ost"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Beton",
+  "display": null,
+  "hints": [
+   "mischt",
+   "Kies",
+   "Gold"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Biathlon",
+  "display": null,
+  "hints": [
+   "Puls",
+   "Ziel",
+   "fünf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Biber",
+  "display": null,
+  "hints": [
+   "Damm",
+   "Burg",
+   "Zahn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Bilderrahmen",
+  "display": null,
+  "hints": [
+   "Glas",
+   "Gold",
+   "schief"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Bingo",
+  "display": null,
+  "hints": [
+   "Saal",
+   "Ruf",
+   "Stift"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Bio",
+  "display": "Bio(logie)",
+  "hints": [
+   "Art",
+   "Keim",
+   "Gen"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Birke",
+  "display": null,
+  "hints": [
+   "Saft",
+   "Bast",
+   "Hain"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Bohrmaschine",
+  "display": null,
+  "hints": [
+   "Loch",
+   "Staub",
+   "Schlag"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Brennnessel",
+  "display": null,
+  "hints": [
+   "Tee",
+   "Haar",
+   "Kraut"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Brezel",
+  "display": null,
+  "hints": [
+   "Arm",
+   "Zelt",
+   "Dreh"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Brunnen",
+  "display": null,
+  "hints": [
+   "Schacht",
+   "Wunsch",
+   "Cent"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Bügeleisen",
+  "display": null,
+  "hints": [
+   "Dampf",
+   "Brett",
+   "Knick"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Chamäleon",
+  "display": null,
+  "hints": [
+   "schießt",
+   "Ast",
+   "Wahl"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Chemie",
+  "display": null,
+  "hints": [
+   "Mol",
+   "Salz",
+   "Knall"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Currywurst",
+  "display": null,
+  "hints": [
+   "Stand",
+   "Pott",
+   "rot"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Dachs",
+  "display": null,
+  "hints": [
+   "Bau",
+   "Hund",
+   "Strich"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Dackel",
+  "display": null,
+  "hints": [
+   "Dachs",
+   "Wurst",
+   "Bau"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Decke",
+  "display": null,
+  "hints": [
+   "Stuck",
+   "Flausch",
+   "Kopf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Delfin",
+  "display": null,
+  "hints": [
+   "Schall",
+   "Sprung",
+   "Show"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Demokratie",
+  "display": null,
+  "hints": [
+   "drei",
+   "Rat",
+   "Kreuz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Demonstration",
+  "display": "Demo(nstration)",
+  "hints": [
+   "Zug",
+   "Schild",
+   "Ruf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Diktat",
+  "display": null,
+  "hints": [
+   "Ohr",
+   "still",
+   "Punkt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Dom",
+  "display": null,
+  "hints": [
+   "Köln",
+   "Schiff",
+   "Gruft"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Domino",
+  "display": null,
+  "hints": [
+   "Fall",
+   "Stoß",
+   "Bahn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Doping",
+  "display": null,
+  "hints": [
+   "Blut",
+   "Bann",
+   "Trick"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Dorf",
+  "display": null,
+  "hints": [
+   "Tratsch",
+   "Wirt",
+   "Fest"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Download",
+  "display": null,
+  "hints": [
+   "Pfeil",
+   "Bit",
+   "Pfad"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Duett",
+  "display": null,
+  "hints": [
+   "Paar",
+   "Part",
+   "Herz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Ebbe",
+  "display": null,
+  "hints": [
+   "Watt",
+   "Mond",
+   "Geld"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Eiche",
+  "display": null,
+  "hints": [
+   "Laub",
+   "Fass",
+   "Kraft"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Eifersucht",
+  "display": null,
+  "hints": [
+   "Blick",
+   "Neid",
+   "Groll"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Eimer",
+  "display": null,
+  "hints": [
+   "Blech",
+   "Strand",
+   "Kalk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Einsamkeit",
+  "display": null,
+  "hints": [
+   "Wolf",
+   "Mond",
+   "still"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Einschulung",
+  "display": null,
+  "hints": [
+   "sechs",
+   "erst",
+   "Start"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Eisen",
+  "display": null,
+  "hints": [
+   "Erz",
+   "Zeit",
+   "Bahn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Eislaufen",
+  "display": null,
+  "hints": [
+   "Kür",
+   "Sprung",
+   "Dreh"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Elch",
+  "display": null,
+  "hints": [
+   "Test",
+   "Nord",
+   "Schild"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Erbschaft",
+  "display": null,
+  "hints": [
+   "Teil",
+   "Streit",
+   "Brief"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Erdkunde",
+  "display": null,
+  "hints": [
+   "Pol",
+   "Fluss",
+   "Grad"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Fallschirmspringen",
+  "display": null,
+  "hints": [
+   "Reiß",
+   "Tür",
+   "Schreck"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Faulheit",
+  "display": null,
+  "hints": [
+   "Haut",
+   "Tier",
+   "Couch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Faultier",
+  "display": null,
+  "hints": [
+   "hängt",
+   "Moos",
+   "Kopf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Fechten",
+  "display": null,
+  "hints": [
+   "Stoß",
+   "Hieb",
+   "Draht"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Fliegenpilz",
+  "display": null,
+  "hints": [
+   "Gift",
+   "Glück",
+   "Zwerg"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Floß",
+  "display": null,
+  "hints": [
+   "Stamm",
+   "Seil",
+   "treibt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Flut",
+  "display": null,
+  "hints": [
+   "Sturm",
+   "Mond",
+   "Licht"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Fotografie",
+  "display": null,
+  "hints": [
+   "Zoom",
+   "Blitz",
+   "Klick"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Foul",
+  "display": null,
+  "hints": [
+   "Tritt",
+   "Bein",
+   "frei"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Frost",
+  "display": null,
+  "hints": [
+   "Reif",
+   "Null",
+   "Grad"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Funkloch",
+  "display": null,
+  "hints": [
+   "Zug",
+   "Land",
+   "Mast"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Fähre",
+  "display": null,
+  "hints": [
+   "Kai",
+   "Deck",
+   "Fracht"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Förster",
+  "display": null,
+  "hints": [
+   "Forst",
+   "Hirsch",
+   "Hund"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Gans",
+  "display": null,
+  "hints": [
+   "Sankt",
+   "Kraut",
+   "Schmalz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Gehalt",
+  "display": null,
+  "hints": [
+   "Chef",
+   "Plus",
+   "Bank"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Geiz",
+  "display": null,
+  "hints": [
+   "Cent",
+   "Gier",
+   "knapp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Gießkanne",
+  "display": null,
+  "hints": [
+   "Rohr",
+   "Blech",
+   "Beet"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Gletscher",
+  "display": null,
+  "hints": [
+   "Spalt",
+   "Firn",
+   "schmilzt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Glühwürmchen",
+  "display": null,
+  "hints": [
+   "kalt",
+   "Bauch",
+   "Glanz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Goldfisch",
+  "display": null,
+  "hints": [
+   "Glas",
+   "Wunsch",
+   "Teich"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Gorilla",
+  "display": null,
+  "hints": [
+   "Brust",
+   "schlägt",
+   "grau"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Gummi",
+  "display": null,
+  "hints": [
+   "Baum",
+   "Saft",
+   "Bär"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Gurke",
+  "display": null,
+  "hints": [
+   "Glas",
+   "Dill",
+   "Spree"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Gärtner",
+  "display": null,
+  "hints": [
+   "Beet",
+   "Bock",
+   "Schlauch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hafen",
+  "display": null,
+  "hints": [
+   "Kai",
+   "Pier",
+   "Kran"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Halbzeit",
+  "display": null,
+  "hints": [
+   "Tee",
+   "Pfiff",
+   "Bier"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hashtag",
+  "display": null,
+  "hints": [
+   "Zaun",
+   "Trend",
+   "Strich"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Haut",
+  "display": null,
+  "hints": [
+   "Schicht",
+   "Schweiß",
+   "Brand"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hebamme",
+  "display": null,
+  "hints": [
+   "Schnur",
+   "presst",
+   "Schrei"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Heißluftballon",
+  "display": null,
+  "hints": [
+   "Korb",
+   "Gas",
+   "Sand"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Herd",
+  "display": null,
+  "hints": [
+   "Gas",
+   "Glut",
+   "Heim"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hering",
+  "display": null,
+  "hints": [
+   "Zelt",
+   "Schwarm",
+   "Salz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hochhaus",
+  "display": null,
+  "hints": [
+   "Lift",
+   "Stock",
+   "Block"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hochsprung",
+  "display": null,
+  "hints": [
+   "Flop",
+   "Schwung",
+   "Bein"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hummer",
+  "display": null,
+  "hints": [
+   "Krebs",
+   "Topf",
+   "Fang"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Humor",
+  "display": null,
+  "hints": [
+   "schwarz",
+   "Biss",
+   "Ulk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Häkeln",
+  "display": null,
+  "hints": [
+   "Luft",
+   "Stich",
+   "Garn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hörspiel",
+  "display": null,
+  "hints": [
+   "Funk",
+   "Band",
+   "Ohr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Hütte",
+  "display": null,
+  "hints": [
+   "Alm",
+   "Schutz",
+   "Ski"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Informatik",
+  "display": null,
+  "hints": [
+   "Bit",
+   "Byte",
+   "Bug"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Jacke",
+  "display": null,
+  "hints": [
+   "Wind",
+   "Strick",
+   "Knopf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Jodeln",
+  "display": null,
+  "hints": [
+   "Ruf",
+   "Kopf",
+   "Bruch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Judo",
+  "display": null,
+  "hints": [
+   "Gurt",
+   "Dan",
+   "Wurf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Junggesellenabschied",
+  "display": null,
+  "hints": [
+   "Tour",
+   "Shirt",
+   "frei"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kaffeehaus",
+  "display": null,
+  "hints": [
+   "Wien",
+   "Blatt",
+   "Herr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kanne",
+  "display": null,
+  "hints": [
+   "gießt",
+   "Zinn",
+   "Blech"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kanu",
+  "display": null,
+  "hints": [
+   "Stamm",
+   "Wild",
+   "Rumpf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Karfreitag",
+  "display": null,
+  "hints": [
+   "Fisch",
+   "drei",
+   "Leid"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Karton",
+  "display": null,
+  "hints": [
+   "Box",
+   "Post",
+   "Band"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kellner",
+  "display": null,
+  "hints": [
+   "Herr",
+   "Schurz",
+   "Geld"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kirmes",
+  "display": null,
+  "hints": [
+   "Los",
+   "Stand",
+   "Dorf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Klausur",
+  "display": null,
+  "hints": [
+   "Blatt",
+   "Stoff",
+   "still"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Klee",
+  "display": null,
+  "hints": [
+   "vier",
+   "Glück",
+   "Kuh"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kleiderbügel",
+  "display": null,
+  "hints": [
+   "Schrank",
+   "Draht",
+   "Hals"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Klimawandel",
+  "display": null,
+  "hints": [
+   "Grad",
+   "Pol",
+   "Gas"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Koala",
+  "display": null,
+  "hints": [
+   "Laub",
+   "Ast",
+   "schläft"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kohl",
+  "display": null,
+  "hints": [
+   "Kraut",
+   "Wind",
+   "Kopf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Korkenzieher",
+  "display": null,
+  "hints": [
+   "Wein",
+   "dreht",
+   "Plopp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kuckuck",
+  "display": null,
+  "hints": [
+   "Ei",
+   "Nest",
+   "fremd"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kugelstoßen",
+  "display": null,
+  "hints": [
+   "Ring",
+   "Hals",
+   "Dreh"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Kupfer",
+  "display": null,
+  "hints": [
+   "Draht",
+   "Stich",
+   "Zeit"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Lachs",
+  "display": null,
+  "hints": [
+   "Strom",
+   "Rauch",
+   "Bär"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Lama",
+  "display": null,
+  "hints": [
+   "Garn",
+   "spuckt",
+   "Berg"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Lampenfieber",
+  "display": null,
+  "hints": [
+   "Knie",
+   "Puls",
+   "Schweiß"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Langeweile",
+  "display": null,
+  "hints": [
+   "Uhr",
+   "grau",
+   "zäh"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Langlauf",
+  "display": null,
+  "hints": [
+   "Spur",
+   "Wachs",
+   "Puls"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Lastwagen",
+  "display": null,
+  "hints": [
+   "Fracht",
+   "Sprit",
+   "Maut"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Lebkuchen",
+  "display": null,
+  "hints": [
+   "Herz",
+   "Haus",
+   "Markt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Lok",
+  "display": "Lok(omotive)",
+  "hints": [
+   "Dampf",
+   "Ruß",
+   "zieht"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Lunge",
+  "display": null,
+  "hints": [
+   "Rauch",
+   "Zug",
+   "Teer"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Magen",
+  "display": null,
+  "hints": [
+   "knurrt",
+   "Kuh",
+   "Brei"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Mantel",
+  "display": null,
+  "hints": [
+   "Sankt",
+   "teilt",
+   "Trench"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Marmor",
+  "display": null,
+  "hints": [
+   "Kalk",
+   "Grab",
+   "kalt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Matrose",
+  "display": null,
+  "hints": [
+   "Deck",
+   "schrubbt",
+   "Rum"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Matura",
+  "display": null,
+  "hints": [
+   "reif",
+   "Schweiz",
+   "Ball"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Meerschweinchen",
+  "display": null,
+  "hints": [
+   "quiekt",
+   "Paar",
+   "Heu"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Meme",
+  "display": null,
+  "hints": [
+   "Frosch",
+   "Hund",
+   "Spruch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Mineralwasser",
+  "display": null,
+  "hints": [
+   "Gas",
+   "Kalk",
+   "Heil"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Moos",
+  "display": null,
+  "hints": [
+   "Nord",
+   "Stein",
+   "Geld"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Most",
+  "display": null,
+  "hints": [
+   "Fass",
+   "Herbst",
+   "trüb"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Mut",
+  "display": null,
+  "hints": [
+   "Sprung",
+   "kühn",
+   "Brust"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Mühle",
+  "display": null,
+  "hints": [
+   "Wind",
+   "Bach",
+   "Spiel"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Mülltrennung",
+  "display": null,
+  "hints": [
+   "gelb",
+   "braun",
+   "Pfand"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Nachsitzen",
+  "display": null,
+  "hints": [
+   "Bank",
+   "Schuld",
+   "spät"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Nachttisch",
+  "display": null,
+  "hints": [
+   "Glas",
+   "Buch",
+   "Zahn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Neid",
+  "display": null,
+  "hints": [
+   "grün",
+   "gelb",
+   "Blick"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Neugier",
+  "display": null,
+  "hints": [
+   "Loch",
+   "Blick",
+   "Ohr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Neujahr",
+  "display": null,
+  "hints": [
+   "Plan",
+   "erst",
+   "Ziel"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Niederlage",
+  "display": null,
+  "hints": [
+   "Frust",
+   "Schmach",
+   "null"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Nikolaustag",
+  "display": null,
+  "hints": [
+   "sechs",
+   "Stab",
+   "brav"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Nilpferd",
+  "display": null,
+  "hints": [
+   "Maul",
+   "Schlamm",
+   "gähnt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Nobelpreis",
+  "display": null,
+  "hints": [
+   "Gold",
+   "Ruhm",
+   "Frack"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Nudelholz",
+  "display": null,
+  "hints": [
+   "Teig",
+   "walzt",
+   "Mehl"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Ohrwurm",
+  "display": null,
+  "hints": [
+   "Loop",
+   "Hook",
+   "Kopf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Olympia",
+  "display": "Olympia(de)",
+  "hints": [
+   "fünf",
+   "Ring",
+   "Eid"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Oper",
+  "display": null,
+  "hints": [
+   "Rang",
+   "Chor",
+   "Frack"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Orchester",
+  "display": null,
+  "hints": [
+   "Stab",
+   "Pult",
+   "Frack"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Pantoffel",
+  "display": null,
+  "hints": [
+   "Held",
+   "Filz",
+   "Flur"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Pantomime",
+  "display": null,
+  "hints": [
+   "Wand",
+   "Glas",
+   "Hut"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Paprika",
+  "display": null,
+  "hints": [
+   "Pest",
+   "Kern",
+   "hohl"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Parade",
+  "display": null,
+  "hints": [
+   "Front",
+   "Gruß",
+   "Pomp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Physik",
+  "display": null,
+  "hints": [
+   "Watt",
+   "Volt",
+   "Druck"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Plastik",
+  "display": null,
+  "hints": [
+   "Öl",
+   "Meer",
+   "Stroh"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Playlist",
+  "display": null,
+  "hints": [
+   "Mix",
+   "Track",
+   "Skip"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Prozent",
+  "display": null,
+  "hints": [
+   "Teil",
+   "Zins",
+   "Satz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Punk",
+  "display": null,
+  "hints": [
+   "Kamm",
+   "Zorn",
+   "Bier"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Qualle",
+  "display": null,
+  "hints": [
+   "brennt",
+   "Glas",
+   "Schirm"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Quark",
+  "display": null,
+  "hints": [
+   "Topf",
+   "Lab",
+   "Mist"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Ramadan",
+  "display": null,
+  "hints": [
+   "Mond",
+   "Mahl",
+   "Ruf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Rathaus",
+  "display": null,
+  "hints": [
+   "Turm",
+   "Saal",
+   "Pass"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Regenwurm",
+  "display": null,
+  "hints": [
+   "Fisch",
+   "Grund",
+   "Mist"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Regierung",
+  "display": null,
+  "hints": [
+   "Rat",
+   "Bank",
+   "Eid"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Reh",
+  "display": null,
+  "hints": [
+   "Kitz",
+   "Bock",
+   "scheu"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Reim",
+  "display": null,
+  "hints": [
+   "Paar",
+   "Kreuz",
+   "Klang"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Rekord",
+  "display": null,
+  "hints": [
+   "Buch",
+   "Welt",
+   "neu"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Rente",
+  "display": null,
+  "hints": [
+   "Punkt",
+   "Topf",
+   "Staat"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Ringen",
+  "display": null,
+  "hints": [
+   "Griff",
+   "Wurf",
+   "Hals"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Rock",
+  "display": null,
+  "hints": [
+   "Kilt",
+   "Saum",
+   "Bund"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Rockmusik",
+  "display": null,
+  "hints": [
+   "Riff",
+   "Kopf",
+   "Haar"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Rost",
+  "display": null,
+  "hints": [
+   "Grill",
+   "frisst",
+   "Bett"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Rücken",
+  "display": null,
+  "hints": [
+   "Kreuz",
+   "Mark",
+   "Wind"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Sackhüpfen",
+  "display": null,
+  "hints": [
+   "Fest",
+   "Sturz",
+   "Ziel"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Sahne",
+  "display": null,
+  "hints": [
+   "Rahm",
+   "steif",
+   "Klecks"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Scham",
+  "display": null,
+  "hints": [
+   "rot",
+   "Loch",
+   "heiß"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Scheune",
+  "display": null,
+  "hints": [
+   "Tor",
+   "Korn",
+   "Fest"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schinken",
+  "display": null,
+  "hints": [
+   "Rauch",
+   "schwarz",
+   "Prag"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schlager",
+  "display": null,
+  "hints": [
+   "Schmalz",
+   "Kitsch",
+   "Fox"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schmied",
+  "display": null,
+  "hints": [
+   "Huf",
+   "Glut",
+   "Glück"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schnaps",
+  "display": null,
+  "hints": [
+   "Brand",
+   "Korn",
+   "Obst"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schreiner",
+  "display": null,
+  "hints": [
+   "Span",
+   "Leim",
+   "Bank"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schubkarre",
+  "display": null,
+  "hints": [
+   "Rad",
+   "eins",
+   "kippt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schulden",
+  "display": null,
+  "hints": [
+   "Pfand",
+   "Zins",
+   "rot"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schulter",
+  "display": null,
+  "hints": [
+   "Blatt",
+   "zuckt",
+   "klopft"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schultüte",
+  "display": null,
+  "hints": [
+   "spitz",
+   "sechs",
+   "erst"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schwerkraft",
+  "display": null,
+  "hints": [
+   "Zug",
+   "Mond",
+   "Last"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schürze",
+  "display": null,
+  "hints": [
+   "Latz",
+   "Band",
+   "Fleck"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schüssel",
+  "display": null,
+  "hints": [
+   "rührt",
+   "Teig",
+   "Glas"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Schützenfest",
+  "display": null,
+  "hints": [
+   "Thron",
+   "Zug",
+   "Ziel"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Screenshot",
+  "display": null,
+  "hints": [
+   "Druck",
+   "Chat",
+   "Knopf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Seepferdchen",
+  "display": null,
+  "hints": [
+   "Mann",
+   "Bauch",
+   "Kurs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Seilspringen",
+  "display": null,
+  "hints": [
+   "Takt",
+   "Box",
+   "Schwung"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Shitstorm",
+  "display": null,
+  "hints": [
+   "Mob",
+   "Hass",
+   "Zorn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Sieb",
+  "display": null,
+  "hints": [
+   "Loch",
+   "Gold",
+   "Tee"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Silberhochzeit",
+  "display": null,
+  "hints": [
+   "Kranz",
+   "Gold",
+   "halb"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Spam",
+  "display": null,
+  "hints": [
+   "Bot",
+   "Prinz",
+   "Junk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Sparen",
+  "display": null,
+  "hints": [
+   "Schwein",
+   "Strumpf",
+   "Geiz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Spargel",
+  "display": null,
+  "hints": [
+   "sticht",
+   "Mai",
+   "Kopf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Spaziergang",
+  "display": null,
+  "hints": [
+   "Hund",
+   "Park",
+   "Luft"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Spickzettel",
+  "display": null,
+  "hints": [
+   "Trick",
+   "Schuh",
+   "Kniff"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Stahl",
+  "display": null,
+  "hints": [
+   "Ruhr",
+   "Nerv",
+   "Guss"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Stall",
+  "display": null,
+  "hints": [
+   "Box",
+   "Streu",
+   "Stern"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Stammtisch",
+  "display": null,
+  "hints": [
+   "Wirt",
+   "Schild",
+   "fix"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Steckdose",
+  "display": null,
+  "hints": [
+   "zwei",
+   "Loch",
+   "Schlag"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Steuererklärung",
+  "display": null,
+  "hints": [
+   "Bon",
+   "Amt",
+   "Frist"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Strauß",
+  "display": null,
+  "hints": [
+   "Sand",
+   "Kopf",
+   "Ei"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Streik",
+  "display": null,
+  "hints": [
+   "Bahn",
+   "Pfiff",
+   "Front"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Studium",
+  "display": null,
+  "hints": [
+   "Schein",
+   "Prof",
+   "Platz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Sudoku",
+  "display": null,
+  "hints": [
+   "neun",
+   "Block",
+   "Spalt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Sumpf",
+  "display": null,
+  "hints": [
+   "Moor",
+   "Schilf",
+   "Gas"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Tal",
+  "display": null,
+  "hints": [
+   "Schlucht",
+   "Grund",
+   "Fahrt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Tango",
+  "display": null,
+  "hints": [
+   "Bein",
+   "Blick",
+   "Glut"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Tasse",
+  "display": null,
+  "hints": [
+   "Schrank",
+   "Griff",
+   "Satz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Taube",
+  "display": null,
+  "hints": [
+   "Post",
+   "Zweig",
+   "Brief"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Teller",
+  "display": null,
+  "hints": [
+   "Rand",
+   "leer",
+   "Sprung"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Tischfußball",
+  "display": null,
+  "hints": [
+   "Dreh",
+   "Griff",
+   "Stab"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Toast",
+  "display": null,
+  "hints": [
+   "Spruch",
+   "Schlitz",
+   "springt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Topf",
+  "display": null,
+  "hints": [
+   "Pott",
+   "Brei",
+   "Gold"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Trauer",
+  "display": null,
+  "hints": [
+   "Flor",
+   "Kranz",
+   "Kloß"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Treue",
+  "display": null,
+  "hints": [
+   "Hund",
+   "Schwur",
+   "Ring"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Triathlon",
+  "display": null,
+  "hints": [
+   "Rad",
+   "Puls",
+   "Durst"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Tulpe",
+  "display": null,
+  "hints": [
+   "Lenz",
+   "Kelch",
+   "Beet"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Turnen",
+  "display": null,
+  "hints": [
+   "Reck",
+   "Bock",
+   "Pferd"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Umzug",
+  "display": null,
+  "hints": [
+   "Last",
+   "Schrank",
+   "Kreuz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Unentschieden",
+  "display": null,
+  "hints": [
+   "Punkt",
+   "Patt",
+   "Elf"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Universum",
+  "display": null,
+  "hints": [
+   "Jahr",
+   "schwarz",
+   "Loch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Unterhose",
+  "display": null,
+  "hints": [
+   "Slip",
+   "Bund",
+   "Po"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Urknall",
+  "display": null,
+  "hints": [
+   "Null",
+   "Punkt",
+   "heiß"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Verbrechen",
+  "display": null,
+  "hints": [
+   "Tat",
+   "Spur",
+   "Ort"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Vertrauen",
+  "display": null,
+  "hints": [
+   "Fall",
+   "Wort",
+   "Bund"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Vokabeln",
+  "display": null,
+  "hints": [
+   "Box",
+   "Paar",
+   "Spalt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Volksabstimmung",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "ja",
+   "nein"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Walzer",
+  "display": null,
+  "hints": [
+   "drei",
+   "Dreh",
+   "Kreis"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Wasserhahn",
+  "display": null,
+  "hints": [
+   "tropft",
+   "Kalk",
+   "dreht"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Weide",
+  "display": null,
+  "hints": [
+   "Korb",
+   "Kuh",
+   "flicht"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Weizen",
+  "display": null,
+  "hints": [
+   "Spreu",
+   "Halm",
+   "Bier"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Wiedervereinigung",
+  "display": null,
+  "hints": [
+   "Mark",
+   "drei",
+   "Pakt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Wiegenlied",
+  "display": null,
+  "hints": [
+   "Mond",
+   "Schaf",
+   "Stern"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Wildschwein",
+  "display": null,
+  "hints": [
+   "Sau",
+   "Zahn",
+   "suhlt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Wirtshaus",
+  "display": null,
+  "hints": [
+   "Stamm",
+   "Schank",
+   "Schild"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Wärmflasche",
+  "display": null,
+  "hints": [
+   "Bauch",
+   "Fuß",
+   "Schmerz"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Wäscheklammer",
+  "display": null,
+  "hints": [
+   "Seil",
+   "zwickt",
+   "Wind"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Zange",
+  "display": null,
+  "hints": [
+   "kneift",
+   "Draht",
+   "Rohr"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Zaubertrick",
+  "display": null,
+  "hints": [
+   "Kniff",
+   "List",
+   "Hand"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Zeugnis",
+  "display": null,
+  "hints": [
+   "Schnitt",
+   "Blatt",
+   "Lob"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Ziegel",
+  "display": null,
+  "hints": [
+   "Ton",
+   "Lehm",
+   "First"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Überraschung",
+  "display": null,
+  "hints": [
+   "Ei",
+   "Box",
+   "Schreck"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Abschied",
+  "display": null,
+  "hints": [
+   "Gleis",
+   "Tuch",
+   "Kloß"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Akkord",
+  "display": null,
+  "hints": [
+   "Griff",
+   "Dur",
+   "Moll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Aktie",
+  "display": null,
+  "hints": [
+   "Teil",
+   "Chart",
+   "Schein"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Algorithmus",
+  "display": null,
+  "hints": [
+   "Schritt",
+   "Feed",
+   "Plan"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Almabtrieb",
+  "display": null,
+  "hints": [
+   "Kranz",
+   "Senn",
+   "Herbst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Aquarell",
+  "display": null,
+  "hints": [
+   "zart",
+   "Block",
+   "Schwamm"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Aquädukt",
+  "display": null,
+  "hints": [
+   "Rom",
+   "Joch",
+   "Gard"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Arroganz",
+  "display": null,
+  "hints": [
+   "Ross",
+   "Blick",
+   "Kinn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Aschermittwoch",
+  "display": null,
+  "hints": [
+   "Kreuz",
+   "Stirn",
+   "Fisch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Atom",
+  "display": null,
+  "hints": [
+   "Kern",
+   "Spalt",
+   "Strahl"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Aufsatz",
+  "display": null,
+  "hints": [
+   "Schluss",
+   "Kern",
+   "Teil"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Ausstellung",
+  "display": null,
+  "hints": [
+   "Saal",
+   "Schau",
+   "Wand"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Begeisterung",
+  "display": null,
+  "hints": [
+   "Glut",
+   "Brand",
+   "Rausch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bernhardiner",
+  "display": null,
+  "hints": [
+   "Fass",
+   "Pass",
+   "Schnaps"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bescheidenheit",
+  "display": null,
+  "hints": [
+   "Zier",
+   "schlicht",
+   "Mönch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bescherung",
+  "display": null,
+  "hints": [
+   "Band",
+   "Glanz",
+   "Wunsch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bestechung",
+  "display": null,
+  "hints": [
+   "Tisch",
+   "Gunst",
+   "bar"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bestseller",
+  "display": null,
+  "hints": [
+   "Rang",
+   "Hype",
+   "Druck"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bildschirmzeit",
+  "display": null,
+  "hints": [
+   "Sucht",
+   "Uhr",
+   "Kind"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Blasmusik",
+  "display": null,
+  "hints": [
+   "Marsch",
+   "Blech",
+   "Zelt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bleigießen",
+  "display": null,
+  "hints": [
+   "Zinn",
+   "Form",
+   "Wachs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Blog",
+  "display": null,
+  "hints": [
+   "Feed",
+   "Post",
+   "Tipp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bundesfeier",
+  "display": null,
+  "hints": [
+   "Schwur",
+   "Kreuz",
+   "rot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Börse",
+  "display": null,
+  "hints": [
+   "Bull",
+   "Bär",
+   "Crash"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Bürokratie",
+  "display": null,
+  "hints": [
+   "Akt",
+   "Form",
+   "Schein"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Cloud",
+  "display": null,
+  "hints": [
+   "Sync",
+   "Platz",
+   "Dienst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Computervirus",
+  "display": null,
+  "hints": [
+   "Wurm",
+   "Scan",
+   "Schutz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Curling",
+  "display": null,
+  "hints": [
+   "Haus",
+   "Stein",
+   "Kreis"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Cybermobbing",
+  "display": null,
+  "hints": [
+   "Hohn",
+   "Spott",
+   "Troll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Dankbarkeit",
+  "display": null,
+  "hints": [
+   "Brief",
+   "Knie",
+   "Schuld"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Datenschutz",
+  "display": null,
+  "hints": [
+   "Recht",
+   "Keks",
+   "Spur"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Digitalisierung",
+  "display": null,
+  "hints": [
+   "Fax",
+   "Amt",
+   "Glas"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Diktatur",
+  "display": null,
+  "hints": [
+   "Putsch",
+   "Kult",
+   "Zwang"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Diplomatie",
+  "display": null,
+  "hints": [
+   "Takt",
+   "Pakt",
+   "Amt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Doktorarbeit",
+  "display": null,
+  "hints": [
+   "Prof",
+   "Hut",
+   "Druck"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Dosenöffner",
+  "display": null,
+  "hints": [
+   "Rand",
+   "Blech",
+   "dreht"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Edelweiß",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "Lied",
+   "Stern"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Efeu",
+  "display": null,
+  "hints": [
+   "Grab",
+   "rankt",
+   "Gift"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Ehrenamt",
+  "display": null,
+  "hints": [
+   "Lohn",
+   "Klub",
+   "Dienst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Ehrgeiz",
+  "display": null,
+  "hints": [
+   "Biss",
+   "Ruhm",
+   "Drang"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Ehrlichkeit",
+  "display": null,
+  "hints": [
+   "Wort",
+   "Lug",
+   "Schwur"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Eisstockschießen",
+  "display": null,
+  "hints": [
+   "Bahn",
+   "Stiel",
+   "Wurf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Entdeckung",
+  "display": null,
+  "hints": [
+   "Fund",
+   "Spur",
+   "Schiff"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Enttäuschung",
+  "display": null,
+  "hints": [
+   "Frust",
+   "Luft",
+   "Schlag"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Erdnuss",
+  "display": null,
+  "hints": [
+   "Flip",
+   "Mus",
+   "Bar"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Erfindung",
+  "display": null,
+  "hints": [
+   "Geist",
+   "Blitz",
+   "Schutz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Erleichterung",
+  "display": null,
+  "hints": [
+   "Stein",
+   "Last",
+   "puh"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Erntedank",
+  "display": null,
+  "hints": [
+   "Kranz",
+   "Korb",
+   "Herbst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Evolution",
+  "display": null,
+  "hints": [
+   "Art",
+   "Fink",
+   "Gen"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Experiment",
+  "display": null,
+  "hints": [
+   "Glas",
+   "Knall",
+   "Rohr"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Fabel",
+  "display": null,
+  "hints": [
+   "Fuchs",
+   "List",
+   "Sinn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Fairplay",
+  "display": null,
+  "hints": [
+   "Hand",
+   "Geist",
+   "Gruß"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Falschmeldung",
+  "display": null,
+  "hints": [
+   "Lug",
+   "Trug",
+   "Bot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Farn",
+  "display": null,
+  "hints": [
+   "Ur",
+   "Zeit",
+   "Kohl"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Fastenzeit",
+  "display": null,
+  "hints": [
+   "Fisch",
+   "Bier",
+   "Kreuz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Faulenzen",
+  "display": null,
+  "hints": [
+   "Haut",
+   "Couch",
+   "nichts"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Feile",
+  "display": null,
+  "hints": [
+   "Span",
+   "Knast",
+   "rau"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Fondue",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "Spieß",
+   "Brot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Forelle",
+  "display": null,
+  "hints": [
+   "Bach",
+   "Zucht",
+   "Punkt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Forschung",
+  "display": null,
+  "hints": [
+   "Fund",
+   "Geld",
+   "Team"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Fotosynthese",
+  "display": null,
+  "hints": [
+   "Chlor",
+   "Gas",
+   "Stoff"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Geborgenheit",
+  "display": null,
+  "hints": [
+   "Nest",
+   "Schoß",
+   "Arm"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Geduld",
+  "display": null,
+  "hints": [
+   "Spiel",
+   "Lamm",
+   "zäh"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Generalprobe",
+  "display": null,
+  "hints": [
+   "Pech",
+   "Lauf",
+   "Ernst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Genetik",
+  "display": null,
+  "hints": [
+   "Kern",
+   "Strang",
+   "Code"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Geocaching",
+  "display": null,
+  "hints": [
+   "Box",
+   "Log",
+   "Tausch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Geometrie",
+  "display": null,
+  "hints": [
+   "Lot",
+   "Grad",
+   "Pi"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gerechtigkeit",
+  "display": null,
+  "hints": [
+   "Schwert",
+   "blind",
+   "Lohn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gesang",
+  "display": null,
+  "hints": [
+   "Hals",
+   "Luft",
+   "Kopf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gesetz",
+  "display": null,
+  "hints": [
+   "Kraft",
+   "Buch",
+   "Bruch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gleichberechtigung",
+  "display": null,
+  "hints": [
+   "Lohn",
+   "Wahl",
+   "Stern"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gleichung",
+  "display": null,
+  "hints": [
+   "Term",
+   "Wert",
+   "Form"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Globalisierung",
+  "display": null,
+  "hints": [
+   "Fracht",
+   "Schiff",
+   "Zoll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gondel",
+  "display": null,
+  "hints": [
+   "Seil",
+   "Ski",
+   "Stab"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Grammatik",
+  "display": null,
+  "hints": [
+   "Fall",
+   "Art",
+   "Bau"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gulasch",
+  "display": null,
+  "hints": [
+   "Pest",
+   "Rind",
+   "Heer"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gämse",
+  "display": null,
+  "hints": [
+   "Bart",
+   "Hut",
+   "Grat"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Gärtnern",
+  "display": null,
+  "hints": [
+   "Beet",
+   "Mist",
+   "Saat"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Harmonie",
+  "display": null,
+  "hints": [
+   "Dur",
+   "Klang",
+   "Satz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Heimwerken",
+  "display": null,
+  "hints": [
+   "Lack",
+   "Markt",
+   "Loch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Hendl",
+  "display": null,
+  "hints": [
+   "Zelt",
+   "Spieß",
+   "halb"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Heuschrecke",
+  "display": null,
+  "hints": [
+   "Schwarm",
+   "Sprung",
+   "zirpt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Hobel",
+  "display": null,
+  "hints": [
+   "Span",
+   "Bank",
+   "Kraut"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Hoffnung",
+  "display": null,
+  "hints": [
+   "grün",
+   "Licht",
+   "Halm"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Hopfen",
+  "display": null,
+  "hints": [
+   "Malz",
+   "braut",
+   "Feld"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Hypothese",
+  "display": null,
+  "hints": [
+   "wenn",
+   "falls",
+   "Satz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Höflichkeit",
+  "display": null,
+  "hints": [
+   "Knicks",
+   "Tür",
+   "Hut"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Inflation",
+  "display": null,
+  "hints": [
+   "Korb",
+   "Zins",
+   "Druck"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Integration",
+  "display": null,
+  "hints": [
+   "Kurs",
+   "Pass",
+   "Amt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Ironie",
+  "display": null,
+  "hints": [
+   "Ton",
+   "Schein",
+   "Spott"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Jassen",
+  "display": null,
+  "hints": [
+   "Trumpf",
+   "Stich",
+   "Bock"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Jubiläum",
+  "display": null,
+  "hints": [
+   "rund",
+   "Gold",
+   "Zahl"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kabarett",
+  "display": null,
+  "hints": [
+   "Spott",
+   "Staat",
+   "Biss"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kaffeeklatsch",
+  "display": null,
+  "hints": [
+   "Tratsch",
+   "Plausch",
+   "vier"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kaiserschmarrn",
+  "display": null,
+  "hints": [
+   "Wien",
+   "reißt",
+   "Alm"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kalligrafie",
+  "display": null,
+  "hints": [
+   "Kiel",
+   "Strich",
+   "Schwung"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kanon",
+  "display": null,
+  "hints": [
+   "Kreis",
+   "Satz",
+   "nach"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kapitalismus",
+  "display": null,
+  "hints": [
+   "Zins",
+   "Gier",
+   "Lohn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Karikatur",
+  "display": null,
+  "hints": [
+   "Strich",
+   "Spott",
+   "Hohn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Karpfen",
+  "display": null,
+  "hints": [
+   "Fest",
+   "Teich",
+   "Zucht"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kastanie",
+  "display": null,
+  "hints": [
+   "Glut",
+   "Ross",
+   "Mann"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kehrwoche",
+  "display": null,
+  "hints": [
+   "Flur",
+   "Plan",
+   "Schild"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Klassik",
+  "display": null,
+  "hints": [
+   "Satz",
+   "Werk",
+   "Stil"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Klempner",
+  "display": null,
+  "hints": [
+   "Rohr",
+   "Leck",
+   "Klo"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Knödel",
+  "display": null,
+  "hints": [
+   "Kloß",
+   "Ball",
+   "Speck"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kompromiss",
+  "display": null,
+  "hints": [
+   "halb",
+   "Kuh",
+   "Pakt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Komödie",
+  "display": null,
+  "hints": [
+   "Ulk",
+   "Gag",
+   "Schwank"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Konfirmation",
+  "display": null,
+  "hints": [
+   "Bund",
+   "ja",
+   "Kelch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kopfrechnen",
+  "display": null,
+  "hints": [
+   "Drill",
+   "Blitz",
+   "stumm"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Korruption",
+  "display": null,
+  "hints": [
+   "Filz",
+   "Deal",
+   "Tisch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Krake",
+  "display": null,
+  "hints": [
+   "acht",
+   "saugt",
+   "klug"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Krampuslauf",
+  "display": null,
+  "hints": [
+   "Pelz",
+   "Horn",
+   "fünf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Krapfen",
+  "display": null,
+  "hints": [
+   "Mus",
+   "Staub",
+   "Fett"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Kredit",
+  "display": null,
+  "hints": [
+   "Zins",
+   "Pump",
+   "Satz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Latein",
+  "display": null,
+  "hints": [
+   "tot",
+   "Arzt",
+   "Mönch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Laternenumzug",
+  "display": null,
+  "hints": [
+   "Gans",
+   "Ross",
+   "Herbst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Lautstärke",
+  "display": null,
+  "hints": [
+   "Knopf",
+   "Dreh",
+   "Ohr"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Lavendel",
+  "display": null,
+  "hints": [
+   "Duft",
+   "Schrank",
+   "Öl"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Leberkäse",
+  "display": "Leberkäs(e)",
+  "hints": [
+   "Laib",
+   "Senf",
+   "Brät"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Lehm",
+  "display": null,
+  "hints": [
+   "Ton",
+   "Stroh",
+   "Fach"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Libelle",
+  "display": null,
+  "hints": [
+   "schwebt",
+   "Glas",
+   "vier"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Limonade",
+  "display": "Limo(nade)",
+  "hints": [
+   "Halm",
+   "Gas",
+   "Stand"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Link",
+  "display": null,
+  "hints": [
+   "blau",
+   "tot",
+   "Ziel"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Luchs",
+  "display": null,
+  "hints": [
+   "Blick",
+   "Ohr",
+   "scheu"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Magnetismus",
+  "display": null,
+  "hints": [
+   "Pol",
+   "Nord",
+   "Süd"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Maibaum",
+  "display": null,
+  "hints": [
+   "Kranz",
+   "Stamm",
+   "Dorf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Malerei",
+  "display": null,
+  "hints": [
+   "Öl",
+   "Stil",
+   "Strich"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Meißel",
+  "display": null,
+  "hints": [
+   "Stein",
+   "haut",
+   "Kunst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Melodie",
+  "display": null,
+  "hints": [
+   "Ohr",
+   "Fluss",
+   "Kern"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Menschenrechte",
+  "display": null,
+  "hints": [
+   "Pakt",
+   "Schutz",
+   "eins"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Metzgerei",
+  "display": null,
+  "hints": [
+   "Beil",
+   "Block",
+   "Schlacht"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Mistel",
+  "display": null,
+  "hints": [
+   "Kuss",
+   "Trank",
+   "Gift"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Mitleid",
+  "display": null,
+  "hints": [
+   "Blick",
+   "Hund",
+   "Hand"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Modellbau",
+  "display": null,
+  "hints": [
+   "Maß",
+   "Leim",
+   "Bahn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Molch",
+  "display": null,
+  "hints": [
+   "Lurch",
+   "Laich",
+   "Kamm"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Monarchie",
+  "display": null,
+  "hints": [
+   "Blut",
+   "Hof",
+   "Sohn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Moor",
+  "display": null,
+  "hints": [
+   "Torf",
+   "Bad",
+   "Nord"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Murmeltier",
+  "display": null,
+  "hints": [
+   "pfeift",
+   "Tag",
+   "grüßt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Musical",
+  "display": null,
+  "hints": [
+   "Akt",
+   "Chor",
+   "Cast"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Nachbarschaft",
+  "display": null,
+  "hints": [
+   "Zaun",
+   "Tratsch",
+   "Flur"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Nachhaltigkeit",
+  "display": null,
+  "hints": [
+   "Wald",
+   "Fuß",
+   "Kreis"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Neutralität",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "Pakt",
+   "grau"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Newsletter",
+  "display": null,
+  "hints": [
+   "Spam",
+   "Post",
+   "Shop"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Notenschrift",
+  "display": null,
+  "hints": [
+   "Hals",
+   "Kopf",
+   "fünf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Opposition",
+  "display": null,
+  "hints": [
+   "Bank",
+   "Block",
+   "nein"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Optimismus",
+  "display": null,
+  "hints": [
+   "halb",
+   "Glas",
+   "voll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Origami",
+  "display": null,
+  "hints": [
+   "Kran",
+   "Kniff",
+   "Boot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Otter",
+  "display": null,
+  "hints": [
+   "Pelz",
+   "Stein",
+   "Hand"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Parkour",
+  "display": null,
+  "hints": [
+   "Dach",
+   "Flow",
+   "frei"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Parlament",
+  "display": null,
+  "hints": [
+   "Sitz",
+   "Pult",
+   "Saal"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Pfingsten",
+  "display": null,
+  "hints": [
+   "Geist",
+   "Sturm",
+   "Mai"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Philosophie",
+  "display": null,
+  "hints": [
+   "Sein",
+   "Grund",
+   "Ding"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Podcast",
+  "display": null,
+  "hints": [
+   "Ohr",
+   "Stream",
+   "Gast"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Poesie",
+  "display": null,
+  "hints": [
+   "Vers",
+   "Klang",
+   "Kuss"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Polterabend",
+  "display": null,
+  "hints": [
+   "Glück",
+   "Braut",
+   "Bruch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Porträt",
+  "display": null,
+  "hints": [
+   "Blick",
+   "Brust",
+   "Kopf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Praline",
+  "display": null,
+  "hints": [
+   "Box",
+   "Herz",
+   "Gold"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Pressefreiheit",
+  "display": null,
+  "hints": [
+   "Schutz",
+   "Rang",
+   "vier"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Primzahl",
+  "display": null,
+  "hints": [
+   "Sieb",
+   "Rest",
+   "eins"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Programmieren",
+  "display": null,
+  "hints": [
+   "Bug",
+   "Loop",
+   "Stack"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Propaganda",
+  "display": null,
+  "hints": [
+   "Funk",
+   "Blatt",
+   "Spruch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Pudel",
+  "display": null,
+  "hints": [
+   "Kern",
+   "kraus",
+   "nass"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Raclette",
+  "display": null,
+  "hints": [
+   "Laib",
+   "schabt",
+   "Wein"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Rechen",
+  "display": null,
+  "hints": [
+   "Laub",
+   "tritt",
+   "Kopf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Rechtschreibung",
+  "display": null,
+  "hints": [
+   "Punkt",
+   "groß",
+   "klein"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Recycling",
+  "display": null,
+  "hints": [
+   "Pfand",
+   "Kreis",
+   "gelb"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Referat",
+  "display": null,
+  "hints": [
+   "Pult",
+   "Nerv",
+   "Blatt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Refrain",
+  "display": null,
+  "hints": [
+   "Hook",
+   "Ohr",
+   "Teil"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Reue",
+  "display": null,
+  "hints": [
+   "Gram",
+   "spät",
+   "Knie"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Revolution",
+  "display": null,
+  "hints": [
+   "Sturm",
+   "Bruch",
+   "Thron"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Rhabarber",
+  "display": null,
+  "hints": [
+   "Stiel",
+   "Mai",
+   "Gift"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Richtfest",
+  "display": null,
+  "hints": [
+   "Dach",
+   "Kranz",
+   "Spruch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Robbe",
+  "display": null,
+  "hints": [
+   "Tran",
+   "Bart",
+   "heult"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Roman",
+  "display": null,
+  "hints": [
+   "Held",
+   "Plot",
+   "Werk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Rösti",
+  "display": null,
+  "hints": [
+   "Schweiz",
+   "reibt",
+   "Fett"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Rücktritt",
+  "display": null,
+  "hints": [
+   "Amt",
+   "Frist",
+   "Brief"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sachertorte",
+  "display": null,
+  "hints": [
+   "Wien",
+   "Rahm",
+   "Streit"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sage",
+  "display": null,
+  "hints": [
+   "Ort",
+   "Volk",
+   "Mund"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sammeln",
+  "display": null,
+  "hints": [
+   "Satz",
+   "Stück",
+   "Tausch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sarkasmus",
+  "display": null,
+  "hints": [
+   "Ton",
+   "Biss",
+   "Hohn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Satire",
+  "display": null,
+  "hints": [
+   "Hohn",
+   "Biss",
+   "Stich"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sauerkraut",
+  "display": null,
+  "hints": [
+   "Fass",
+   "gärt",
+   "Kohl"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Schafkopf",
+  "display": null,
+  "hints": [
+   "Sau",
+   "Wenz",
+   "Ruf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Schaufel",
+  "display": null,
+  "hints": [
+   "Kohl",
+   "Grab",
+   "Rad"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Schraubenzieher",
+  "display": null,
+  "hints": [
+   "Kreuz",
+   "Schlitz",
+   "Griff"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Schraubstock",
+  "display": null,
+  "hints": [
+   "Bank",
+   "klemmt",
+   "Back"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Schwingen",
+  "display": null,
+  "hints": [
+   "Mehl",
+   "Kranz",
+   "Stier"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Schüchternheit",
+  "display": null,
+  "hints": [
+   "rot",
+   "Maus",
+   "Blick"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sechseläuten",
+  "display": null,
+  "hints": [
+   "Zunft",
+   "Kopf",
+   "Uhr"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Seestern",
+  "display": null,
+  "hints": [
+   "fünf",
+   "Arm",
+   "Riff"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sehnsucht",
+  "display": null,
+  "hints": [
+   "Blick",
+   "Mond",
+   "Brief"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Seide",
+  "display": null,
+  "hints": [
+   "Wurm",
+   "Weg",
+   "Tuch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Semester",
+  "display": null,
+  "hints": [
+   "halb",
+   "Schein",
+   "Start"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Semmel",
+  "display": null,
+  "hints": [
+   "Wien",
+   "Weck",
+   "Schnitt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sense",
+  "display": null,
+  "hints": [
+   "Tod",
+   "Schluss",
+   "Heu"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sichel",
+  "display": null,
+  "hints": [
+   "Mond",
+   "Korn",
+   "rot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sinfonie",
+  "display": null,
+  "hints": [
+   "Satz",
+   "vier",
+   "neun"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Skandal",
+  "display": null,
+  "hints": [
+   "Klatsch",
+   "Blatt",
+   "Schmach"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Skat",
+  "display": null,
+  "hints": [
+   "Grand",
+   "Null",
+   "Bock"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Skorpion",
+  "display": null,
+  "hints": [
+   "Stern",
+   "Schwanz",
+   "Sand"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Skulptur",
+  "display": null,
+  "hints": [
+   "Guss",
+   "Block",
+   "Form"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Software",
+  "display": null,
+  "hints": [
+   "Code",
+   "Bug",
+   "Patch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Solo",
+  "display": null,
+  "hints": [
+   "Spot",
+   "Riff",
+   "Part"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Spaten",
+  "display": null,
+  "hints": [
+   "Stich",
+   "Fuß",
+   "tritt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Spatz",
+  "display": null,
+  "hints": [
+   "Hand",
+   "Dach",
+   "frech"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Specht",
+  "display": null,
+  "hints": [
+   "Loch",
+   "Holz",
+   "Kopf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Spende",
+  "display": null,
+  "hints": [
+   "Topf",
+   "Blut",
+   "Zweck"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Spätzle",
+  "display": null,
+  "hints": [
+   "Brett",
+   "schabt",
+   "Teig"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Statistik",
+  "display": null,
+  "hints": [
+   "Schnitt",
+   "Trend",
+   "Wert"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Steinbock",
+  "display": null,
+  "hints": [
+   "Horn",
+   "Grat",
+   "Stern"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Stillleben",
+  "display": null,
+  "hints": [
+   "Krug",
+   "Tuch",
+   "Tisch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Stipendium",
+  "display": null,
+  "hints": [
+   "Fonds",
+   "Gunst",
+   "Platz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Stolz",
+  "display": null,
+  "hints": [
+   "Brust",
+   "Kinn",
+   "Pfau"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Strophe",
+  "display": null,
+  "hints": [
+   "Block",
+   "Teil",
+   "erst"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Strudel",
+  "display": null,
+  "hints": [
+   "Wien",
+   "zieht",
+   "Strom"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Sturheit",
+  "display": null,
+  "hints": [
+   "Bock",
+   "Wand",
+   "Kopf"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Ständchen",
+  "display": null,
+  "hints": [
+   "Mond",
+   "Nacht",
+   "Schatz"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Suchmaschine",
+  "display": null,
+  "hints": [
+   "Rang",
+   "Feld",
+   "Bot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Takt",
+  "display": null,
+  "hints": [
+   "Strich",
+   "Stock",
+   "drei"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Tapferkeit",
+  "display": null,
+  "hints": [
+   "Schwert",
+   "Schild",
+   "Brust"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Theorie",
+  "display": null,
+  "hints": [
+   "Satz",
+   "grau",
+   "Plan"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Tonleiter",
+  "display": null,
+  "hints": [
+   "Dur",
+   "Moll",
+   "acht"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Topfschlagen",
+  "display": null,
+  "hints": [
+   "warm",
+   "kalt",
+   "Tuch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Tragödie",
+  "display": null,
+  "hints": [
+   "Held",
+   "Fall",
+   "Fluch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Truthahn",
+  "display": null,
+  "hints": [
+   "Fest",
+   "Dank",
+   "Hals"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Turnier",
+  "display": null,
+  "hints": [
+   "Ross",
+   "Los",
+   "Baum"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Turnschuh",
+  "display": null,
+  "hints": [
+   "quietscht",
+   "Band",
+   "Ball"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Töpfern",
+  "display": null,
+  "hints": [
+   "Dreh",
+   "Brand",
+   "Lehm"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Unterricht",
+  "display": null,
+  "hints": [
+   "Stoff",
+   "Plan",
+   "Gong"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Update",
+  "display": null,
+  "hints": [
+   "Patch",
+   "Fix",
+   "Bug"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Urteil",
+  "display": null,
+  "hints": [
+   "Spruch",
+   "Volk",
+   "Haft"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Verfassung",
+  "display": null,
+  "hints": [
+   "Grund",
+   "Eid",
+   "Bund"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Verschlüsselung",
+  "display": null,
+  "hints": [
+   "Hash",
+   "Bit",
+   "Code"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Versicherung",
+  "display": null,
+  "hints": [
+   "Fall",
+   "Haft",
+   "Brand"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Verzweiflung",
+  "display": null,
+  "hints": [
+   "Haar",
+   "Wand",
+   "Loch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Videokonferenz",
+  "display": null,
+  "hints": [
+   "stumm",
+   "Cam",
+   "Link"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Volksmusik",
+  "display": null,
+  "hints": [
+   "Tracht",
+   "Alm",
+   "Horn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Vorlesung",
+  "display": null,
+  "hints": [
+   "Saal",
+   "Prof",
+   "Pult"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Wahlkampf",
+  "display": null,
+  "hints": [
+   "Stand",
+   "Spot",
+   "Spruch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Waschbär",
+  "display": null,
+  "hints": [
+   "Dieb",
+   "Müll",
+   "Nacht"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Wasserwaage",
+  "display": null,
+  "hints": [
+   "Luft",
+   "Lot",
+   "schief"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Webseite",
+  "display": null,
+  "hints": [
+   "Punkt",
+   "Link",
+   "Host"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Weißwurst",
+  "display": null,
+  "hints": [
+   "zwölf",
+   "Haut",
+   "Kalb"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Wellensittich",
+  "display": null,
+  "hints": [
+   "Paar",
+   "Korn",
+   "spricht"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Wichteln",
+  "display": null,
+  "hints": [
+   "Los",
+   "Preis",
+   "Hut"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Zensur",
+  "display": null,
+  "hints": [
+   "Bann",
+   "Streich",
+   "Piep"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Zimt",
+  "display": null,
+  "hints": [
+   "Stern",
+   "Baum",
+   "Duft"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Zinsen",
+  "display": null,
+  "hints": [
+   "Satz",
+   "Jahr",
+   "Pump"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Zollstock",
+  "display": null,
+  "hints": [
+   "klappt",
+   "Glied",
+   "gelb"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Zugabe",
+  "display": null,
+  "hints": [
+   "Schluss",
+   "Dank",
+   "Tusch"
+  ],
+  "level": 4
+ }
+]

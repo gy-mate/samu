@@ -1,70 +1,10002 @@
-{
-  "1": [
-    "dog", "cat", "horse", "cow", "pig", "sheep", "goat", "duck", "chicken", "mouse",
-    "rabbit", "bear", "lion", "tiger", "elephant", "monkey", "fish", "bird", "frog", "snake",
-    "giraffe", "zebra", "penguin", "owl", "bee",
-    "apple", "banana", "orange", "lemon", "grape", "cherry", "strawberry", "carrot", "potato", "tomato",
-    "bread", "cheese", "butter", "milk", "egg", "cake", "cookie", "pizza", "soup", "rice",
-    "water", "coffee", "tea", "chocolate", "honey",
-    "chair", "table", "bed", "door", "window", "lamp", "clock", "phone", "book", "pen",
-    "pencil", "cup", "plate", "spoon", "fork", "knife", "bottle", "box", "ball", "doll",
-    "umbrella", "mirror", "pillow", "blanket", "candle",
-    "car", "bus", "train", "plane", "boat", "bicycle", "house", "school", "garden", "tree",
-    "flower", "grass", "sun", "moon", "star", "rain", "snow", "cloud", "sea", "river",
-    "mountain", "beach", "island", "forest", "rainbow",
-    "hand", "foot", "head", "eye", "nose", "mouth", "ear", "hair", "tooth", "shoe",
-    "sock", "hat", "shirt", "dress", "coat", "key", "bag", "money", "baby", "teacher",
-    "doctor", "king", "queen", "ghost", "birthday"
+[
+ {
+  "word": "airplane",
+  "display": "(air)plane",
+  "hints": [
+   "wings",
+   "jet",
+   "gate"
   ],
-  "2": [
-    "kitchen", "bathroom", "bedroom", "garage", "roof", "stairs", "fence", "bridge", "street", "village",
-    "city", "castle", "church", "hospital", "library", "museum", "airport", "station", "market", "restaurant",
-    "hotel", "farm", "zoo", "park", "cinema",
-    "guitar", "piano", "drum", "violin", "camera", "computer", "television", "radio", "keyboard", "headphones",
-    "battery", "magnet", "ladder", "hammer", "scissors", "needle", "wallet", "glasses", "watch", "ring",
-    "necklace", "backpack", "suitcase", "tent", "map",
-    "pilot", "farmer", "baker", "policeman", "firefighter", "nurse", "dentist", "waiter", "singer", "painter",
-    "dancer", "soldier", "pirate", "wizard", "witch", "princess", "robot", "astronaut", "cowboy", "clown",
-    "chef", "judge", "student", "neighbor", "grandmother",
-    "football", "tennis", "swimming", "skiing", "running", "chess", "puzzle", "picnic", "holiday", "wedding",
-    "party", "concert", "circus", "festival", "breakfast", "dinner", "lunch", "sandwich", "hamburger", "pancake",
-    "popcorn", "salad", "sausage", "spaghetti", "yoghurt",
-    "volcano", "desert", "jungle", "lake", "waterfall", "cave", "storm", "thunder", "lightning", "wind",
-    "fog", "ice", "fire", "smoke", "shadow", "winter", "summer", "autumn", "spring", "morning",
-    "night", "weekend", "calendar", "newspaper", "envelope"
+  "level": 1
+ },
+ {
+  "word": "airport",
+  "display": null,
+  "hints": [
+   "gate",
+   "lounge",
+   "check"
   ],
-  "3": [
-    "dinosaur", "dragon", "unicorn", "octopus", "shark", "whale", "dolphin", "crocodile", "kangaroo", "camel",
-    "parrot", "squirrel", "hedgehog", "butterfly", "spider", "mosquito", "snail", "turtle", "jellyfish", "bat",
-    "wolf", "fox", "deer", "eagle", "peacock",
-    "lighthouse", "skyscraper", "tunnel", "harbor", "prison", "factory", "laboratory", "palace", "pyramid", "temple",
-    "stadium", "playground", "cemetery", "supermarket", "pharmacy", "bakery", "embassy", "parliament", "university", "kindergarten",
-    "elevator", "escalator", "chimney", "balcony", "basement",
-    "microscope", "telescope", "compass", "thermometer", "calculator", "printer", "vacuum", "dishwasher", "fridge", "microwave",
-    "toaster", "kettle", "blender", "toothbrush", "toothpaste", "shampoo", "soap", "towel", "sponge", "broom",
-    "bucket", "wheelbarrow", "lawnmower", "screwdriver", "padlock",
-    "passport", "ticket", "receipt", "invoice", "password", "email", "website", "smartphone", "selfie", "podcast",
-    "video", "emoji", "hashtag", "satellite", "rocket", "helicopter", "submarine", "tractor", "ambulance", "motorcycle",
-    "skateboard", "parachute", "balloon", "anchor", "engine",
-    "earthquake", "tornado", "flood", "avalanche", "eclipse", "sunrise", "sunset", "horizon", "galaxy", "planet",
-    "comet", "meteor", "gravity", "oxygen", "diamond", "gold", "silver", "crystal", "marble", "glacier",
-    "coral", "pearl", "fossil", "skeleton", "muscle"
+  "level": 1
+ },
+ {
+  "word": "ambulance",
+  "display": null,
+  "hints": [
+   "wail",
+   "lights",
+   "rush"
   ],
-  "4": [
-    "democracy", "freedom", "justice", "honesty", "jealousy", "nostalgia", "curiosity", "patience", "courage", "loneliness",
-    "gratitude", "ambition", "boredom", "embarrassment", "revenge", "friendship", "happiness", "anger", "fear", "hope",
-    "love", "trust", "pride", "guilt", "luck",
-    "inflation", "tax", "mortgage", "salary", "budget", "insurance", "bankruptcy", "investment", "interest", "profit",
-    "auction", "advertisement", "election", "government", "president", "constitution", "revolution", "monarchy", "diplomacy", "treaty",
-    "protest", "referendum", "census", "bureaucracy", "corruption",
-    "evolution", "photosynthesis", "electricity", "radiation", "vaccine", "antibiotic", "allergy", "metabolism", "gene", "atom",
-    "molecule", "algorithm", "software", "internet", "encryption", "hologram", "virus", "bacteria", "climate", "pollution",
-    "recycling", "energy", "magnetism", "friction", "echo",
-    "philosophy", "psychology", "mathematics", "geography", "history", "poetry", "grammar", "archaeology", "astronomy", "architecture",
-    "economics", "biology", "chemistry", "physics", "sculpture", "opera", "ballet", "theatre", "orchestra", "symphony",
-    "documentary", "biography", "novel", "fairytale", "mythology",
-    "coincidence", "deadline", "procrastination", "routine", "tradition", "superstition", "rumor", "gossip", "compromise", "apology",
-    "promise", "secret", "mystery", "adventure", "memory", "dream", "nightmare", "imagination", "intuition", "habit",
-    "mistake", "surprise", "opinion", "argument", "celebration"
-  ]
-}
+  "level": 1
+ },
+ {
+  "word": "apple",
+  "display": null,
+  "hints": [
+   "core",
+   "Eve",
+   "pie"
+  ],
+  "level": 1
+ },
+ {
+  "word": "astronaut",
+  "display": null,
+  "hints": [
+   "suit",
+   "float",
+   "launch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bacon",
+  "display": null,
+  "hints": [
+   "strips",
+   "crisp",
+   "home"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bakery",
+  "display": null,
+  "hints": [
+   "dough",
+   "dawn",
+   "rolls"
+  ],
+  "level": 1
+ },
+ {
+  "word": "balloon",
+  "display": null,
+  "hints": [
+   "pop",
+   "string",
+   "float"
+  ],
+  "level": 1
+ },
+ {
+  "word": "banana",
+  "display": null,
+  "hints": [
+   "bunch",
+   "split",
+   "slip"
+  ],
+  "level": 1
+ },
+ {
+  "word": "barbecue",
+  "display": null,
+  "hints": [
+   "tongs",
+   "grill",
+   "coals"
+  ],
+  "level": 1
+ },
+ {
+  "word": "basketball",
+  "display": null,
+  "hints": [
+   "hoop",
+   "dunk",
+   "rim"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bathroom",
+  "display": null,
+  "hints": [
+   "tiles",
+   "flush",
+   "steam"
+  ],
+  "level": 1
+ },
+ {
+  "word": "beach",
+  "display": null,
+  "hints": [
+   "shore",
+   "tan",
+   "shell"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bear",
+  "display": null,
+  "hints": [
+   "den",
+   "cub",
+   "claws"
+  ],
+  "level": 1
+ },
+ {
+  "word": "beard",
+  "display": null,
+  "hints": [
+   "shave",
+   "goat",
+   "trim"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bed",
+  "display": null,
+  "hints": [
+   "sheets",
+   "bunk",
+   "make"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bedroom",
+  "display": null,
+  "hints": [
+   "wake",
+   "nap",
+   "sheets"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bee",
+  "display": null,
+  "hints": [
+   "hive",
+   "queen",
+   "comb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bicycle",
+  "display": null,
+  "hints": [
+   "spokes",
+   "chain",
+   "bell"
+  ],
+  "level": 1
+ },
+ {
+  "word": "birthday",
+  "display": null,
+  "hints": [
+   "wish",
+   "blow",
+   "age"
+  ],
+  "level": 1
+ },
+ {
+  "word": "blanket",
+  "display": null,
+  "hints": [
+   "wool",
+   "tuck",
+   "throw"
+  ],
+  "level": 1
+ },
+ {
+  "word": "blood",
+  "display": null,
+  "hints": [
+   "clot",
+   "type",
+   "vein"
+  ],
+  "level": 1
+ },
+ {
+  "word": "boat",
+  "display": null,
+  "hints": [
+   "hull",
+   "row",
+   "bow"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bottle",
+  "display": null,
+  "hints": [
+   "cap",
+   "neck",
+   "spin"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bowling",
+  "display": null,
+  "hints": [
+   "strike",
+   "spare",
+   "lane"
+  ],
+  "level": 1
+ },
+ {
+  "word": "boxing",
+  "display": null,
+  "hints": [
+   "ring",
+   "bell",
+   "jab"
+  ],
+  "level": 1
+ },
+ {
+  "word": "brain",
+  "display": null,
+  "hints": [
+   "lobe",
+   "freeze",
+   "storm"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bread",
+  "display": null,
+  "hints": [
+   "crust",
+   "loaf",
+   "yeast"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bridge",
+  "display": null,
+  "hints": [
+   "toll",
+   "troll",
+   "span"
+  ],
+  "level": 1
+ },
+ {
+  "word": "broom",
+  "display": null,
+  "hints": [
+   "witch",
+   "straw",
+   "dust"
+  ],
+  "level": 1
+ },
+ {
+  "word": "bus",
+  "display": null,
+  "hints": [
+   "stop",
+   "fare",
+   "route"
+  ],
+  "level": 1
+ },
+ {
+  "word": "butter",
+  "display": null,
+  "hints": [
+   "churn",
+   "knife",
+   "spread"
+  ],
+  "level": 1
+ },
+ {
+  "word": "butterfly",
+  "display": null,
+  "hints": [
+   "moth",
+   "flit",
+   "bloom"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cake",
+  "display": null,
+  "hints": [
+   "tier",
+   "frost",
+   "wish"
+  ],
+  "level": 1
+ },
+ {
+  "word": "camel",
+  "display": null,
+  "hints": [
+   "hump",
+   "dunes",
+   "spit"
+  ],
+  "level": 1
+ },
+ {
+  "word": "camping",
+  "display": null,
+  "hints": [
+   "stakes",
+   "pegs",
+   "cot"
+  ],
+  "level": 1
+ },
+ {
+  "word": "candle",
+  "display": null,
+  "hints": [
+   "wick",
+   "wax",
+   "blow"
+  ],
+  "level": 1
+ },
+ {
+  "word": "car",
+  "display": null,
+  "hints": [
+   "boot",
+   "horn",
+   "lane"
+  ],
+  "level": 1
+ },
+ {
+  "word": "carrot",
+  "display": null,
+  "hints": [
+   "stick",
+   "nose",
+   "sight"
+  ],
+  "level": 1
+ },
+ {
+  "word": "castle",
+  "display": null,
+  "hints": [
+   "moat",
+   "keep",
+   "siege"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cat",
+  "display": null,
+  "hints": [
+   "purr",
+   "nine",
+   "yarn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "chair",
+  "display": null,
+  "hints": [
+   "four",
+   "arms",
+   "rock"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cheese",
+  "display": null,
+  "hints": [
+   "rind",
+   "holes",
+   "smile"
+  ],
+  "level": 1
+ },
+ {
+  "word": "chess",
+  "display": null,
+  "hints": [
+   "rook",
+   "pawn",
+   "mate"
+  ],
+  "level": 1
+ },
+ {
+  "word": "chicken",
+  "display": null,
+  "hints": [
+   "coop",
+   "cluck",
+   "hatch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "chocolate",
+  "display": null,
+  "hints": [
+   "bar",
+   "melt",
+   "bean"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Christmas",
+  "display": null,
+  "hints": [
+   "wreath",
+   "sleigh",
+   "crib"
+  ],
+  "level": 1
+ },
+ {
+  "word": "church",
+  "display": null,
+  "hints": [
+   "pew",
+   "spire",
+   "vow"
+  ],
+  "level": 1
+ },
+ {
+  "word": "circle",
+  "display": null,
+  "hints": [
+   "pi",
+   "arc",
+   "rim"
+  ],
+  "level": 1
+ },
+ {
+  "word": "circus",
+  "display": null,
+  "hints": [
+   "ring",
+   "tent",
+   "stilts"
+  ],
+  "level": 1
+ },
+ {
+  "word": "clock",
+  "display": null,
+  "hints": [
+   "tick",
+   "face",
+   "hands"
+  ],
+  "level": 1
+ },
+ {
+  "word": "coconut",
+  "display": null,
+  "hints": [
+   "husk",
+   "milk",
+   "crack"
+  ],
+  "level": 1
+ },
+ {
+  "word": "coffee",
+  "display": null,
+  "hints": [
+   "bean",
+   "brew",
+   "grind"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cookie",
+  "display": null,
+  "hints": [
+   "jar",
+   "crumbs",
+   "dunk"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cooking",
+  "display": null,
+  "hints": [
+   "stir",
+   "chef",
+   "roast"
+  ],
+  "level": 1
+ },
+ {
+  "word": "corn",
+  "display": null,
+  "hints": [
+   "cob",
+   "ear",
+   "maze"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cow",
+  "display": null,
+  "hints": [
+   "moo",
+   "herd",
+   "calf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "crown",
+  "display": null,
+  "hints": [
+   "gems",
+   "throne",
+   "heir"
+  ],
+  "level": 1
+ },
+ {
+  "word": "cup",
+  "display": null,
+  "hints": [
+   "world",
+   "brim",
+   "sip"
+  ],
+  "level": 1
+ },
+ {
+  "word": "dancing",
+  "display": null,
+  "hints": [
+   "waltz",
+   "step",
+   "lead"
+  ],
+  "level": 1
+ },
+ {
+  "word": "deer",
+  "display": null,
+  "hints": [
+   "doe",
+   "stag",
+   "fawn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "dentist",
+  "display": null,
+  "hints": [
+   "drill",
+   "floss",
+   "chair"
+  ],
+  "level": 1
+ },
+ {
+  "word": "desert",
+  "display": null,
+  "hints": [
+   "dune",
+   "thirst",
+   "bones"
+  ],
+  "level": 1
+ },
+ {
+  "word": "doctor",
+  "display": null,
+  "hints": [
+   "chart",
+   "pulse",
+   "Who"
+  ],
+  "level": 1
+ },
+ {
+  "word": "dog",
+  "display": null,
+  "hints": [
+   "wag",
+   "leash",
+   "fetch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "doll",
+  "display": null,
+  "hints": [
+   "house",
+   "rag",
+   "pram"
+  ],
+  "level": 1
+ },
+ {
+  "word": "dolphin",
+  "display": null,
+  "hints": [
+   "pod",
+   "click",
+   "fin"
+  ],
+  "level": 1
+ },
+ {
+  "word": "door",
+  "display": null,
+  "hints": [
+   "knob",
+   "hinge",
+   "knock"
+  ],
+  "level": 1
+ },
+ {
+  "word": "doorbell",
+  "display": null,
+  "hints": [
+   "ding",
+   "dong",
+   "buzz"
+  ],
+  "level": 1
+ },
+ {
+  "word": "dress",
+  "display": null,
+  "hints": [
+   "hem",
+   "gown",
+   "frock"
+  ],
+  "level": 1
+ },
+ {
+  "word": "duck",
+  "display": null,
+  "hints": [
+   "quack",
+   "bill",
+   "drake"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ear",
+  "display": null,
+  "hints": [
+   "lobe",
+   "drum",
+   "wax"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Easter",
+  "display": null,
+  "hints": [
+   "Lent",
+   "cross",
+   "tomb"
+  ],
+  "level": 1
+ },
+ {
+  "word": "egg",
+  "display": null,
+  "hints": [
+   "yolk",
+   "shell",
+   "hatch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "election",
+  "display": null,
+  "hints": [
+   "poll",
+   "booth",
+   "swing"
+  ],
+  "level": 1
+ },
+ {
+  "word": "elephant",
+  "display": null,
+  "hints": [
+   "tusk",
+   "trunk",
+   "herd"
+  ],
+  "level": 1
+ },
+ {
+  "word": "emoji",
+  "display": null,
+  "hints": [
+   "thumbs",
+   "skull",
+   "sob"
+  ],
+  "level": 1
+ },
+ {
+  "word": "eye",
+  "display": null,
+  "hints": [
+   "lid",
+   "blink",
+   "wink"
+  ],
+  "level": 1
+ },
+ {
+  "word": "farm",
+  "display": null,
+  "hints": [
+   "crops",
+   "barn",
+   "plow"
+  ],
+  "level": 1
+ },
+ {
+  "word": "finger",
+  "display": null,
+  "hints": [
+   "print",
+   "nail",
+   "point"
+  ],
+  "level": 1
+ },
+ {
+  "word": "firefighter",
+  "display": null,
+  "hints": [
+   "pole",
+   "hose",
+   "axe"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fireworks",
+  "display": null,
+  "hints": [
+   "fuse",
+   "spark",
+   "ooh"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fishing",
+  "display": null,
+  "hints": [
+   "bait",
+   "reel",
+   "float"
+  ],
+  "level": 1
+ },
+ {
+  "word": "foot",
+  "display": null,
+  "hints": [
+   "sole",
+   "arch",
+   "twelve"
+  ],
+  "level": 1
+ },
+ {
+  "word": "football",
+  "display": null,
+  "hints": [
+   "pitch",
+   "boots",
+   "nil"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fork",
+  "display": null,
+  "hints": [
+   "prongs",
+   "road",
+   "tines"
+  ],
+  "level": 1
+ },
+ {
+  "word": "fridge",
+  "display": null,
+  "hints": [
+   "chill",
+   "hum",
+   "raid"
+  ],
+  "level": 1
+ },
+ {
+  "word": "frog",
+  "display": null,
+  "hints": [
+   "croak",
+   "prince",
+   "pad"
+  ],
+  "level": 1
+ },
+ {
+  "word": "giraffe",
+  "display": null,
+  "hints": [
+   "leaves",
+   "stretch",
+   "patch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "glasses",
+  "display": null,
+  "hints": [
+   "frames",
+   "nose",
+   "rims"
+  ],
+  "level": 1
+ },
+ {
+  "word": "glove",
+  "display": null,
+  "hints": [
+   "fit",
+   "box",
+   "kid"
+  ],
+  "level": 1
+ },
+ {
+  "word": "gold",
+  "display": null,
+  "hints": [
+   "bar",
+   "rush",
+   "mine"
+  ],
+  "level": 1
+ },
+ {
+  "word": "golf",
+  "display": null,
+  "hints": [
+   "tee",
+   "putt",
+   "par"
+  ],
+  "level": 1
+ },
+ {
+  "word": "grape",
+  "display": null,
+  "hints": [
+   "vine",
+   "bunch",
+   "stomp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hair",
+  "display": null,
+  "hints": [
+   "strand",
+   "lock",
+   "braid"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Halloween",
+  "display": null,
+  "hints": [
+   "witch",
+   "ghoul",
+   "carve"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hamburger",
+  "display": null,
+  "hints": [
+   "bun",
+   "grill",
+   "stack"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hammer",
+  "display": null,
+  "hints": [
+   "claw",
+   "thumb",
+   "Thor"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hat",
+  "display": null,
+  "hints": [
+   "brim",
+   "trick",
+   "doff"
+  ],
+  "level": 1
+ },
+ {
+  "word": "head",
+  "display": null,
+  "hints": [
+   "skull",
+   "nod",
+   "boss"
+  ],
+  "level": 1
+ },
+ {
+  "word": "heart",
+  "display": null,
+  "hints": [
+   "beat",
+   "pump",
+   "chest"
+  ],
+  "level": 1
+ },
+ {
+  "word": "helicopter",
+  "display": null,
+  "hints": [
+   "blades",
+   "whirl",
+   "chop"
+  ],
+  "level": 1
+ },
+ {
+  "word": "helmet",
+  "display": null,
+  "hints": [
+   "chin",
+   "strap",
+   "crash"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hide-and-seek",
+  "display": null,
+  "hints": [
+   "count",
+   "eyes",
+   "ten"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hockey",
+  "display": null,
+  "hints": [
+   "puck",
+   "stick",
+   "rink"
+  ],
+  "level": 1
+ },
+ {
+  "word": "homework",
+  "display": null,
+  "hints": [
+   "due",
+   "desk",
+   "task"
+  ],
+  "level": 1
+ },
+ {
+  "word": "honey",
+  "display": null,
+  "hints": [
+   "comb",
+   "pot",
+   "Pooh"
+  ],
+  "level": 1
+ },
+ {
+  "word": "horse",
+  "display": null,
+  "hints": [
+   "mane",
+   "hoof",
+   "neigh"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hospital",
+  "display": null,
+  "hints": [
+   "ward",
+   "wing",
+   "gown"
+  ],
+  "level": 1
+ },
+ {
+  "word": "house",
+  "display": null,
+  "hints": [
+   "porch",
+   "rent",
+   "move"
+  ],
+  "level": 1
+ },
+ {
+  "word": "hug",
+  "display": null,
+  "hints": [
+   "squeeze",
+   "bear",
+   "wrap"
+  ],
+  "level": 1
+ },
+ {
+  "word": "internet",
+  "display": null,
+  "hints": [
+   "web",
+   "browse",
+   "surf"
+  ],
+  "level": 1
+ },
+ {
+  "word": "island",
+  "display": null,
+  "hints": [
+   "palm",
+   "lone",
+   "raft"
+  ],
+  "level": 1
+ },
+ {
+  "word": "jeans",
+  "display": null,
+  "hints": [
+   "rip",
+   "fade",
+   "flare"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kangaroo",
+  "display": null,
+  "hints": [
+   "pouch",
+   "box",
+   "bound"
+  ],
+  "level": 1
+ },
+ {
+  "word": "karaoke",
+  "display": null,
+  "hints": [
+   "mic",
+   "bar",
+   "screen"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ketchup",
+  "display": null,
+  "hints": [
+   "squeeze",
+   "dip",
+   "squirt"
+  ],
+  "level": 1
+ },
+ {
+  "word": "key",
+  "display": null,
+  "hints": [
+   "teeth",
+   "ring",
+   "cut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kiss",
+  "display": null,
+  "hints": [
+   "peck",
+   "French",
+   "snog"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kitchen",
+  "display": null,
+  "hints": [
+   "sink",
+   "stove",
+   "chef"
+  ],
+  "level": 1
+ },
+ {
+  "word": "kite",
+  "display": null,
+  "hints": [
+   "string",
+   "tail",
+   "gust"
+  ],
+  "level": 1
+ },
+ {
+  "word": "knee",
+  "display": null,
+  "hints": [
+   "cap",
+   "jerk",
+   "pad"
+  ],
+  "level": 1
+ },
+ {
+  "word": "knife",
+  "display": null,
+  "hints": [
+   "blade",
+   "edge",
+   "whet"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ladder",
+  "display": null,
+  "hints": [
+   "rungs",
+   "snakes",
+   "step"
+  ],
+  "level": 1
+ },
+ {
+  "word": "lamp",
+  "display": null,
+  "hints": [
+   "shade",
+   "bulb",
+   "switch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "lemon",
+  "display": null,
+  "hints": [
+   "zest",
+   "tart",
+   "wedge"
+  ],
+  "level": 1
+ },
+ {
+  "word": "library",
+  "display": null,
+  "hints": [
+   "shush",
+   "due",
+   "loan"
+  ],
+  "level": 1
+ },
+ {
+  "word": "lightning",
+  "display": null,
+  "hints": [
+   "bolt",
+   "rod",
+   "strike"
+  ],
+  "level": 1
+ },
+ {
+  "word": "lion",
+  "display": null,
+  "hints": [
+   "pride",
+   "roar",
+   "den"
+  ],
+  "level": 1
+ },
+ {
+  "word": "love",
+  "display": null,
+  "hints": [
+   "crush",
+   "bond",
+   "ache"
+  ],
+  "level": 1
+ },
+ {
+  "word": "milk",
+  "display": null,
+  "hints": [
+   "spilt",
+   "pint",
+   "teat"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mirror",
+  "display": null,
+  "hints": [
+   "vain",
+   "Snow",
+   "wall"
+  ],
+  "level": 1
+ },
+ {
+  "word": "monkey",
+  "display": null,
+  "hints": [
+   "swing",
+   "ape",
+   "tricks"
+  ],
+  "level": 1
+ },
+ {
+  "word": "motorcycle",
+  "display": null,
+  "hints": [
+   "rev",
+   "lean",
+   "gang"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mountain",
+  "display": null,
+  "hints": [
+   "peak",
+   "range",
+   "goat"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mouse",
+  "display": null,
+  "hints": [
+   "squeak",
+   "trap",
+   "cheese"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mouth",
+  "display": null,
+  "hints": [
+   "gums",
+   "jaw",
+   "shut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "museum",
+  "display": null,
+  "hints": [
+   "wing",
+   "guide",
+   "bones"
+  ],
+  "level": 1
+ },
+ {
+  "word": "mustache",
+  "display": null,
+  "hints": [
+   "wax",
+   "curl",
+   "lip"
+  ],
+  "level": 1
+ },
+ {
+  "word": "nose",
+  "display": null,
+  "hints": [
+   "bridge",
+   "pick",
+   "sneeze"
+  ],
+  "level": 1
+ },
+ {
+  "word": "octopus",
+  "display": null,
+  "hints": [
+   "ink",
+   "eight",
+   "suck"
+  ],
+  "level": 1
+ },
+ {
+  "word": "Olympics",
+  "display": null,
+  "hints": [
+   "rings",
+   "torch",
+   "Greece"
+  ],
+  "level": 1
+ },
+ {
+  "word": "onion",
+  "display": null,
+  "hints": [
+   "cry",
+   "rings",
+   "peel"
+  ],
+  "level": 1
+ },
+ {
+  "word": "orange",
+  "display": null,
+  "hints": [
+   "zest",
+   "pith",
+   "squeeze"
+  ],
+  "level": 1
+ },
+ {
+  "word": "oven",
+  "display": null,
+  "hints": [
+   "mitt",
+   "roast",
+   "fan"
+  ],
+  "level": 1
+ },
+ {
+  "word": "owl",
+  "display": null,
+  "hints": [
+   "hoot",
+   "wise",
+   "prey"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pajamas",
+  "display": null,
+  "hints": [
+   "stripes",
+   "lounge",
+   "cat"
+  ],
+  "level": 1
+ },
+ {
+  "word": "panda",
+  "display": null,
+  "hints": [
+   "shoots",
+   "cub",
+   "rare"
+  ],
+  "level": 1
+ },
+ {
+  "word": "park",
+  "display": null,
+  "hints": [
+   "bench",
+   "pond",
+   "duck"
+  ],
+  "level": 1
+ },
+ {
+  "word": "parrot",
+  "display": null,
+  "hints": [
+   "squawk",
+   "perch",
+   "mime"
+  ],
+  "level": 1
+ },
+ {
+  "word": "party",
+  "display": null,
+  "hints": [
+   "host",
+   "bash",
+   "guests"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pencil",
+  "display": null,
+  "hints": [
+   "lead",
+   "case",
+   "stub"
+  ],
+  "level": 1
+ },
+ {
+  "word": "penguin",
+  "display": null,
+  "hints": [
+   "tux",
+   "slide",
+   "egg"
+  ],
+  "level": 1
+ },
+ {
+  "word": "picnic",
+  "display": null,
+  "hints": [
+   "rug",
+   "ants",
+   "wasps"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pig",
+  "display": null,
+  "hints": [
+   "oink",
+   "sty",
+   "snout"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pillow",
+  "display": null,
+  "hints": [
+   "fight",
+   "case",
+   "fluff"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pilot",
+  "display": null,
+  "hints": [
+   "wings",
+   "land",
+   "crew"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pineapple",
+  "display": null,
+  "hints": [
+   "crown",
+   "tart",
+   "rings"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pirate",
+  "display": null,
+  "hints": [
+   "plank",
+   "loot",
+   "patch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pizza",
+  "display": null,
+  "hints": [
+   "crust",
+   "box",
+   "dough"
+  ],
+  "level": 1
+ },
+ {
+  "word": "plate",
+  "display": null,
+  "hints": [
+   "clean",
+   "rim",
+   "stack"
+  ],
+  "level": 1
+ },
+ {
+  "word": "popcorn",
+  "display": null,
+  "hints": [
+   "bag",
+   "salt",
+   "burst"
+  ],
+  "level": 1
+ },
+ {
+  "word": "potato",
+  "display": null,
+  "hints": [
+   "mash",
+   "spud",
+   "eyes"
+  ],
+  "level": 1
+ },
+ {
+  "word": "prison",
+  "display": null,
+  "hints": [
+   "bars",
+   "guard",
+   "yard"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pumpkin",
+  "display": null,
+  "hints": [
+   "carve",
+   "patch",
+   "coach"
+  ],
+  "level": 1
+ },
+ {
+  "word": "pyramid",
+  "display": null,
+  "hints": [
+   "tomb",
+   "Nile",
+   "sphinx"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rabbit",
+  "display": null,
+  "hints": [
+   "hutch",
+   "hat",
+   "buck"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rainbow",
+  "display": null,
+  "hints": [
+   "arc",
+   "gold",
+   "pot"
+  ],
+  "level": 1
+ },
+ {
+  "word": "reading",
+  "display": null,
+  "hints": [
+   "page",
+   "plot",
+   "spine"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rhino",
+  "display": "rhino(ceros)",
+  "hints": [
+   "charge",
+   "hide",
+   "poach"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rice",
+  "display": null,
+  "hints": [
+   "grain",
+   "throw",
+   "sticks"
+  ],
+  "level": 1
+ },
+ {
+  "word": "ring",
+  "display": null,
+  "hints": [
+   "band",
+   "kneel",
+   "vow"
+  ],
+  "level": 1
+ },
+ {
+  "word": "river",
+  "display": null,
+  "hints": [
+   "bank",
+   "mouth",
+   "bed"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rocket",
+  "display": null,
+  "hints": [
+   "thrust",
+   "launch",
+   "stage"
+  ],
+  "level": 1
+ },
+ {
+  "word": "rose",
+  "display": null,
+  "hints": [
+   "thorns",
+   "bud",
+   "date"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sandwich",
+  "display": null,
+  "hints": [
+   "club",
+   "earl",
+   "lunch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "saw",
+  "display": null,
+  "hints": [
+   "teeth",
+   "dust",
+   "half"
+  ],
+  "level": 1
+ },
+ {
+  "word": "scarf",
+  "display": null,
+  "hints": [
+   "knit",
+   "silk",
+   "loop"
+  ],
+  "level": 1
+ },
+ {
+  "word": "school",
+  "display": null,
+  "hints": [
+   "bell",
+   "test",
+   "lunch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "scissors",
+  "display": null,
+  "hints": [
+   "blades",
+   "snip",
+   "rock"
+  ],
+  "level": 1
+ },
+ {
+  "word": "selfie",
+  "display": null,
+  "hints": [
+   "stick",
+   "arm",
+   "pout"
+  ],
+  "level": 1
+ },
+ {
+  "word": "shampoo",
+  "display": null,
+  "hints": [
+   "suds",
+   "rinse",
+   "scalp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "shark",
+  "display": null,
+  "hints": [
+   "fin",
+   "jaws",
+   "reef"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sheep",
+  "display": null,
+  "hints": [
+   "ewe",
+   "flock",
+   "shear"
+  ],
+  "level": 1
+ },
+ {
+  "word": "shirt",
+  "display": null,
+  "hints": [
+   "cuff",
+   "tuck",
+   "sleeve"
+  ],
+  "level": 1
+ },
+ {
+  "word": "shoe",
+  "display": null,
+  "hints": [
+   "lace",
+   "sole",
+   "horn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "shopping",
+  "display": null,
+  "hints": [
+   "cart",
+   "bag",
+   "till"
+  ],
+  "level": 1
+ },
+ {
+  "word": "shorts",
+  "display": null,
+  "hints": [
+   "knee",
+   "hot",
+   "board"
+  ],
+  "level": 1
+ },
+ {
+  "word": "shower",
+  "display": null,
+  "hints": [
+   "head",
+   "steam",
+   "stall"
+  ],
+  "level": 1
+ },
+ {
+  "word": "singing",
+  "display": null,
+  "hints": [
+   "pitch",
+   "scale",
+   "breath"
+  ],
+  "level": 1
+ },
+ {
+  "word": "skateboard",
+  "display": null,
+  "hints": [
+   "deck",
+   "grind",
+   "trick"
+  ],
+  "level": 1
+ },
+ {
+  "word": "skeleton",
+  "display": null,
+  "hints": [
+   "key",
+   "crew",
+   "ribs"
+  ],
+  "level": 1
+ },
+ {
+  "word": "skiing",
+  "display": null,
+  "hints": [
+   "slope",
+   "lift",
+   "piste"
+  ],
+  "level": 1
+ },
+ {
+  "word": "snail",
+  "display": null,
+  "hints": [
+   "slime",
+   "trail",
+   "pace"
+  ],
+  "level": 1
+ },
+ {
+  "word": "snake",
+  "display": null,
+  "hints": [
+   "hiss",
+   "shed",
+   "coil"
+  ],
+  "level": 1
+ },
+ {
+  "word": "snoring",
+  "display": null,
+  "hints": [
+   "nose",
+   "throat",
+   "wife"
+  ],
+  "level": 1
+ },
+ {
+  "word": "snowflake",
+  "display": null,
+  "hints": [
+   "six",
+   "tongue",
+   "lace"
+  ],
+  "level": 1
+ },
+ {
+  "word": "soap",
+  "display": null,
+  "hints": [
+   "suds",
+   "bar",
+   "slip"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sock",
+  "display": null,
+  "hints": [
+   "pair",
+   "odd",
+   "heel"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sofa",
+  "display": null,
+  "hints": [
+   "slouch",
+   "lounge",
+   "springs"
+  ],
+  "level": 1
+ },
+ {
+  "word": "soup",
+  "display": null,
+  "hints": [
+   "broth",
+   "spoon",
+   "slurp"
+  ],
+  "level": 1
+ },
+ {
+  "word": "spaghetti",
+  "display": null,
+  "hints": [
+   "twirl",
+   "fork",
+   "strands"
+  ],
+  "level": 1
+ },
+ {
+  "word": "spider",
+  "display": null,
+  "hints": [
+   "silk",
+   "eight",
+   "catch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "spoon",
+  "display": null,
+  "hints": [
+   "stir",
+   "feed",
+   "bent"
+  ],
+  "level": 1
+ },
+ {
+  "word": "squirrel",
+  "display": null,
+  "hints": [
+   "stash",
+   "cache",
+   "red"
+  ],
+  "level": 1
+ },
+ {
+  "word": "strawberry",
+  "display": null,
+  "hints": [
+   "cream",
+   "seeds",
+   "jam"
+  ],
+  "level": 1
+ },
+ {
+  "word": "submarine",
+  "display": null,
+  "hints": [
+   "scope",
+   "dive",
+   "hatch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "suitcase",
+  "display": null,
+  "hints": [
+   "pack",
+   "wheels",
+   "claim"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sunflower",
+  "display": null,
+  "hints": [
+   "seeds",
+   "oil",
+   "turn"
+  ],
+  "level": 1
+ },
+ {
+  "word": "surfing",
+  "display": null,
+  "hints": [
+   "board",
+   "crest",
+   "tube"
+  ],
+  "level": 1
+ },
+ {
+  "word": "sushi",
+  "display": null,
+  "hints": [
+   "roll",
+   "rice",
+   "raw"
+  ],
+  "level": 1
+ },
+ {
+  "word": "swimming",
+  "display": null,
+  "hints": [
+   "crawl",
+   "lane",
+   "stroke"
+  ],
+  "level": 1
+ },
+ {
+  "word": "table",
+  "display": null,
+  "hints": [
+   "set",
+   "cloth",
+   "lay"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tattoo",
+  "display": null,
+  "hints": [
+   "ink",
+   "sleeve",
+   "gun"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tax",
+  "display": null,
+  "hints": [
+   "rate",
+   "form",
+   "cut"
+  ],
+  "level": 1
+ },
+ {
+  "word": "taxi",
+  "display": null,
+  "hints": [
+   "fare",
+   "hail",
+   "tip"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tea",
+  "display": null,
+  "hints": [
+   "leaf",
+   "brew",
+   "steep"
+  ],
+  "level": 1
+ },
+ {
+  "word": "teacher",
+  "display": null,
+  "hints": [
+   "chalk",
+   "grade",
+   "pet"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tennis",
+  "display": null,
+  "hints": [
+   "serve",
+   "deuce",
+   "love"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tent",
+  "display": null,
+  "hints": [
+   "pegs",
+   "pole",
+   "pitch"
+  ],
+  "level": 1
+ },
+ {
+  "word": "thumb",
+  "display": null,
+  "hints": [
+   "hitch",
+   "green",
+   "war"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tie",
+  "display": null,
+  "hints": [
+   "knot",
+   "silk",
+   "clip"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tiger",
+  "display": null,
+  "hints": [
+   "prowl",
+   "stalk",
+   "claws"
+  ],
+  "level": 1
+ },
+ {
+  "word": "toilet",
+  "display": null,
+  "hints": [
+   "flush",
+   "seat",
+   "roll"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tomato",
+  "display": null,
+  "hints": [
+   "vine",
+   "sauce",
+   "throw"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tongue",
+  "display": null,
+  "hints": [
+   "twist",
+   "lick",
+   "buds"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tooth",
+  "display": null,
+  "hints": [
+   "root",
+   "gum",
+   "floss"
+  ],
+  "level": 1
+ },
+ {
+  "word": "toothbrush",
+  "display": null,
+  "hints": [
+   "floss",
+   "twice",
+   "sink"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tornado",
+  "display": null,
+  "hints": [
+   "twist",
+   "Oz",
+   "chase"
+  ],
+  "level": 1
+ },
+ {
+  "word": "towel",
+  "display": null,
+  "hints": [
+   "rack",
+   "throw",
+   "beach"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tractor",
+  "display": null,
+  "hints": [
+   "plow",
+   "till",
+   "mud"
+  ],
+  "level": 1
+ },
+ {
+  "word": "train",
+  "display": null,
+  "hints": [
+   "track",
+   "choo",
+   "rails"
+  ],
+  "level": 1
+ },
+ {
+  "word": "trampoline",
+  "display": null,
+  "hints": [
+   "springs",
+   "flip",
+   "net"
+  ],
+  "level": 1
+ },
+ {
+  "word": "tree",
+  "display": null,
+  "hints": [
+   "rings",
+   "trunk",
+   "sap"
+  ],
+  "level": 1
+ },
+ {
+  "word": "triangle",
+  "display": null,
+  "hints": [
+   "right",
+   "ting",
+   "sail"
+  ],
+  "level": 1
+ },
+ {
+  "word": "truck",
+  "display": null,
+  "hints": [
+   "haul",
+   "rig",
+   "load"
+  ],
+  "level": 1
+ },
+ {
+  "word": "turtle",
+  "display": null,
+  "hints": [
+   "tank",
+   "hare",
+   "hide"
+  ],
+  "level": 1
+ },
+ {
+  "word": "umbrella",
+  "display": null,
+  "hints": [
+   "spokes",
+   "stand",
+   "shade"
+  ],
+  "level": 1
+ },
+ {
+  "word": "volcano",
+  "display": null,
+  "hints": [
+   "ash",
+   "cone",
+   "blow"
+  ],
+  "level": 1
+ },
+ {
+  "word": "wallet",
+  "display": null,
+  "hints": [
+   "fold",
+   "purse",
+   "pick"
+  ],
+  "level": 1
+ },
+ {
+  "word": "war",
+  "display": null,
+  "hints": [
+   "front",
+   "trench",
+   "draft"
+  ],
+  "level": 1
+ },
+ {
+  "word": "waterfall",
+  "display": null,
+  "hints": [
+   "cliff",
+   "mist",
+   "drop"
+  ],
+  "level": 1
+ },
+ {
+  "word": "watermelon",
+  "display": null,
+  "hints": [
+   "slice",
+   "seeds",
+   "rind"
+  ],
+  "level": 1
+ },
+ {
+  "word": "wedding",
+  "display": null,
+  "hints": [
+   "vows",
+   "veil",
+   "toast"
+  ],
+  "level": 1
+ },
+ {
+  "word": "weekend",
+  "display": null,
+  "hints": [
+   "brunch",
+   "two",
+   "off"
+  ],
+  "level": 1
+ },
+ {
+  "word": "whale",
+  "display": null,
+  "hints": [
+   "blow",
+   "hump",
+   "krill"
+  ],
+  "level": 1
+ },
+ {
+  "word": "window",
+  "display": null,
+  "hints": [
+   "pane",
+   "sill",
+   "shop"
+  ],
+  "level": 1
+ },
+ {
+  "word": "yawning",
+  "display": null,
+  "hints": [
+   "bored",
+   "jaw",
+   "spread"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zebra",
+  "display": null,
+  "hints": [
+   "herd",
+   "plains",
+   "foal"
+  ],
+  "level": 1
+ },
+ {
+  "word": "zoo",
+  "display": null,
+  "hints": [
+   "cage",
+   "pen",
+   "feed"
+  ],
+  "level": 1
+ },
+ {
+  "word": "alphabet",
+  "display": null,
+  "hints": [
+   "zed",
+   "chart",
+   "song"
+  ],
+  "level": 2
+ },
+ {
+  "word": "anger",
+  "display": null,
+  "hints": [
+   "rage",
+   "fume",
+   "steam"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ankle",
+  "display": null,
+  "hints": [
+   "sprain",
+   "twist",
+   "sock"
+  ],
+  "level": 2
+ },
+ {
+  "word": "anniversary",
+  "display": null,
+  "hints": [
+   "tin",
+   "gold",
+   "date"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ant",
+  "display": null,
+  "hints": [
+   "hill",
+   "queen",
+   "march"
+  ],
+  "level": 2
+ },
+ {
+  "word": "applause",
+  "display": null,
+  "hints": [
+   "bow",
+   "roar",
+   "cheer"
+  ],
+  "level": 2
+ },
+ {
+  "word": "apron",
+  "display": null,
+  "hints": [
+   "strings",
+   "bib",
+   "stains"
+  ],
+  "level": 2
+ },
+ {
+  "word": "archery",
+  "display": null,
+  "hints": [
+   "bow",
+   "aim",
+   "string"
+  ],
+  "level": 2
+ },
+ {
+  "word": "auction",
+  "display": null,
+  "hints": [
+   "lot",
+   "gone",
+   "raise"
+  ],
+  "level": 2
+ },
+ {
+  "word": "autograph",
+  "display": null,
+  "hints": [
+   "scrawl",
+   "fan",
+   "stars"
+  ],
+  "level": 2
+ },
+ {
+  "word": "avalanche",
+  "display": null,
+  "hints": [
+   "slide",
+   "trap",
+   "shout"
+  ],
+  "level": 2
+ },
+ {
+  "word": "avocado",
+  "display": null,
+  "hints": [
+   "pit",
+   "toast",
+   "ripe"
+  ],
+  "level": 2
+ },
+ {
+  "word": "axe",
+  "display": null,
+  "hints": [
+   "haft",
+   "split",
+   "blade"
+  ],
+  "level": 2
+ },
+ {
+  "word": "baking",
+  "display": null,
+  "hints": [
+   "yeast",
+   "dough",
+   "rise"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ballet",
+  "display": null,
+  "hints": [
+   "pointe",
+   "swan",
+   "tights"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bamboo",
+  "display": null,
+  "hints": [
+   "shoots",
+   "stalk",
+   "joints"
+  ],
+  "level": 2
+ },
+ {
+  "word": "band",
+  "display": null,
+  "hints": [
+   "gig",
+   "tour",
+   "split"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bandage",
+  "display": null,
+  "hints": [
+   "wrap",
+   "gauze",
+   "roll"
+  ],
+  "level": 2
+ },
+ {
+  "word": "barn",
+  "display": null,
+  "hints": [
+   "hay",
+   "loft",
+   "owl"
+  ],
+  "level": 2
+ },
+ {
+  "word": "baseball",
+  "display": null,
+  "hints": [
+   "pitch",
+   "glove",
+   "mound"
+  ],
+  "level": 2
+ },
+ {
+  "word": "basket",
+  "display": null,
+  "hints": [
+   "weave",
+   "hoop",
+   "shop"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bat",
+  "display": null,
+  "hints": [
+   "cave",
+   "fangs",
+   "hang"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bathtub",
+  "display": null,
+  "hints": [
+   "claw",
+   "plug",
+   "duck"
+  ],
+  "level": 2
+ },
+ {
+  "word": "beaver",
+  "display": null,
+  "hints": [
+   "dam",
+   "lodge",
+   "gnaw"
+  ],
+  "level": 2
+ },
+ {
+  "word": "belt",
+  "display": null,
+  "hints": [
+   "notch",
+   "loop",
+   "black"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bench",
+  "display": null,
+  "hints": [
+   "park",
+   "press",
+   "pew"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bingo",
+  "display": null,
+  "hints": [
+   "dab",
+   "line",
+   "house"
+  ],
+  "level": 2
+ },
+ {
+  "word": "blender",
+  "display": null,
+  "hints": [
+   "blades",
+   "pulse",
+   "jug"
+  ],
+  "level": 2
+ },
+ {
+  "word": "blog",
+  "display": null,
+  "hints": [
+   "post",
+   "feed",
+   "rant"
+  ],
+  "level": 2
+ },
+ {
+  "word": "boot",
+  "display": null,
+  "hints": [
+   "kick",
+   "heel",
+   "Puss"
+  ],
+  "level": 2
+ },
+ {
+  "word": "boredom",
+  "display": null,
+  "hints": [
+   "sigh",
+   "drag",
+   "clock"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bowl",
+  "display": null,
+  "hints": [
+   "rim",
+   "fish",
+   "mix"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bracelet",
+  "display": null,
+  "hints": [
+   "charm",
+   "clasp",
+   "beads"
+  ],
+  "level": 2
+ },
+ {
+  "word": "brick",
+  "display": null,
+  "hints": [
+   "kiln",
+   "lay",
+   "road"
+  ],
+  "level": 2
+ },
+ {
+  "word": "broccoli",
+  "display": null,
+  "hints": [
+   "trees",
+   "crown",
+   "steamed"
+  ],
+  "level": 2
+ },
+ {
+  "word": "bucket",
+  "display": null,
+  "hints": [
+   "pail",
+   "list",
+   "kick"
+  ],
+  "level": 2
+ },
+ {
+  "word": "button",
+  "display": null,
+  "hints": [
+   "hole",
+   "press",
+   "cute"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cactus",
+  "display": null,
+  "hints": [
+   "spines",
+   "dry",
+   "pot"
+  ],
+  "level": 2
+ },
+ {
+  "word": "calendar",
+  "display": null,
+  "hints": [
+   "leap",
+   "page",
+   "flip"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cardboard",
+  "display": null,
+  "hints": [
+   "fold",
+   "tape",
+   "flap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "carriage",
+  "display": null,
+  "hints": [
+   "coach",
+   "reins",
+   "pram"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cartoon",
+  "display": null,
+  "hints": [
+   "frame",
+   "ink",
+   "sketch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "caterpillar",
+  "display": null,
+  "hints": [
+   "moth",
+   "munch",
+   "silk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cave",
+  "display": null,
+  "hints": [
+   "bats",
+   "drip",
+   "troll"
+  ],
+  "level": 2
+ },
+ {
+  "word": "celebrity",
+  "display": null,
+  "hints": [
+   "glam",
+   "stalk",
+   "pap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cereal",
+  "display": null,
+  "hints": [
+   "flakes",
+   "box",
+   "crunch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cheating",
+  "display": null,
+  "hints": [
+   "crib",
+   "peek",
+   "notes"
+  ],
+  "level": 2
+ },
+ {
+  "word": "checkmate",
+  "display": null,
+  "hints": [
+   "trap",
+   "end",
+   "rook"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cherry",
+  "display": null,
+  "hints": [
+   "pit",
+   "stone",
+   "top"
+  ],
+  "level": 2
+ },
+ {
+  "word": "chimney",
+  "display": null,
+  "hints": [
+   "sweep",
+   "flue",
+   "stack"
+  ],
+  "level": 2
+ },
+ {
+  "word": "chin",
+  "display": null,
+  "hints": [
+   "stroke",
+   "cleft",
+   "up"
+  ],
+  "level": 2
+ },
+ {
+  "word": "choir",
+  "display": null,
+  "hints": [
+   "robes",
+   "hymn",
+   "parts"
+  ],
+  "level": 2
+ },
+ {
+  "word": "climbing",
+  "display": null,
+  "hints": [
+   "rope",
+   "grip",
+   "chalk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "coat",
+  "display": null,
+  "hints": [
+   "hook",
+   "rack",
+   "lab"
+  ],
+  "level": 2
+ },
+ {
+  "word": "comb",
+  "display": null,
+  "hints": [
+   "teeth",
+   "part",
+   "lice"
+  ],
+  "level": 2
+ },
+ {
+  "word": "compass",
+  "display": null,
+  "hints": [
+   "north",
+   "rose",
+   "true"
+  ],
+  "level": 2
+ },
+ {
+  "word": "concert",
+  "display": null,
+  "hints": [
+   "gig",
+   "tour",
+   "seats"
+  ],
+  "level": 2
+ },
+ {
+  "word": "crab",
+  "display": null,
+  "hints": [
+   "claw",
+   "pinch",
+   "side"
+  ],
+  "level": 2
+ },
+ {
+  "word": "crayon",
+  "display": null,
+  "hints": [
+   "wax",
+   "box",
+   "melt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "crocodile",
+  "display": null,
+  "hints": [
+   "Nile",
+   "snap",
+   "tears"
+  ],
+  "level": 2
+ },
+ {
+  "word": "crossword",
+  "display": null,
+  "hints": [
+   "clue",
+   "grid",
+   "down"
+  ],
+  "level": 2
+ },
+ {
+  "word": "crush",
+  "display": null,
+  "hints": [
+   "blush",
+   "note",
+   "stare"
+  ],
+  "level": 2
+ },
+ {
+  "word": "curtain",
+  "display": null,
+  "hints": [
+   "rod",
+   "rail",
+   "call"
+  ],
+  "level": 2
+ },
+ {
+  "word": "cycling",
+  "display": null,
+  "hints": [
+   "lap",
+   "gear",
+   "tour"
+  ],
+  "level": 2
+ },
+ {
+  "word": "darts",
+  "display": null,
+  "hints": [
+   "bull",
+   "pub",
+   "eye"
+  ],
+  "level": 2
+ },
+ {
+  "word": "detective",
+  "display": null,
+  "hints": [
+   "clue",
+   "case",
+   "pipe"
+  ],
+  "level": 2
+ },
+ {
+  "word": "detention",
+  "display": null,
+  "hints": [
+   "lines",
+   "stay",
+   "slip"
+  ],
+  "level": 2
+ },
+ {
+  "word": "diary",
+  "display": null,
+  "hints": [
+   "dear",
+   "lock",
+   "key"
+  ],
+  "level": 2
+ },
+ {
+  "word": "disco",
+  "display": null,
+  "hints": [
+   "flares",
+   "glam",
+   "ball"
+  ],
+  "level": 2
+ },
+ {
+  "word": "discount",
+  "display": null,
+  "hints": [
+   "code",
+   "slash",
+   "deal"
+  ],
+  "level": 2
+ },
+ {
+  "word": "dishwasher",
+  "display": null,
+  "hints": [
+   "load",
+   "rack",
+   "tabs"
+  ],
+  "level": 2
+ },
+ {
+  "word": "divorce",
+  "display": null,
+  "hints": [
+   "split",
+   "judge",
+   "ex"
+  ],
+  "level": 2
+ },
+ {
+  "word": "donkey",
+  "display": null,
+  "hints": [
+   "bray",
+   "mule",
+   "cart"
+  ],
+  "level": 2
+ },
+ {
+  "word": "download",
+  "display": null,
+  "hints": [
+   "bar",
+   "rate",
+   "grab"
+  ],
+  "level": 2
+ },
+ {
+  "word": "drawer",
+  "display": null,
+  "hints": [
+   "sock",
+   "pull",
+   "chest"
+  ],
+  "level": 2
+ },
+ {
+  "word": "drill",
+  "display": null,
+  "hints": [
+   "bit",
+   "chuck",
+   "whine"
+  ],
+  "level": 2
+ },
+ {
+  "word": "eagle",
+  "display": null,
+  "hints": [
+   "soar",
+   "bald",
+   "flag"
+  ],
+  "level": 2
+ },
+ {
+  "word": "elbow",
+  "display": null,
+  "hints": [
+   "grease",
+   "nudge",
+   "room"
+  ],
+  "level": 2
+ },
+ {
+  "word": "email",
+  "display": null,
+  "hints": [
+   "spam",
+   "at",
+   "draft"
+  ],
+  "level": 2
+ },
+ {
+  "word": "envelope",
+  "display": null,
+  "hints": [
+   "seal",
+   "flap",
+   "stamp"
+  ],
+  "level": 2
+ },
+ {
+  "word": "exam",
+  "display": "exam(ination)",
+  "hints": [
+   "pass",
+   "mark",
+   "cram"
+  ],
+  "level": 2
+ },
+ {
+  "word": "excuse",
+  "display": null,
+  "hints": [
+   "dog",
+   "fib",
+   "lame"
+  ],
+  "level": 2
+ },
+ {
+  "word": "eyebrow",
+  "display": null,
+  "hints": [
+   "raise",
+   "pluck",
+   "arch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fear",
+  "display": null,
+  "hints": [
+   "dread",
+   "chill",
+   "spine"
+  ],
+  "level": 2
+ },
+ {
+  "word": "firefly",
+  "display": null,
+  "hints": [
+   "glow",
+   "jar",
+   "dusk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fireplace",
+  "display": null,
+  "hints": [
+   "hearth",
+   "log",
+   "flue"
+  ],
+  "level": 2
+ },
+ {
+  "word": "flamingo",
+  "display": null,
+  "hints": [
+   "shrimp",
+   "lawn",
+   "stand"
+  ],
+  "level": 2
+ },
+ {
+  "word": "flashlight",
+  "display": null,
+  "hints": [
+   "beam",
+   "shine",
+   "switch"
+  ],
+  "level": 2
+ },
+ {
+  "word": "flirt",
+  "display": null,
+  "hints": [
+   "wink",
+   "coy",
+   "lash"
+  ],
+  "level": 2
+ },
+ {
+  "word": "forehead",
+  "display": null,
+  "hints": [
+   "brow",
+   "lines",
+   "slap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fountain",
+  "display": null,
+  "hints": [
+   "coin",
+   "wish",
+   "jet"
+  ],
+  "level": 2
+ },
+ {
+  "word": "fox",
+  "display": null,
+  "hints": [
+   "sly",
+   "den",
+   "hen"
+  ],
+  "level": 2
+ },
+ {
+  "word": "funeral",
+  "display": null,
+  "hints": [
+   "wake",
+   "hearse",
+   "wreath"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gaming",
+  "display": null,
+  "hints": [
+   "lag",
+   "rig",
+   "pad"
+  ],
+  "level": 2
+ },
+ {
+  "word": "garage",
+  "display": null,
+  "hints": [
+   "sale",
+   "door",
+   "oil"
+  ],
+  "level": 2
+ },
+ {
+  "word": "garden",
+  "display": null,
+  "hints": [
+   "shed",
+   "gnome",
+   "hose"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gardening",
+  "display": null,
+  "hints": [
+   "weeds",
+   "prune",
+   "hoe"
+  ],
+  "level": 2
+ },
+ {
+  "word": "garlic",
+  "display": null,
+  "hints": [
+   "clove",
+   "breath",
+   "bulb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "goat",
+  "display": null,
+  "hints": [
+   "kid",
+   "bleat",
+   "cheese"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gorilla",
+  "display": null,
+  "hints": [
+   "chest",
+   "beat",
+   "troop"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gossip",
+  "display": null,
+  "hints": [
+   "tea",
+   "dish",
+   "dirt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "graduation",
+  "display": null,
+  "hints": [
+   "gown",
+   "cap",
+   "toss"
+  ],
+  "level": 2
+ },
+ {
+  "word": "graffiti",
+  "display": null,
+  "hints": [
+   "tag",
+   "spray",
+   "can"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gravity",
+  "display": null,
+  "hints": [
+   "tides",
+   "weight",
+   "mass"
+  ],
+  "level": 2
+ },
+ {
+  "word": "greenhouse",
+  "display": null,
+  "hints": [
+   "panes",
+   "gas",
+   "shed"
+  ],
+  "level": 2
+ },
+ {
+  "word": "gymnastics",
+  "display": null,
+  "hints": [
+   "beam",
+   "flip",
+   "vault"
+  ],
+  "level": 2
+ },
+ {
+  "word": "heartbreak",
+  "display": null,
+  "hints": [
+   "ex",
+   "mend",
+   "dumped"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hedgehog",
+  "display": null,
+  "hints": [
+   "ball",
+   "quill",
+   "curl"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hip-hop",
+  "display": null,
+  "hints": [
+   "beats",
+   "bars",
+   "crew"
+  ],
+  "level": 2
+ },
+ {
+  "word": "history",
+  "display": null,
+  "hints": [
+   "dates",
+   "kings",
+   "age"
+  ],
+  "level": 2
+ },
+ {
+  "word": "honeymoon",
+  "display": null,
+  "hints": [
+   "suite",
+   "bliss",
+   "cruise"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hope",
+  "display": null,
+  "hints": [
+   "dawn",
+   "cling",
+   "spark"
+  ],
+  "level": 2
+ },
+ {
+  "word": "horror",
+  "display": null,
+  "hints": [
+   "gore",
+   "slash",
+   "jump"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hose",
+  "display": null,
+  "hints": [
+   "coil",
+   "reel",
+   "spray"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hourglass",
+  "display": null,
+  "hints": [
+   "grains",
+   "flip",
+   "neck"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hunting",
+  "display": null,
+  "hints": [
+   "scope",
+   "game",
+   "deer"
+  ],
+  "level": 2
+ },
+ {
+  "word": "hut",
+  "display": null,
+  "hints": [
+   "thatch",
+   "shack",
+   "grass"
+  ],
+  "level": 2
+ },
+ {
+  "word": "igloo",
+  "display": null,
+  "hints": [
+   "blocks",
+   "dome",
+   "crawl"
+  ],
+  "level": 2
+ },
+ {
+  "word": "immigration",
+  "display": null,
+  "hints": [
+   "green",
+   "stamp",
+   "wall"
+  ],
+  "level": 2
+ },
+ {
+  "word": "intelligence",
+  "display": null,
+  "hints": [
+   "wit",
+   "quick",
+   "gift"
+  ],
+  "level": 2
+ },
+ {
+  "word": "interview",
+  "display": null,
+  "hints": [
+   "shake",
+   "tie",
+   "nerves"
+  ],
+  "level": 2
+ },
+ {
+  "word": "jazz",
+  "display": null,
+  "hints": [
+   "swing",
+   "sax",
+   "scat"
+  ],
+  "level": 2
+ },
+ {
+  "word": "jet",
+  "display": null,
+  "hints": [
+   "stream",
+   "lag",
+   "ski"
+  ],
+  "level": 2
+ },
+ {
+  "word": "joke",
+  "display": null,
+  "hints": [
+   "punch",
+   "gag",
+   "pun"
+  ],
+  "level": 2
+ },
+ {
+  "word": "juggling",
+  "display": null,
+  "hints": [
+   "three",
+   "clubs",
+   "toss"
+  ],
+  "level": 2
+ },
+ {
+  "word": "kettle",
+  "display": null,
+  "hints": [
+   "spout",
+   "boil",
+   "steam"
+  ],
+  "level": 2
+ },
+ {
+  "word": "laughter",
+  "display": null,
+  "hints": [
+   "fits",
+   "roar",
+   "snort"
+  ],
+  "level": 2
+ },
+ {
+  "word": "laundry",
+  "display": null,
+  "hints": [
+   "lint",
+   "spin",
+   "load"
+  ],
+  "level": 2
+ },
+ {
+  "word": "laziness",
+  "display": null,
+  "hints": [
+   "sloth",
+   "couch",
+   "slob"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lemonade",
+  "display": null,
+  "hints": [
+   "stand",
+   "squeeze",
+   "tart"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lifeguard",
+  "display": null,
+  "hints": [
+   "chair",
+   "flag",
+   "float"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lighthouse",
+  "display": null,
+  "hints": [
+   "beam",
+   "rocks",
+   "keep"
+  ],
+  "level": 2
+ },
+ {
+  "word": "limousine",
+  "display": "limo(usine)",
+  "hints": [
+   "stretch",
+   "tint",
+   "prom"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lip",
+  "display": null,
+  "hints": [
+   "balm",
+   "read",
+   "stick"
+  ],
+  "level": 2
+ },
+ {
+  "word": "loan",
+  "display": null,
+  "hints": [
+   "term",
+   "risk",
+   "rate"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lollipop",
+  "display": null,
+  "hints": [
+   "lick",
+   "stick",
+   "swirl"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lottery",
+  "display": null,
+  "hints": [
+   "draw",
+   "odds",
+   "slip"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lullaby",
+  "display": null,
+  "hints": [
+   "hush",
+   "crib",
+   "rock"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lung",
+  "display": null,
+  "hints": [
+   "sac",
+   "smoke",
+   "cough"
+  ],
+  "level": 2
+ },
+ {
+  "word": "lyrics",
+  "display": null,
+  "hints": [
+   "verse",
+   "sheet",
+   "line"
+  ],
+  "level": 2
+ },
+ {
+  "word": "magic",
+  "display": null,
+  "hints": [
+   "sleight",
+   "smoke",
+   "saw"
+  ],
+  "level": 2
+ },
+ {
+  "word": "magnet",
+  "display": null,
+  "hints": [
+   "poles",
+   "north",
+   "pull"
+  ],
+  "level": 2
+ },
+ {
+  "word": "marathon",
+  "display": null,
+  "hints": [
+   "pace",
+   "wall",
+   "Greece"
+  ],
+  "level": 2
+ },
+ {
+  "word": "marriage",
+  "display": null,
+  "hints": [
+   "bond",
+   "knot",
+   "vows"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mask",
+  "display": null,
+  "hints": [
+   "slits",
+   "hide",
+   "ball"
+  ],
+  "level": 2
+ },
+ {
+  "word": "math",
+  "display": "math(s)",
+  "hints": [
+   "proof",
+   "sum",
+   "sine"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mosquito",
+  "display": null,
+  "hints": [
+   "itch",
+   "buzz",
+   "swat"
+  ],
+  "level": 2
+ },
+ {
+  "word": "muscle",
+  "display": null,
+  "hints": [
+   "flex",
+   "pump",
+   "cramp"
+  ],
+  "level": 2
+ },
+ {
+  "word": "mushroom",
+  "display": null,
+  "hints": [
+   "spores",
+   "cap",
+   "gills"
+  ],
+  "level": 2
+ },
+ {
+  "word": "musical",
+  "display": null,
+  "hints": [
+   "tap",
+   "West",
+   "score"
+  ],
+  "level": 2
+ },
+ {
+  "word": "nail",
+  "display": null,
+  "hints": [
+   "head",
+   "file",
+   "bite"
+  ],
+  "level": 2
+ },
+ {
+  "word": "neck",
+  "display": null,
+  "hints": [
+   "nape",
+   "crane",
+   "scruff"
+  ],
+  "level": 2
+ },
+ {
+  "word": "necklace",
+  "display": null,
+  "hints": [
+   "clasp",
+   "pearls",
+   "chain"
+  ],
+  "level": 2
+ },
+ {
+  "word": "needle",
+  "display": null,
+  "hints": [
+   "eye",
+   "hay",
+   "prick"
+  ],
+  "level": 2
+ },
+ {
+  "word": "nickname",
+  "display": null,
+  "hints": [
+   "pet",
+   "tag",
+   "coined"
+  ],
+  "level": 2
+ },
+ {
+  "word": "olive",
+  "display": null,
+  "hints": [
+   "pit",
+   "branch",
+   "oil"
+  ],
+  "level": 2
+ },
+ {
+  "word": "opera",
+  "display": null,
+  "hints": [
+   "fat",
+   "box",
+   "glass"
+  ],
+  "level": 2
+ },
+ {
+  "word": "painting",
+  "display": null,
+  "hints": [
+   "brush",
+   "oil",
+   "stroke"
+  ],
+  "level": 2
+ },
+ {
+  "word": "palace",
+  "display": null,
+  "hints": [
+   "throne",
+   "guard",
+   "gates"
+  ],
+  "level": 2
+ },
+ {
+  "word": "palm",
+  "display": null,
+  "hints": [
+   "frond",
+   "date",
+   "isle"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pancake",
+  "display": null,
+  "hints": [
+   "flip",
+   "stack",
+   "Shrove"
+  ],
+  "level": 2
+ },
+ {
+  "word": "panic",
+  "display": null,
+  "hints": [
+   "breath",
+   "room",
+   "flap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "parade",
+  "display": null,
+  "hints": [
+   "float",
+   "march",
+   "route"
+  ],
+  "level": 2
+ },
+ {
+  "word": "password",
+  "display": null,
+  "hints": [
+   "hash",
+   "leak",
+   "prompt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "peace",
+  "display": null,
+  "hints": [
+   "dove",
+   "truce",
+   "pipe"
+  ],
+  "level": 2
+ },
+ {
+  "word": "peach",
+  "display": null,
+  "hints": [
+   "fuzz",
+   "stone",
+   "blush"
+  ],
+  "level": 2
+ },
+ {
+  "word": "peacock",
+  "display": null,
+  "hints": [
+   "fan",
+   "vain",
+   "strut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "peanut",
+  "display": null,
+  "hints": [
+   "shell",
+   "jar",
+   "pod"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pear",
+  "display": null,
+  "hints": [
+   "shape",
+   "drop",
+   "bell"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ping-pong",
+  "display": null,
+  "hints": [
+   "spin",
+   "loop",
+   "smash"
+  ],
+  "level": 2
+ },
+ {
+  "word": "poker",
+  "display": null,
+  "hints": [
+   "bluff",
+   "chips",
+   "flush"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pollution",
+  "display": null,
+  "hints": [
+   "smog",
+   "haze",
+   "spill"
+  ],
+  "level": 2
+ },
+ {
+  "word": "pottery",
+  "display": null,
+  "hints": [
+   "wheel",
+   "kiln",
+   "glaze"
+  ],
+  "level": 2
+ },
+ {
+  "word": "prom",
+  "display": null,
+  "hints": [
+   "tux",
+   "queen",
+   "gym"
+  ],
+  "level": 2
+ },
+ {
+  "word": "protest",
+  "display": null,
+  "hints": [
+   "march",
+   "chant",
+   "square"
+  ],
+  "level": 2
+ },
+ {
+  "word": "puddle",
+  "display": null,
+  "hints": [
+   "splash",
+   "boots",
+   "stomp"
+  ],
+  "level": 2
+ },
+ {
+  "word": "puzzle",
+  "display": null,
+  "hints": [
+   "piece",
+   "edge",
+   "fit"
+  ],
+  "level": 2
+ },
+ {
+  "word": "raft",
+  "display": null,
+  "hints": [
+   "logs",
+   "drift",
+   "Huck"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rake",
+  "display": null,
+  "hints": [
+   "tines",
+   "step",
+   "comb"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rap",
+  "display": null,
+  "hints": [
+   "bars",
+   "flow",
+   "verse"
+  ],
+  "level": 2
+ },
+ {
+  "word": "recycling",
+  "display": null,
+  "hints": [
+   "loop",
+   "sort",
+   "crush"
+  ],
+  "level": 2
+ },
+ {
+  "word": "reindeer",
+  "display": null,
+  "hints": [
+   "sleigh",
+   "nose",
+   "herd"
+  ],
+  "level": 2
+ },
+ {
+  "word": "retirement",
+  "display": null,
+  "hints": [
+   "watch",
+   "golf",
+   "free"
+  ],
+  "level": 2
+ },
+ {
+  "word": "rope",
+  "display": null,
+  "hints": [
+   "knot",
+   "tug",
+   "noose"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ruler",
+  "display": null,
+  "hints": [
+   "inch",
+   "straight",
+   "king"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sailing",
+  "display": null,
+  "hints": [
+   "mast",
+   "knot",
+   "tack"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sausage",
+  "display": null,
+  "hints": [
+   "link",
+   "skin",
+   "grill"
+  ],
+  "level": 2
+ },
+ {
+  "word": "scooter",
+  "display": null,
+  "hints": [
+   "kick",
+   "deck",
+   "mod"
+  ],
+  "level": 2
+ },
+ {
+  "word": "screenshot",
+  "display": null,
+  "hints": [
+   "crop",
+   "proof",
+   "press"
+  ],
+  "level": 2
+ },
+ {
+  "word": "seesaw",
+  "display": null,
+  "hints": [
+   "plank",
+   "weight",
+   "tilt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sewing",
+  "display": null,
+  "hints": [
+   "hem",
+   "seam",
+   "spool"
+  ],
+  "level": 2
+ },
+ {
+  "word": "shelf",
+  "display": null,
+  "hints": [
+   "life",
+   "dust",
+   "ledge"
+  ],
+  "level": 2
+ },
+ {
+  "word": "shepherd",
+  "display": null,
+  "hints": [
+   "crook",
+   "flock",
+   "staff"
+  ],
+  "level": 2
+ },
+ {
+  "word": "ship",
+  "display": null,
+  "hints": [
+   "deck",
+   "mast",
+   "wreck"
+  ],
+  "level": 2
+ },
+ {
+  "word": "shoulder",
+  "display": null,
+  "hints": [
+   "blade",
+   "shrug",
+   "cold"
+  ],
+  "level": 2
+ },
+ {
+  "word": "shovel",
+  "display": null,
+  "hints": [
+   "spade",
+   "scoop",
+   "grave"
+  ],
+  "level": 2
+ },
+ {
+  "word": "signature",
+  "display": null,
+  "hints": [
+   "forge",
+   "scrawl",
+   "line"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sink",
+  "display": null,
+  "hints": [
+   "drain",
+   "plug",
+   "tap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "skateboarding",
+  "display": null,
+  "hints": [
+   "ramp",
+   "trick",
+   "deck"
+  ],
+  "level": 2
+ },
+ {
+  "word": "skating",
+  "display": null,
+  "hints": [
+   "rink",
+   "blade",
+   "spin"
+  ],
+  "level": 2
+ },
+ {
+  "word": "skin",
+  "display": null,
+  "hints": [
+   "tan",
+   "pore",
+   "shed"
+  ],
+  "level": 2
+ },
+ {
+  "word": "skirt",
+  "display": null,
+  "hints": [
+   "hem",
+   "pleat",
+   "kilt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "skull",
+  "display": null,
+  "hints": [
+   "flag",
+   "crack",
+   "cap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "skyscraper",
+  "display": null,
+  "hints": [
+   "floors",
+   "lift",
+   "glass"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sled",
+  "display": null,
+  "hints": [
+   "slope",
+   "dogs",
+   "pull"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sleepover",
+  "display": null,
+  "hints": [
+   "bags",
+   "gang",
+   "fort"
+  ],
+  "level": 2
+ },
+ {
+  "word": "slipper",
+  "display": null,
+  "hints": [
+   "glass",
+   "fluff",
+   "mule"
+  ],
+  "level": 2
+ },
+ {
+  "word": "sneezing",
+  "display": null,
+  "hints": [
+   "dust",
+   "bless",
+   "flu"
+  ],
+  "level": 2
+ },
+ {
+  "word": "snowboarding",
+  "display": null,
+  "hints": [
+   "slope",
+   "lift",
+   "carve"
+  ],
+  "level": 2
+ },
+ {
+  "word": "spine",
+  "display": null,
+  "hints": [
+   "chill",
+   "book",
+   "disc"
+  ],
+  "level": 2
+ },
+ {
+  "word": "stand-up",
+  "display": null,
+  "hints": [
+   "mic",
+   "set",
+   "club"
+  ],
+  "level": 2
+ },
+ {
+  "word": "steak",
+  "display": null,
+  "hints": [
+   "rare",
+   "sear",
+   "cut"
+  ],
+  "level": 2
+ },
+ {
+  "word": "stomach",
+  "display": null,
+  "hints": [
+   "ache",
+   "growl",
+   "pit"
+  ],
+  "level": 2
+ },
+ {
+  "word": "stress",
+  "display": null,
+  "hints": [
+   "strain",
+   "snap",
+   "tense"
+  ],
+  "level": 2
+ },
+ {
+  "word": "strike",
+  "display": null,
+  "hints": [
+   "line",
+   "walk",
+   "scab"
+  ],
+  "level": 2
+ },
+ {
+  "word": "stroller",
+  "display": null,
+  "hints": [
+   "pram",
+   "fold",
+   "strap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "subway",
+  "display": null,
+  "hints": [
+   "tube",
+   "map",
+   "rush"
+  ],
+  "level": 2
+ },
+ {
+  "word": "swan",
+  "display": null,
+  "hints": [
+   "song",
+   "mute",
+   "cob"
+  ],
+  "level": 2
+ },
+ {
+  "word": "swing",
+  "display": null,
+  "hints": [
+   "chains",
+   "push",
+   "arc"
+  ],
+  "level": 2
+ },
+ {
+  "word": "swipe",
+  "display": null,
+  "hints": [
+   "left",
+   "right",
+   "match"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tango",
+  "display": null,
+  "hints": [
+   "rose",
+   "dip",
+   "flick"
+  ],
+  "level": 2
+ },
+ {
+  "word": "texting",
+  "display": null,
+  "hints": [
+   "thumbs",
+   "dots",
+   "seen"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Thanksgiving",
+  "display": null,
+  "hints": [
+   "yams",
+   "pie",
+   "grace"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tip",
+  "display": null,
+  "hints": [
+   "jar",
+   "round",
+   "keep"
+  ],
+  "level": 2
+ },
+ {
+  "word": "toaster",
+  "display": null,
+  "hints": [
+   "pop",
+   "slot",
+   "crumbs"
+  ],
+  "level": 2
+ },
+ {
+  "word": "toolbox",
+  "display": null,
+  "hints": [
+   "kit",
+   "tray",
+   "dad"
+  ],
+  "level": 2
+ },
+ {
+  "word": "toothpaste",
+  "display": null,
+  "hints": [
+   "tube",
+   "mint",
+   "squeeze"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tower",
+  "display": null,
+  "hints": [
+   "clock",
+   "lean",
+   "bell"
+  ],
+  "level": 2
+ },
+ {
+  "word": "traffic",
+  "display": null,
+  "hints": [
+   "jam",
+   "rush",
+   "honk"
+  ],
+  "level": 2
+ },
+ {
+  "word": "tug-of-war",
+  "display": null,
+  "hints": [
+   "line",
+   "heave",
+   "mud"
+  ],
+  "level": 2
+ },
+ {
+  "word": "vaccine",
+  "display": null,
+  "hints": [
+   "dose",
+   "strain",
+   "herd"
+  ],
+  "level": 2
+ },
+ {
+  "word": "veil",
+  "display": null,
+  "hints": [
+   "lace",
+   "lift",
+   "bride"
+  ],
+  "level": 2
+ },
+ {
+  "word": "villain",
+  "display": null,
+  "hints": [
+   "scheme",
+   "lair",
+   "foe"
+  ],
+  "level": 2
+ },
+ {
+  "word": "virus",
+  "display": null,
+  "hints": [
+   "host",
+   "spread",
+   "cell"
+  ],
+  "level": 2
+ },
+ {
+  "word": "volleyball",
+  "display": null,
+  "hints": [
+   "spike",
+   "set",
+   "sand"
+  ],
+  "level": 2
+ },
+ {
+  "word": "website",
+  "display": null,
+  "hints": [
+   "host",
+   "dot",
+   "com"
+  ],
+  "level": 2
+ },
+ {
+  "word": "western",
+  "display": null,
+  "hints": [
+   "spurs",
+   "noon",
+   "draw"
+  ],
+  "level": 2
+ },
+ {
+  "word": "whisper",
+  "display": null,
+  "hints": [
+   "hush",
+   "lean",
+   "breath"
+  ],
+  "level": 2
+ },
+ {
+  "word": "whistling",
+  "display": null,
+  "hints": [
+   "lips",
+   "blow",
+   "tune"
+  ],
+  "level": 2
+ },
+ {
+  "word": "Wi-Fi",
+  "display": null,
+  "hints": [
+   "bars",
+   "mesh",
+   "zone"
+  ],
+  "level": 2
+ },
+ {
+  "word": "wig",
+  "display": null,
+  "hints": [
+   "bald",
+   "judge",
+   "curls"
+  ],
+  "level": 2
+ },
+ {
+  "word": "windmill",
+  "display": null,
+  "hints": [
+   "sails",
+   "Dutch",
+   "tilt"
+  ],
+  "level": 2
+ },
+ {
+  "word": "wolf",
+  "display": null,
+  "hints": [
+   "pack",
+   "howl",
+   "red"
+  ],
+  "level": 2
+ },
+ {
+  "word": "worm",
+  "display": null,
+  "hints": [
+   "bait",
+   "soil",
+   "hook"
+  ],
+  "level": 2
+ },
+ {
+  "word": "wrestling",
+  "display": null,
+  "hints": [
+   "mat",
+   "pin",
+   "hold"
+  ],
+  "level": 2
+ },
+ {
+  "word": "wrist",
+  "display": null,
+  "hints": [
+   "watch",
+   "pulse",
+   "slap"
+  ],
+  "level": 2
+ },
+ {
+  "word": "yoga",
+  "display": null,
+  "hints": [
+   "mat",
+   "pose",
+   "om"
+  ],
+  "level": 2
+ },
+ {
+  "word": "yogurt",
+  "display": null,
+  "hints": [
+   "cup",
+   "Greek",
+   "tart"
+  ],
+  "level": 2
+ },
+ {
+  "word": "zero",
+  "display": null,
+  "hints": [
+   "void",
+   "null",
+   "nought"
+  ],
+  "level": 2
+ },
+ {
+  "word": "zipper",
+  "display": null,
+  "hints": [
+   "fly",
+   "teeth",
+   "pull"
+  ],
+  "level": 2
+ },
+ {
+  "word": "accent",
+  "display": null,
+  "hints": [
+   "twang",
+   "drawl",
+   "lilt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "acorn",
+  "display": null,
+  "hints": [
+   "seed",
+   "stash",
+   "cup"
+  ],
+  "level": 3
+ },
+ {
+  "word": "anthem",
+  "display": null,
+  "hints": [
+   "rise",
+   "hand",
+   "chest"
+  ],
+  "level": 3
+ },
+ {
+  "word": "anxiety",
+  "display": null,
+  "hints": [
+   "dread",
+   "knot",
+   "sweat"
+  ],
+  "level": 3
+ },
+ {
+  "word": "apology",
+  "display": null,
+  "hints": [
+   "note",
+   "plea",
+   "knees"
+  ],
+  "level": 3
+ },
+ {
+  "word": "armpit",
+  "display": null,
+  "hints": [
+   "hair",
+   "shave",
+   "spray"
+  ],
+  "level": 3
+ },
+ {
+  "word": "astronomy",
+  "display": null,
+  "hints": [
+   "scope",
+   "Mars",
+   "lens"
+  ],
+  "level": 3
+ },
+ {
+  "word": "attic",
+  "display": null,
+  "hints": [
+   "loft",
+   "dust",
+   "trunk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "audition",
+  "display": null,
+  "hints": [
+   "role",
+   "cast",
+   "judge"
+  ],
+  "level": 3
+ },
+ {
+  "word": "badminton",
+  "display": null,
+  "hints": [
+   "cork",
+   "smash",
+   "light"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bankruptcy",
+  "display": null,
+  "hints": [
+   "bust",
+   "court",
+   "fold"
+  ],
+  "level": 3
+ },
+ {
+  "word": "baptism",
+  "display": null,
+  "hints": [
+   "font",
+   "priest",
+   "dip"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bargain",
+  "display": null,
+  "hints": [
+   "steal",
+   "snip",
+   "beat"
+  ],
+  "level": 3
+ },
+ {
+  "word": "beatbox",
+  "display": null,
+  "hints": [
+   "lips",
+   "mic",
+   "spit"
+  ],
+  "level": 3
+ },
+ {
+  "word": "beekeeper",
+  "display": null,
+  "hints": [
+   "veil",
+   "smoke",
+   "comb"
+  ],
+  "level": 3
+ },
+ {
+  "word": "biography",
+  "display": null,
+  "hints": [
+   "born",
+   "ghost",
+   "years"
+  ],
+  "level": 3
+ },
+ {
+  "word": "biology",
+  "display": null,
+  "hints": [
+   "cell",
+   "gene",
+   "frog"
+  ],
+  "level": 3
+ },
+ {
+  "word": "blacksmith",
+  "display": null,
+  "hints": [
+   "forge",
+   "shoe",
+   "sparks"
+  ],
+  "level": 3
+ },
+ {
+  "word": "blockbuster",
+  "display": null,
+  "hints": [
+   "box",
+   "smash",
+   "sold"
+  ],
+  "level": 3
+ },
+ {
+  "word": "blues",
+  "display": null,
+  "hints": [
+   "twelve",
+   "bend",
+   "harp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "bribe",
+  "display": null,
+  "hints": [
+   "grease",
+   "palm",
+   "sly"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cabin",
+  "display": null,
+  "hints": [
+   "logs",
+   "crew",
+   "pine"
+  ],
+  "level": 3
+ },
+ {
+  "word": "canoe",
+  "display": null,
+  "hints": [
+   "oar",
+   "birch",
+   "tip"
+  ],
+  "level": 3
+ },
+ {
+  "word": "caravan",
+  "display": null,
+  "hints": [
+   "hitch",
+   "tow",
+   "camp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "carnival",
+  "display": null,
+  "hints": [
+   "float",
+   "mask",
+   "plume"
+  ],
+  "level": 3
+ },
+ {
+  "word": "carpet",
+  "display": null,
+  "hints": [
+   "red",
+   "pile",
+   "burn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "caviar",
+  "display": null,
+  "hints": [
+   "roe",
+   "tin",
+   "beads"
+  ],
+  "level": 3
+ },
+ {
+  "word": "chandelier",
+  "display": null,
+  "hints": [
+   "swing",
+   "drops",
+   "ball"
+  ],
+  "level": 3
+ },
+ {
+  "word": "charades",
+  "display": null,
+  "hints": [
+   "mime",
+   "act",
+   "signs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "charity",
+  "display": null,
+  "hints": [
+   "cause",
+   "fund",
+   "run"
+  ],
+  "level": 3
+ },
+ {
+  "word": "checkers",
+  "display": null,
+  "hints": [
+   "king",
+   "jump",
+   "crown"
+  ],
+  "level": 3
+ },
+ {
+  "word": "chemistry",
+  "display": null,
+  "hints": [
+   "bond",
+   "flask",
+   "lab"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cliffhanger",
+  "display": null,
+  "hints": [
+   "hook",
+   "tease",
+   "stakes"
+  ],
+  "level": 3
+ },
+ {
+  "word": "clover",
+  "display": null,
+  "hints": [
+   "luck",
+   "four",
+   "bees"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cockroach",
+  "display": null,
+  "hints": [
+   "nuke",
+   "dirt",
+   "crack"
+  ],
+  "level": 3
+ },
+ {
+  "word": "comic",
+  "display": null,
+  "hints": [
+   "strip",
+   "speech",
+   "ink"
+  ],
+  "level": 3
+ },
+ {
+  "word": "compliment",
+  "display": null,
+  "hints": [
+   "fish",
+   "pay",
+   "gush"
+  ],
+  "level": 3
+ },
+ {
+  "word": "corkscrew",
+  "display": null,
+  "hints": [
+   "twist",
+   "pop",
+   "curl"
+  ],
+  "level": 3
+ },
+ {
+  "word": "coronation",
+  "display": null,
+  "hints": [
+   "orb",
+   "throne",
+   "oath"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cotton",
+  "display": null,
+  "hints": [
+   "boll",
+   "bud",
+   "gin"
+  ],
+  "level": 3
+ },
+ {
+  "word": "courage",
+  "display": null,
+  "hints": [
+   "guts",
+   "nerve",
+   "spine"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cradle",
+  "display": null,
+  "hints": [
+   "rock",
+   "lull",
+   "hush"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cricket",
+  "display": null,
+  "hints": [
+   "bowl",
+   "stumps",
+   "tea"
+  ],
+  "level": 3
+ },
+ {
+  "word": "crime",
+  "display": null,
+  "hints": [
+   "theft",
+   "scene",
+   "deed"
+  ],
+  "level": 3
+ },
+ {
+  "word": "croissant",
+  "display": null,
+  "hints": [
+   "flake",
+   "French",
+   "curve"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cryptocurrency",
+  "display": null,
+  "hints": [
+   "mine",
+   "chain",
+   "crash"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cucumber",
+  "display": null,
+  "hints": [
+   "cool",
+   "eyes",
+   "brine"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cupboard",
+  "display": null,
+  "hints": [
+   "bare",
+   "hutch",
+   "tins"
+  ],
+  "level": 3
+ },
+ {
+  "word": "curiosity",
+  "display": null,
+  "hints": [
+   "cat",
+   "peek",
+   "nose"
+  ],
+  "level": 3
+ },
+ {
+  "word": "cushion",
+  "display": null,
+  "hints": [
+   "plump",
+   "throw",
+   "prop"
+  ],
+  "level": 3
+ },
+ {
+  "word": "daisy",
+  "display": null,
+  "hints": [
+   "chain",
+   "pluck",
+   "loves"
+  ],
+  "level": 3
+ },
+ {
+  "word": "daydreaming",
+  "display": null,
+  "hints": [
+   "zone",
+   "gaze",
+   "drift"
+  ],
+  "level": 3
+ },
+ {
+  "word": "debt",
+  "display": null,
+  "hints": [
+   "red",
+   "chase",
+   "sink"
+  ],
+  "level": 3
+ },
+ {
+  "word": "diving",
+  "display": null,
+  "hints": [
+   "tank",
+   "depth",
+   "mask"
+  ],
+  "level": 3
+ },
+ {
+  "word": "documentary",
+  "display": null,
+  "hints": [
+   "facts",
+   "true",
+   "crew"
+  ],
+  "level": 3
+ },
+ {
+  "word": "dominoes",
+  "display": null,
+  "hints": [
+   "dots",
+   "tile",
+   "chain"
+  ],
+  "level": 3
+ },
+ {
+  "word": "doughnut",
+  "display": null,
+  "hints": [
+   "glaze",
+   "hole",
+   "ring"
+  ],
+  "level": 3
+ },
+ {
+  "word": "drawing",
+  "display": null,
+  "hints": [
+   "sketch",
+   "shade",
+   "line"
+  ],
+  "level": 3
+ },
+ {
+  "word": "dungeon",
+  "display": null,
+  "hints": [
+   "chains",
+   "rack",
+   "keep"
+  ],
+  "level": 3
+ },
+ {
+  "word": "earring",
+  "display": null,
+  "hints": [
+   "stud",
+   "hoop",
+   "pierce"
+  ],
+  "level": 3
+ },
+ {
+  "word": "electricity",
+  "display": null,
+  "hints": [
+   "volt",
+   "amp",
+   "charge"
+  ],
+  "level": 3
+ },
+ {
+  "word": "embarrassment",
+  "display": null,
+  "hints": [
+   "blush",
+   "cringe",
+   "gaffe"
+  ],
+  "level": 3
+ },
+ {
+  "word": "encore",
+  "display": null,
+  "hints": [
+   "more",
+   "last",
+   "chant"
+  ],
+  "level": 3
+ },
+ {
+  "word": "engagement",
+  "display": null,
+  "hints": [
+   "knee",
+   "ask",
+   "yes"
+  ],
+  "level": 3
+ },
+ {
+  "word": "eraser",
+  "display": null,
+  "hints": [
+   "rub",
+   "smudge",
+   "crumbs"
+  ],
+  "level": 3
+ },
+ {
+  "word": "essay",
+  "display": null,
+  "hints": [
+   "prompt",
+   "draft",
+   "five"
+  ],
+  "level": 3
+ },
+ {
+  "word": "evolution",
+  "display": null,
+  "hints": [
+   "traits",
+   "finch",
+   "slow"
+  ],
+  "level": 3
+ },
+ {
+  "word": "excitement",
+  "display": null,
+  "hints": [
+   "thrill",
+   "buzz",
+   "rush"
+  ],
+  "level": 3
+ },
+ {
+  "word": "eyelash",
+  "display": null,
+  "hints": [
+   "wish",
+   "curl",
+   "bat"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fairytale",
+  "display": null,
+  "hints": [
+   "once",
+   "Grimm",
+   "frog"
+  ],
+  "level": 3
+ },
+ {
+  "word": "faucet",
+  "display": null,
+  "hints": [
+   "drip",
+   "spout",
+   "valve"
+  ],
+  "level": 3
+ },
+ {
+  "word": "feminism",
+  "display": null,
+  "hints": [
+   "vote",
+   "bra",
+   "wave"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fencing",
+  "display": null,
+  "hints": [
+   "foil",
+   "lunge",
+   "mask"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ferry",
+  "display": null,
+  "hints": [
+   "cars",
+   "dock",
+   "cross"
+  ],
+  "level": 3
+ },
+ {
+  "word": "festival",
+  "display": null,
+  "hints": [
+   "tent",
+   "stage",
+   "mud"
+  ],
+  "level": 3
+ },
+ {
+  "word": "flip-flops",
+  "display": null,
+  "hints": [
+   "thong",
+   "slap",
+   "strap"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fog",
+  "display": null,
+  "hints": [
+   "horn",
+   "pea",
+   "thick"
+  ],
+  "level": 3
+ },
+ {
+  "word": "forklift",
+  "display": null,
+  "hints": [
+   "prongs",
+   "stack",
+   "crates"
+  ],
+  "level": 3
+ },
+ {
+  "word": "fraction",
+  "display": null,
+  "hints": [
+   "bar",
+   "third",
+   "slice"
+  ],
+  "level": 3
+ },
+ {
+  "word": "freckle",
+  "display": null,
+  "hints": [
+   "dot",
+   "speck",
+   "nose"
+  ],
+  "level": 3
+ },
+ {
+  "word": "friendship",
+  "display": null,
+  "hints": [
+   "pal",
+   "mate",
+   "ties"
+  ],
+  "level": 3
+ },
+ {
+  "word": "geography",
+  "display": null,
+  "hints": [
+   "tides",
+   "crust",
+   "globe"
+  ],
+  "level": 3
+ },
+ {
+  "word": "geometry",
+  "display": null,
+  "hints": [
+   "arc",
+   "proof",
+   "cone"
+  ],
+  "level": 3
+ },
+ {
+  "word": "glacier",
+  "display": null,
+  "hints": [
+   "calve",
+   "melt",
+   "slow"
+  ],
+  "level": 3
+ },
+ {
+  "word": "glitch",
+  "display": null,
+  "hints": [
+   "bug",
+   "lag",
+   "freeze"
+  ],
+  "level": 3
+ },
+ {
+  "word": "government",
+  "display": null,
+  "hints": [
+   "whip",
+   "Hill",
+   "cuts"
+  ],
+  "level": 3
+ },
+ {
+  "word": "greed",
+  "display": null,
+  "hints": [
+   "sin",
+   "hoard",
+   "grab"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hacking",
+  "display": null,
+  "hints": [
+   "breach",
+   "leak",
+   "root"
+  ],
+  "level": 3
+ },
+ {
+  "word": "haiku",
+  "display": null,
+  "hints": [
+   "frog",
+   "pond",
+   "Zen"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hammock",
+  "display": null,
+  "hints": [
+   "sway",
+   "net",
+   "strung"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hanger",
+  "display": null,
+  "hints": [
+   "hook",
+   "rail",
+   "bar"
+  ],
+  "level": 3
+ },
+ {
+  "word": "happiness",
+  "display": null,
+  "hints": [
+   "bliss",
+   "glee",
+   "zest"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hashtag",
+  "display": null,
+  "hints": [
+   "trend",
+   "pound",
+   "sharp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "headbanging",
+  "display": null,
+  "hints": [
+   "mosh",
+   "neck",
+   "sore"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hero",
+  "display": null,
+  "hints": [
+   "arc",
+   "quest",
+   "deed"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hiccup",
+  "display": null,
+  "hints": [
+   "scare",
+   "hold",
+   "gulp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hiking",
+  "display": null,
+  "hints": [
+   "trail",
+   "map",
+   "peak"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hippo",
+  "display": "hippo(potamus)",
+  "hints": [
+   "yawn",
+   "wade",
+   "jaws"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hitchhiking",
+  "display": null,
+  "hints": [
+   "lift",
+   "thumb",
+   "sign"
+  ],
+  "level": 3
+ },
+ {
+  "word": "homesickness",
+  "display": null,
+  "hints": [
+   "camp",
+   "pine",
+   "phone"
+  ],
+  "level": 3
+ },
+ {
+  "word": "hopscotch",
+  "display": null,
+  "hints": [
+   "chalk",
+   "squares",
+   "stone"
+  ],
+  "level": 3
+ },
+ {
+  "word": "icicle",
+  "display": null,
+  "hints": [
+   "drip",
+   "eaves",
+   "fang"
+  ],
+  "level": 3
+ },
+ {
+  "word": "infinity",
+  "display": null,
+  "hints": [
+   "eight",
+   "loop",
+   "bound"
+  ],
+  "level": 3
+ },
+ {
+  "word": "inheritance",
+  "display": null,
+  "hints": [
+   "will",
+   "heir",
+   "share"
+  ],
+  "level": 3
+ },
+ {
+  "word": "insult",
+  "display": null,
+  "hints": [
+   "slur",
+   "jab",
+   "burn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ivy",
+  "display": null,
+  "hints": [
+   "cling",
+   "league",
+   "creep"
+  ],
+  "level": 3
+ },
+ {
+  "word": "jacket",
+  "display": null,
+  "hints": [
+   "sleeve",
+   "zip",
+   "suit"
+  ],
+  "level": 3
+ },
+ {
+  "word": "jar",
+  "display": null,
+  "hints": [
+   "lid",
+   "jam",
+   "screw"
+  ],
+  "level": 3
+ },
+ {
+  "word": "jealousy",
+  "display": null,
+  "hints": [
+   "green",
+   "eyed",
+   "spite"
+  ],
+  "level": 3
+ },
+ {
+  "word": "jellyfish",
+  "display": null,
+  "hints": [
+   "sting",
+   "clear",
+   "blob"
+  ],
+  "level": 3
+ },
+ {
+  "word": "jogging",
+  "display": null,
+  "hints": [
+   "pace",
+   "park",
+   "track"
+  ],
+  "level": 3
+ },
+ {
+  "word": "karate",
+  "display": null,
+  "hints": [
+   "belt",
+   "chop",
+   "bow"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kidney",
+  "display": null,
+  "hints": [
+   "bean",
+   "pair",
+   "stone"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kilt",
+  "display": null,
+  "hints": [
+   "plaid",
+   "pipes",
+   "Scot"
+  ],
+  "level": 3
+ },
+ {
+  "word": "kiwi",
+  "display": null,
+  "hints": [
+   "fuzz",
+   "bird",
+   "spoon"
+  ],
+  "level": 3
+ },
+ {
+  "word": "knitting",
+  "display": null,
+  "hints": [
+   "purl",
+   "yarn",
+   "stitch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "knockout",
+  "display": null,
+  "hints": [
+   "count",
+   "ten",
+   "chin"
+  ],
+  "level": 3
+ },
+ {
+  "word": "koala",
+  "display": null,
+  "hints": [
+   "gum",
+   "pouch",
+   "doze"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lab",
+  "display": "lab(oratory)",
+  "hints": [
+   "coat",
+   "flask",
+   "fume"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ladybug",
+  "display": null,
+  "hints": [
+   "luck",
+   "dots",
+   "wish"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lantern",
+  "display": null,
+  "hints": [
+   "wick",
+   "oil",
+   "sky"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lavender",
+  "display": null,
+  "hints": [
+   "scent",
+   "sleep",
+   "soap"
+  ],
+  "level": 3
+ },
+ {
+  "word": "leather",
+  "display": null,
+  "hints": [
+   "hide",
+   "tan",
+   "cow"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lecture",
+  "display": null,
+  "hints": [
+   "hall",
+   "prof",
+   "slides"
+  ],
+  "level": 3
+ },
+ {
+  "word": "leopard",
+  "display": null,
+  "hints": [
+   "climb",
+   "rings",
+   "stalk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lettuce",
+  "display": null,
+  "hints": [
+   "head",
+   "crisp",
+   "wrap"
+  ],
+  "level": 3
+ },
+ {
+  "word": "livestream",
+  "display": null,
+  "hints": [
+   "lag",
+   "tips",
+   "host"
+  ],
+  "level": 3
+ },
+ {
+  "word": "loneliness",
+  "display": null,
+  "hints": [
+   "void",
+   "ache",
+   "shell"
+  ],
+  "level": 3
+ },
+ {
+  "word": "lumberjack",
+  "display": null,
+  "hints": [
+   "plaid",
+   "fell",
+   "log"
+  ],
+  "level": 3
+ },
+ {
+  "word": "mango",
+  "display": null,
+  "hints": [
+   "stone",
+   "flesh",
+   "Thai"
+  ],
+  "level": 3
+ },
+ {
+  "word": "maple",
+  "display": null,
+  "hints": [
+   "sap",
+   "flag",
+   "sweet"
+  ],
+  "level": 3
+ },
+ {
+  "word": "marble",
+  "display": null,
+  "hints": [
+   "shoot",
+   "ring",
+   "lose"
+  ],
+  "level": 3
+ },
+ {
+  "word": "marshmallow",
+  "display": null,
+  "hints": [
+   "toast",
+   "camp",
+   "fluff"
+  ],
+  "level": 3
+ },
+ {
+  "word": "meditation",
+  "display": null,
+  "hints": [
+   "breath",
+   "om",
+   "still"
+  ],
+  "level": 3
+ },
+ {
+  "word": "meme",
+  "display": null,
+  "hints": [
+   "dank",
+   "cat",
+   "share"
+  ],
+  "level": 3
+ },
+ {
+  "word": "mint",
+  "display": null,
+  "hints": [
+   "breath",
+   "gum",
+   "cool"
+  ],
+  "level": 3
+ },
+ {
+  "word": "mole",
+  "display": null,
+  "hints": [
+   "mound",
+   "blind",
+   "spy"
+  ],
+  "level": 3
+ },
+ {
+  "word": "monarchy",
+  "display": null,
+  "hints": [
+   "realm",
+   "throne",
+   "heir"
+  ],
+  "level": 3
+ },
+ {
+  "word": "moose",
+  "display": null,
+  "hints": [
+   "elk",
+   "rack",
+   "Maine"
+  ],
+  "level": 3
+ },
+ {
+  "word": "mop",
+  "display": null,
+  "hints": [
+   "wring",
+   "pail",
+   "slosh"
+  ],
+  "level": 3
+ },
+ {
+  "word": "mosaic",
+  "display": null,
+  "hints": [
+   "tile",
+   "grout",
+   "Rome"
+  ],
+  "level": 3
+ },
+ {
+  "word": "moss",
+  "display": null,
+  "hints": [
+   "north",
+   "stone",
+   "damp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "multiplication",
+  "display": null,
+  "hints": [
+   "rows",
+   "grid",
+   "cross"
+  ],
+  "level": 3
+ },
+ {
+  "word": "notification",
+  "display": null,
+  "hints": [
+   "badge",
+   "ping",
+   "bell"
+  ],
+  "level": 3
+ },
+ {
+  "word": "novel",
+  "display": null,
+  "hints": [
+   "plot",
+   "tome",
+   "prose"
+  ],
+  "level": 3
+ },
+ {
+  "word": "oak",
+  "display": null,
+  "hints": [
+   "nut",
+   "casks",
+   "grain"
+  ],
+  "level": 3
+ },
+ {
+  "word": "orchestra",
+  "display": null,
+  "hints": [
+   "pit",
+   "score",
+   "strings"
+  ],
+  "level": 3
+ },
+ {
+  "word": "origami",
+  "display": null,
+  "hints": [
+   "crane",
+   "fold",
+   "crease"
+  ],
+  "level": 3
+ },
+ {
+  "word": "oyster",
+  "display": null,
+  "hints": [
+   "pearl",
+   "shuck",
+   "raw"
+  ],
+  "level": 3
+ },
+ {
+  "word": "paintbrush",
+  "display": null,
+  "hints": [
+   "stroke",
+   "dip",
+   "wet"
+  ],
+  "level": 3
+ },
+ {
+  "word": "parliament",
+  "display": null,
+  "hints": [
+   "seats",
+   "whip",
+   "house"
+  ],
+  "level": 3
+ },
+ {
+  "word": "patience",
+  "display": null,
+  "hints": [
+   "saint",
+   "Job",
+   "monk"
+  ],
+  "level": 3
+ },
+ {
+  "word": "penalty",
+  "display": null,
+  "hints": [
+   "spot",
+   "foul",
+   "save"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pepper",
+  "display": null,
+  "hints": [
+   "bell",
+   "grind",
+   "sneeze"
+  ],
+  "level": 3
+ },
+ {
+  "word": "photography",
+  "display": null,
+  "hints": [
+   "lens",
+   "frame",
+   "flash"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pine",
+  "display": null,
+  "hints": [
+   "cone",
+   "sap",
+   "scent"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pinecone",
+  "display": null,
+  "hints": [
+   "scales",
+   "seeds",
+   "fir"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pixel",
+  "display": null,
+  "hints": [
+   "dead",
+   "grid",
+   "res"
+  ],
+  "level": 3
+ },
+ {
+  "word": "plagiarism",
+  "display": null,
+  "hints": [
+   "cite",
+   "rip",
+   "lift"
+  ],
+  "level": 3
+ },
+ {
+  "word": "playlist",
+  "display": null,
+  "hints": [
+   "queue",
+   "skip",
+   "mood"
+  ],
+  "level": 3
+ },
+ {
+  "word": "plumber",
+  "display": null,
+  "hints": [
+   "wrench",
+   "leak",
+   "clog"
+  ],
+  "level": 3
+ },
+ {
+  "word": "podcast",
+  "display": null,
+  "hints": [
+   "host",
+   "guest",
+   "feed"
+  ],
+  "level": 3
+ },
+ {
+  "word": "poetry",
+  "display": null,
+  "hints": [
+   "verse",
+   "line",
+   "muse"
+  ],
+  "level": 3
+ },
+ {
+  "word": "politeness",
+  "display": null,
+  "hints": [
+   "bow",
+   "Brits",
+   "sir"
+  ],
+  "level": 3
+ },
+ {
+  "word": "portrait",
+  "display": null,
+  "hints": [
+   "pose",
+   "sit",
+   "frame"
+  ],
+  "level": 3
+ },
+ {
+  "word": "poverty",
+  "display": null,
+  "hints": [
+   "line",
+   "slum",
+   "rags"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pretzel",
+  "display": null,
+  "hints": [
+   "knot",
+   "twist",
+   "salt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "programming",
+  "display": null,
+  "hints": [
+   "loop",
+   "stack",
+   "script"
+  ],
+  "level": 3
+ },
+ {
+  "word": "pun",
+  "display": null,
+  "hints": [
+   "groan",
+   "dad",
+   "play"
+  ],
+  "level": 3
+ },
+ {
+  "word": "punk",
+  "display": null,
+  "hints": [
+   "spikes",
+   "pins",
+   "crest"
+  ],
+  "level": 3
+ },
+ {
+  "word": "queue",
+  "display": null,
+  "hints": [
+   "turn",
+   "cut",
+   "Brits"
+  ],
+  "level": 3
+ },
+ {
+  "word": "quiz",
+  "display": null,
+  "hints": [
+   "buzz",
+   "pub",
+   "host"
+  ],
+  "level": 3
+ },
+ {
+  "word": "racism",
+  "display": null,
+  "hints": [
+   "slur",
+   "rights",
+   "bus"
+  ],
+  "level": 3
+ },
+ {
+  "word": "raincoat",
+  "display": null,
+  "hints": [
+   "hood",
+   "slick",
+   "mac"
+  ],
+  "level": 3
+ },
+ {
+  "word": "Ramadan",
+  "display": null,
+  "hints": [
+   "dusk",
+   "moon",
+   "Eid"
+  ],
+  "level": 3
+ },
+ {
+  "word": "reboot",
+  "display": null,
+  "hints": [
+   "cold",
+   "hang",
+   "flash"
+  ],
+  "level": 3
+ },
+ {
+  "word": "recess",
+  "display": null,
+  "hints": [
+   "bell",
+   "yard",
+   "swings"
+  ],
+  "level": 3
+ },
+ {
+  "word": "reunion",
+  "display": null,
+  "hints": [
+   "class",
+   "hugs",
+   "catch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "revenge",
+  "display": null,
+  "hints": [
+   "cold",
+   "dish",
+   "feud"
+  ],
+  "level": 3
+ },
+ {
+  "word": "revolution",
+  "display": null,
+  "hints": [
+   "coup",
+   "storm",
+   "red"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rhyme",
+  "display": null,
+  "hints": [
+   "verse",
+   "scheme",
+   "chime"
+  ],
+  "level": 3
+ },
+ {
+  "word": "riddle",
+  "display": null,
+  "hints": [
+   "sphinx",
+   "trick",
+   "clue"
+  ],
+  "level": 3
+ },
+ {
+  "word": "ringtone",
+  "display": null,
+  "hints": [
+   "mute",
+   "chime",
+   "loop"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rock",
+  "display": null,
+  "hints": [
+   "riff",
+   "amp",
+   "roll"
+  ],
+  "level": 3
+ },
+ {
+  "word": "romance",
+  "display": null,
+  "hints": [
+   "swoon",
+   "sigh",
+   "rose"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rubber",
+  "display": null,
+  "hints": [
+   "bounce",
+   "sap",
+   "band"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rudeness",
+  "display": null,
+  "hints": [
+   "snub",
+   "cheek",
+   "curt"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rugby",
+  "display": null,
+  "hints": [
+   "scrum",
+   "try",
+   "maul"
+  ],
+  "level": 3
+ },
+ {
+  "word": "rumor",
+  "display": "rumo(u)r",
+  "hints": [
+   "mill",
+   "word",
+   "spread"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sadness",
+  "display": null,
+  "hints": [
+   "blue",
+   "gloom",
+   "grief"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sailboat",
+  "display": null,
+  "hints": [
+   "tack",
+   "keel",
+   "jib"
+  ],
+  "level": 3
+ },
+ {
+  "word": "salary",
+  "display": null,
+  "hints": [
+   "gross",
+   "net",
+   "raise"
+  ],
+  "level": 3
+ },
+ {
+  "word": "salmon",
+  "display": null,
+  "hints": [
+   "roe",
+   "spawn",
+   "leap"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sandal",
+  "display": null,
+  "hints": [
+   "strap",
+   "Greek",
+   "tan"
+  ],
+  "level": 3
+ },
+ {
+  "word": "screw",
+  "display": null,
+  "hints": [
+   "thread",
+   "loose",
+   "slot"
+  ],
+  "level": 3
+ },
+ {
+  "word": "screwdriver",
+  "display": null,
+  "hints": [
+   "flat",
+   "cross",
+   "slot"
+  ],
+  "level": 3
+ },
+ {
+  "word": "scroll",
+  "display": null,
+  "hints": [
+   "wheel",
+   "feed",
+   "doom"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sculpture",
+  "display": null,
+  "hints": [
+   "bust",
+   "cast",
+   "carve"
+  ],
+  "level": 3
+ },
+ {
+  "word": "seal",
+  "display": null,
+  "hints": [
+   "clap",
+   "pup",
+   "stamp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "seaweed",
+  "display": null,
+  "hints": [
+   "kelp",
+   "wrap",
+   "tide"
+  ],
+  "level": 3
+ },
+ {
+  "word": "selfishness",
+  "display": null,
+  "hints": [
+   "hog",
+   "grab",
+   "first"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sequel",
+  "display": null,
+  "hints": [
+   "two",
+   "next",
+   "part"
+  ],
+  "level": 3
+ },
+ {
+  "word": "serenade",
+  "display": null,
+  "hints": [
+   "lute",
+   "sill",
+   "moon"
+  ],
+  "level": 3
+ },
+ {
+  "word": "shame",
+  "display": null,
+  "hints": [
+   "hang",
+   "walk",
+   "flush"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sitcom",
+  "display": null,
+  "hints": [
+   "track",
+   "set",
+   "couch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "skunk",
+  "display": null,
+  "hints": [
+   "spray",
+   "musk",
+   "stench"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sleepwalking",
+  "display": null,
+  "hints": [
+   "trance",
+   "wake",
+   "arms"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sloth",
+  "display": null,
+  "hints": [
+   "moss",
+   "toes",
+   "hang"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sombrero",
+  "display": null,
+  "hints": [
+   "brim",
+   "wide",
+   "straw"
+  ],
+  "level": 3
+ },
+ {
+  "word": "soundtrack",
+  "display": null,
+  "hints": [
+   "score",
+   "theme",
+   "scene"
+  ],
+  "level": 3
+ },
+ {
+  "word": "spam",
+  "display": null,
+  "hints": [
+   "junk",
+   "ham",
+   "bot"
+  ],
+  "level": 3
+ },
+ {
+  "word": "spelling",
+  "display": null,
+  "hints": [
+   "bee",
+   "check",
+   "drill"
+  ],
+  "level": 3
+ },
+ {
+  "word": "spoiler",
+  "display": null,
+  "hints": [
+   "warn",
+   "plot",
+   "twist"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sponge",
+  "display": null,
+  "hints": [
+   "holes",
+   "soak",
+   "Bob"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sprint",
+  "display": null,
+  "hints": [
+   "blocks",
+   "dash",
+   "gun"
+  ],
+  "level": 3
+ },
+ {
+  "word": "stapler",
+  "display": null,
+  "hints": [
+   "jam",
+   "bind",
+   "clamp"
+  ],
+  "level": 3
+ },
+ {
+  "word": "starfish",
+  "display": null,
+  "hints": [
+   "five",
+   "limb",
+   "tide"
+  ],
+  "level": 3
+ },
+ {
+  "word": "stool",
+  "display": null,
+  "hints": [
+   "bar",
+   "milk",
+   "three"
+  ],
+  "level": 3
+ },
+ {
+  "word": "streaming",
+  "display": null,
+  "hints": [
+   "lag",
+   "binge",
+   "live"
+  ],
+  "level": 3
+ },
+ {
+  "word": "stupidity",
+  "display": null,
+  "hints": [
+   "dunce",
+   "dense",
+   "thick"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sudoku",
+  "display": null,
+  "hints": [
+   "nine",
+   "grid",
+   "row"
+  ],
+  "level": 3
+ },
+ {
+  "word": "surprise",
+  "display": null,
+  "hints": [
+   "gasp",
+   "jump",
+   "cake"
+  ],
+  "level": 3
+ },
+ {
+  "word": "swamp",
+  "display": null,
+  "hints": [
+   "bog",
+   "reeds",
+   "croc"
+  ],
+  "level": 3
+ },
+ {
+  "word": "sweater",
+  "display": null,
+  "hints": [
+   "knit",
+   "itch",
+   "yarn"
+  ],
+  "level": 3
+ },
+ {
+  "word": "swimsuit",
+  "display": null,
+  "hints": [
+   "one",
+   "piece",
+   "tan"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tantrum",
+  "display": null,
+  "hints": [
+   "toy",
+   "floor",
+   "fit"
+  ],
+  "level": 3
+ },
+ {
+  "word": "theater",
+  "display": null,
+  "hints": [
+   "stalls",
+   "box",
+   "wings"
+  ],
+  "level": 3
+ },
+ {
+  "word": "thriller",
+  "display": null,
+  "hints": [
+   "twist",
+   "edge",
+   "plot"
+  ],
+  "level": 3
+ },
+ {
+  "word": "touchdown",
+  "display": null,
+  "hints": [
+   "zone",
+   "pass",
+   "six"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tragedy",
+  "display": null,
+  "hints": [
+   "Greek",
+   "flaw",
+   "fate"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tram",
+  "display": null,
+  "hints": [
+   "pole",
+   "bell",
+   "tracks"
+  ],
+  "level": 3
+ },
+ {
+  "word": "translation",
+  "display": null,
+  "hints": [
+   "dub",
+   "gloss",
+   "app"
+  ],
+  "level": 3
+ },
+ {
+  "word": "trial",
+  "display": null,
+  "hints": [
+   "dock",
+   "bench",
+   "oath"
+  ],
+  "level": 3
+ },
+ {
+  "word": "triathlon",
+  "display": null,
+  "hints": [
+   "three",
+   "change",
+   "grit"
+  ],
+  "level": 3
+ },
+ {
+  "word": "tricycle",
+  "display": null,
+  "hints": [
+   "tot",
+   "bell",
+   "first"
+  ],
+  "level": 3
+ },
+ {
+  "word": "trolling",
+  "display": null,
+  "hints": [
+   "bait",
+   "bridge",
+   "rage"
+  ],
+  "level": 3
+ },
+ {
+  "word": "unemployment",
+  "display": null,
+  "hints": [
+   "dole",
+   "rate",
+   "laid"
+  ],
+  "level": 3
+ },
+ {
+  "word": "unicycle",
+  "display": null,
+  "hints": [
+   "clown",
+   "fall",
+   "trick"
+  ],
+  "level": 3
+ },
+ {
+  "word": "vacation",
+  "display": null,
+  "hints": [
+   "leave",
+   "break",
+   "tan"
+  ],
+  "level": 3
+ },
+ {
+  "word": "vine",
+  "display": null,
+  "hints": [
+   "grape",
+   "creep",
+   "wine"
+  ],
+  "level": 3
+ },
+ {
+  "word": "volunteering",
+  "display": null,
+  "hints": [
+   "shift",
+   "cause",
+   "staff"
+  ],
+  "level": 3
+ },
+ {
+  "word": "vulture",
+  "display": null,
+  "hints": [
+   "bald",
+   "wait",
+   "rot"
+  ],
+  "level": 3
+ },
+ {
+  "word": "waffle",
+  "display": null,
+  "hints": [
+   "grid",
+   "squares",
+   "press"
+  ],
+  "level": 3
+ },
+ {
+  "word": "wagon",
+  "display": null,
+  "hints": [
+   "west",
+   "red",
+   "hitch"
+  ],
+  "level": 3
+ },
+ {
+  "word": "waltz",
+  "display": null,
+  "hints": [
+   "three",
+   "count",
+   "ball"
+  ],
+  "level": 3
+ },
+ {
+  "word": "wardrobe",
+  "display": null,
+  "hints": [
+   "witch",
+   "rail",
+   "doors"
+  ],
+  "level": 3
+ },
+ {
+  "word": "weightlifting",
+  "display": null,
+  "hints": [
+   "bar",
+   "squat",
+   "clean"
+  ],
+  "level": 3
+ },
+ {
+  "word": "woodpecker",
+  "display": null,
+  "hints": [
+   "knock",
+   "drum",
+   "tap"
+  ],
+  "level": 3
+ },
+ {
+  "word": "yacht",
+  "display": null,
+  "hints": [
+   "deck",
+   "club",
+   "port"
+  ],
+  "level": 3
+ },
+ {
+  "word": "yodel",
+  "display": null,
+  "hints": [
+   "Alps",
+   "Swiss",
+   "crack"
+  ],
+  "level": 3
+ },
+ {
+  "word": "advertising",
+  "display": null,
+  "hints": [
+   "slot",
+   "pitch",
+   "mad"
+  ],
+  "level": 4
+ },
+ {
+  "word": "album",
+  "display": null,
+  "hints": [
+   "side",
+   "sleeve",
+   "track"
+  ],
+  "level": 4
+ },
+ {
+  "word": "algebra",
+  "display": null,
+  "hints": [
+   "terms",
+   "solve",
+   "graph"
+  ],
+  "level": 4
+ },
+ {
+  "word": "algorithm",
+  "display": null,
+  "hints": [
+   "feed",
+   "steps",
+   "sort"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ambition",
+  "display": null,
+  "hints": [
+   "drive",
+   "climb",
+   "rung"
+  ],
+  "level": 4
+ },
+ {
+  "word": "animation",
+  "display": null,
+  "hints": [
+   "rig",
+   "flip",
+   "stop"
+  ],
+  "level": 4
+ },
+ {
+  "word": "anvil",
+  "display": null,
+  "hints": [
+   "forge",
+   "smith",
+   "horn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "appendix",
+  "display": null,
+  "hints": [
+   "burst",
+   "right",
+   "book"
+  ],
+  "level": 4
+ },
+ {
+  "word": "aqueduct",
+  "display": null,
+  "hints": [
+   "Rome",
+   "flow",
+   "span"
+  ],
+  "level": 4
+ },
+ {
+  "word": "architecture",
+  "display": null,
+  "hints": [
+   "plan",
+   "beam",
+   "dome"
+  ],
+  "level": 4
+ },
+ {
+  "word": "armadillo",
+  "display": null,
+  "hints": [
+   "roll",
+   "plates",
+   "dig"
+  ],
+  "level": 4
+ },
+ {
+  "word": "arrogance",
+  "display": null,
+  "hints": [
+   "snob",
+   "smug",
+   "nose"
+  ],
+  "level": 4
+ },
+ {
+  "word": "artichoke",
+  "display": null,
+  "hints": [
+   "heart",
+   "leaves",
+   "dip"
+  ],
+  "level": 4
+ },
+ {
+  "word": "asparagus",
+  "display": null,
+  "hints": [
+   "spears",
+   "tips",
+   "smell"
+  ],
+  "level": 4
+ },
+ {
+  "word": "atom",
+  "display": null,
+  "hints": [
+   "core",
+   "split",
+   "bond"
+  ],
+  "level": 4
+ },
+ {
+  "word": "autocorrect",
+  "display": null,
+  "hints": [
+   "duck",
+   "swap",
+   "smart"
+  ],
+  "level": 4
+ },
+ {
+  "word": "average",
+  "display": null,
+  "hints": [
+   "mean",
+   "norm",
+   "par"
+  ],
+  "level": 4
+ },
+ {
+  "word": "badger",
+  "display": null,
+  "hints": [
+   "sett",
+   "stripes",
+   "cull"
+  ],
+  "level": 4
+ },
+ {
+  "word": "barge",
+  "display": null,
+  "hints": [
+   "haul",
+   "coal",
+   "in"
+  ],
+  "level": 4
+ },
+ {
+  "word": "beret",
+  "display": null,
+  "hints": [
+   "tilt",
+   "French",
+   "green"
+  ],
+  "level": 4
+ },
+ {
+  "word": "betrayal",
+  "display": null,
+  "hints": [
+   "knife",
+   "kiss",
+   "sold"
+  ],
+  "level": 4
+ },
+ {
+  "word": "birdwatching",
+  "display": null,
+  "hints": [
+   "hide",
+   "twitch",
+   "scope"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bison",
+  "display": null,
+  "hints": [
+   "plains",
+   "herd",
+   "hump"
+  ],
+  "level": 4
+ },
+ {
+  "word": "blimp",
+  "display": null,
+  "hints": [
+   "gas",
+   "ads",
+   "float"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bonsai",
+  "display": null,
+  "hints": [
+   "prune",
+   "trim",
+   "Zen"
+  ],
+  "level": 4
+ },
+ {
+  "word": "boycott",
+  "display": null,
+  "hints": [
+   "shun",
+   "snub",
+   "list"
+  ],
+  "level": 4
+ },
+ {
+  "word": "browser",
+  "display": null,
+  "hints": [
+   "tab",
+   "bar",
+   "zoom"
+  ],
+  "level": 4
+ },
+ {
+  "word": "budget",
+  "display": null,
+  "hints": [
+   "plan",
+   "cap",
+   "tight"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bulldozer",
+  "display": null,
+  "hints": [
+   "blade",
+   "clear",
+   "raze"
+  ],
+  "level": 4
+ },
+ {
+  "word": "bureaucracy",
+  "display": null,
+  "hints": [
+   "tape",
+   "stamp",
+   "clerk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "busking",
+  "display": null,
+  "hints": [
+   "hat",
+   "case",
+   "coins"
+  ],
+  "level": 4
+ },
+ {
+  "word": "campaign",
+  "display": null,
+  "hints": [
+   "trail",
+   "stump",
+   "pins"
+  ],
+  "level": 4
+ },
+ {
+  "word": "capitalism",
+  "display": null,
+  "hints": [
+   "stock",
+   "wage",
+   "rent"
+  ],
+  "level": 4
+ },
+ {
+  "word": "catamaran",
+  "display": null,
+  "hints": [
+   "hulls",
+   "twin",
+   "net"
+  ],
+  "level": 4
+ },
+ {
+  "word": "censorship",
+  "display": null,
+  "hints": [
+   "bleep",
+   "burn",
+   "mute"
+  ],
+  "level": 4
+ },
+ {
+  "word": "chameleon",
+  "display": null,
+  "hints": [
+   "blend",
+   "tongue",
+   "hue"
+  ],
+  "level": 4
+ },
+ {
+  "word": "charm",
+  "display": null,
+  "hints": [
+   "wink",
+   "prince",
+   "spell"
+  ],
+  "level": 4
+ },
+ {
+  "word": "chatbot",
+  "display": null,
+  "hints": [
+   "prompt",
+   "script",
+   "fake"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cheetah",
+  "display": null,
+  "hints": [
+   "sprint",
+   "lean",
+   "sleek"
+  ],
+  "level": 4
+ },
+ {
+  "word": "chisel",
+  "display": null,
+  "hints": [
+   "carve",
+   "stone",
+   "sculpt"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cinnamon",
+  "display": null,
+  "hints": [
+   "bark",
+   "roll",
+   "stick"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cliché",
+  "display": null,
+  "hints": [
+   "worn",
+   "stale",
+   "trite"
+  ],
+  "level": 4
+ },
+ {
+  "word": "clumsiness",
+  "display": null,
+  "hints": [
+   "thumbs",
+   "oaf",
+   "trip"
+  ],
+  "level": 4
+ },
+ {
+  "word": "collarbone",
+  "display": null,
+  "hints": [
+   "snap",
+   "fall",
+   "neck"
+  ],
+  "level": 4
+ },
+ {
+  "word": "collecting",
+  "display": null,
+  "hints": [
+   "set",
+   "rare",
+   "mint"
+  ],
+  "level": 4
+ },
+ {
+  "word": "comedy",
+  "display": null,
+  "hints": [
+   "gag",
+   "wit",
+   "sketch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "communism",
+  "display": null,
+  "hints": [
+   "star",
+   "plan",
+   "wall"
+  ],
+  "level": 4
+ },
+ {
+  "word": "commuting",
+  "display": null,
+  "hints": [
+   "rush",
+   "fare",
+   "pass"
+  ],
+  "level": 4
+ },
+ {
+  "word": "confidence",
+  "display": null,
+  "hints": [
+   "poise",
+   "chin",
+   "strut"
+  ],
+  "level": 4
+ },
+ {
+  "word": "corruption",
+  "display": null,
+  "hints": [
+   "graft",
+   "rot",
+   "sleaze"
+  ],
+  "level": 4
+ },
+ {
+  "word": "creativity",
+  "display": null,
+  "hints": [
+   "muse",
+   "spark",
+   "flair"
+  ],
+  "level": 4
+ },
+ {
+  "word": "credit",
+  "display": null,
+  "hints": [
+   "score",
+   "line",
+   "roll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "crowbar",
+  "display": null,
+  "hints": [
+   "pry",
+   "break",
+   "jam"
+  ],
+  "level": 4
+ },
+ {
+  "word": "crutch",
+  "display": null,
+  "hints": [
+   "prop",
+   "lean",
+   "cast"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cyberbullying",
+  "display": null,
+  "hints": [
+   "troll",
+   "dox",
+   "mob"
+  ],
+  "level": 4
+ },
+ {
+  "word": "cynicism",
+  "display": null,
+  "hints": [
+   "sneer",
+   "doubt",
+   "scorn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "daffodil",
+  "display": null,
+  "hints": [
+   "Wales",
+   "bulb",
+   "March"
+  ],
+  "level": 4
+ },
+ {
+  "word": "dandelion",
+  "display": null,
+  "hints": [
+   "puff",
+   "clock",
+   "wish"
+  ],
+  "level": 4
+ },
+ {
+  "word": "deepfake",
+  "display": null,
+  "hints": [
+   "swap",
+   "voice",
+   "lips"
+  ],
+  "level": 4
+ },
+ {
+  "word": "democracy",
+  "display": null,
+  "hints": [
+   "Greek",
+   "rights",
+   "house"
+  ],
+  "level": 4
+ },
+ {
+  "word": "dictatorship",
+  "display": null,
+  "hints": [
+   "purge",
+   "cult",
+   "rigged"
+  ],
+  "level": 4
+ },
+ {
+  "word": "dimple",
+  "display": null,
+  "hints": [
+   "cheek",
+   "grin",
+   "dent"
+  ],
+  "level": 4
+ },
+ {
+  "word": "diplomacy",
+  "display": null,
+  "hints": [
+   "tact",
+   "pact",
+   "smooth"
+  ],
+  "level": 4
+ },
+ {
+  "word": "disappointment",
+  "display": null,
+  "hints": [
+   "sigh",
+   "flat",
+   "shrug"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Diwali",
+  "display": null,
+  "hints": [
+   "lamps",
+   "clay",
+   "oil"
+  ],
+  "level": 4
+ },
+ {
+  "word": "doormat",
+  "display": null,
+  "hints": [
+   "wipe",
+   "key",
+   "stomp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "dragonfly",
+  "display": null,
+  "hints": [
+   "pond",
+   "darts",
+   "veins"
+  ],
+  "level": 4
+ },
+ {
+  "word": "economy",
+  "display": null,
+  "hints": [
+   "growth",
+   "boom",
+   "bust"
+  ],
+  "level": 4
+ },
+ {
+  "word": "eel",
+  "display": null,
+  "hints": [
+   "shock",
+   "slick",
+   "coil"
+  ],
+  "level": 4
+ },
+ {
+  "word": "eggplant",
+  "display": null,
+  "hints": [
+   "gloss",
+   "dip",
+   "bulb"
+  ],
+  "level": 4
+ },
+ {
+  "word": "empathy",
+  "display": null,
+  "hints": [
+   "shoes",
+   "tune",
+   "sense"
+  ],
+  "level": 4
+ },
+ {
+  "word": "encryption",
+  "display": null,
+  "hints": [
+   "key",
+   "hash",
+   "crack"
+  ],
+  "level": 4
+ },
+ {
+  "word": "envy",
+  "display": null,
+  "hints": [
+   "green",
+   "sin",
+   "grass"
+  ],
+  "level": 4
+ },
+ {
+  "word": "epic",
+  "display": null,
+  "hints": [
+   "Troy",
+   "vast",
+   "bard"
+  ],
+  "level": 4
+ },
+ {
+  "word": "equality",
+  "display": null,
+  "hints": [
+   "gap",
+   "rights",
+   "par"
+  ],
+  "level": 4
+ },
+ {
+  "word": "equation",
+  "display": null,
+  "hints": [
+   "solve",
+   "sides",
+   "root"
+  ],
+  "level": 4
+ },
+ {
+  "word": "excavator",
+  "display": null,
+  "hints": [
+   "arm",
+   "scoop",
+   "tracks"
+  ],
+  "level": 4
+ },
+ {
+  "word": "exhibition",
+  "display": null,
+  "hints": [
+   "wing",
+   "loan",
+   "guide"
+  ],
+  "level": 4
+ },
+ {
+  "word": "experiment",
+  "display": null,
+  "hints": [
+   "lab",
+   "rat",
+   "proof"
+  ],
+  "level": 4
+ },
+ {
+  "word": "fable",
+  "display": null,
+  "hints": [
+   "Greek",
+   "fox",
+   "crow"
+  ],
+  "level": 4
+ },
+ {
+  "word": "fashion",
+  "display": null,
+  "hints": [
+   "trend",
+   "chic",
+   "vogue"
+  ],
+  "level": 4
+ },
+ {
+  "word": "fern",
+  "display": null,
+  "hints": [
+   "frond",
+   "spores",
+   "curl"
+  ],
+  "level": 4
+ },
+ {
+  "word": "firewall",
+  "display": null,
+  "hints": [
+   "port",
+   "gate",
+   "rule"
+  ],
+  "level": 4
+ },
+ {
+  "word": "forgiveness",
+  "display": null,
+  "hints": [
+   "slate",
+   "grudge",
+   "clean"
+  ],
+  "level": 4
+ },
+ {
+  "word": "freedom",
+  "display": null,
+  "hints": [
+   "chains",
+   "cage",
+   "wings"
+  ],
+  "level": 4
+ },
+ {
+  "word": "frustration",
+  "display": null,
+  "hints": [
+   "wall",
+   "knot",
+   "grit"
+  ],
+  "level": 4
+ },
+ {
+  "word": "funnel",
+  "display": null,
+  "hints": [
+   "cone",
+   "pour",
+   "spout"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gene",
+  "display": null,
+  "hints": [
+   "trait",
+   "strand",
+   "pea"
+  ],
+  "level": 4
+ },
+ {
+  "word": "generosity",
+  "display": null,
+  "hints": [
+   "alms",
+   "tip",
+   "purse"
+  ],
+  "level": 4
+ },
+ {
+  "word": "geyser",
+  "display": null,
+  "hints": [
+   "spout",
+   "burst",
+   "Old"
+  ],
+  "level": 4
+ },
+ {
+  "word": "glider",
+  "display": null,
+  "hints": [
+   "soar",
+   "wings",
+   "tow"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gondola",
+  "display": null,
+  "hints": [
+   "pole",
+   "stripes",
+   "lift"
+  ],
+  "level": 4
+ },
+ {
+  "word": "grammar",
+  "display": null,
+  "hints": [
+   "tense",
+   "clause",
+   "verb"
+  ],
+  "level": 4
+ },
+ {
+  "word": "grasshopper",
+  "display": null,
+  "hints": [
+   "chirp",
+   "knees",
+   "field"
+  ],
+  "level": 4
+ },
+ {
+  "word": "gratitude",
+  "display": null,
+  "hints": [
+   "grace",
+   "owe",
+   "note"
+  ],
+  "level": 4
+ },
+ {
+  "word": "guilt",
+  "display": null,
+  "hints": [
+   "trip",
+   "gnaw",
+   "sin"
+  ],
+  "level": 4
+ },
+ {
+  "word": "Hanukkah",
+  "display": null,
+  "hints": [
+   "eight",
+   "oil",
+   "spin"
+  ],
+  "level": 4
+ },
+ {
+  "word": "harmony",
+  "display": null,
+  "hints": [
+   "chord",
+   "third",
+   "blend"
+  ],
+  "level": 4
+ },
+ {
+  "word": "holly",
+  "display": null,
+  "hints": [
+   "prick",
+   "wreath",
+   "bough"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hologram",
+  "display": null,
+  "hints": [
+   "beam",
+   "ghost",
+   "ray"
+  ],
+  "level": 4
+ },
+ {
+  "word": "honesty",
+  "display": null,
+  "hints": [
+   "oath",
+   "frank",
+   "plain"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hovercraft",
+  "display": null,
+  "hints": [
+   "skirt",
+   "eels",
+   "fan"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hummingbird",
+  "display": null,
+  "hints": [
+   "blur",
+   "sip",
+   "dart"
+  ],
+  "level": 4
+ },
+ {
+  "word": "humor",
+  "display": "humo(u)r",
+  "hints": [
+   "wit",
+   "dry",
+   "sense"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hyena",
+  "display": null,
+  "hints": [
+   "laugh",
+   "pack",
+   "scrap"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hypocrisy",
+  "display": null,
+  "hints": [
+   "preach",
+   "mask",
+   "pot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "hypothesis",
+  "display": null,
+  "hints": [
+   "null",
+   "claim",
+   "bold"
+  ],
+  "level": 4
+ },
+ {
+  "word": "inflation",
+  "display": null,
+  "hints": [
+   "rate",
+   "rise",
+   "hike"
+  ],
+  "level": 4
+ },
+ {
+  "word": "insurance",
+  "display": null,
+  "hints": [
+   "claim",
+   "risk",
+   "plan"
+  ],
+  "level": 4
+ },
+ {
+  "word": "investment",
+  "display": null,
+  "hints": [
+   "stake",
+   "yield",
+   "fund"
+  ],
+  "level": 4
+ },
+ {
+  "word": "irony",
+  "display": null,
+  "hints": [
+   "twist",
+   "wry",
+   "rain"
+  ],
+  "level": 4
+ },
+ {
+  "word": "jingle",
+  "display": null,
+  "hints": [
+   "ad",
+   "brand",
+   "hook"
+  ],
+  "level": 4
+ },
+ {
+  "word": "justice",
+  "display": null,
+  "hints": [
+   "scales",
+   "blind",
+   "sword"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kayak",
+  "display": null,
+  "hints": [
+   "skirt",
+   "roll",
+   "spray"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kimono",
+  "display": null,
+  "hints": [
+   "sash",
+   "silk",
+   "robe"
+  ],
+  "level": 4
+ },
+ {
+  "word": "kindness",
+  "display": null,
+  "hints": [
+   "deed",
+   "warmth",
+   "soft"
+  ],
+  "level": 4
+ },
+ {
+  "word": "knuckle",
+  "display": null,
+  "hints": [
+   "crack",
+   "rap",
+   "brass"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ladle",
+  "display": null,
+  "hints": [
+   "dip",
+   "scoop",
+   "punch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "lawsuit",
+  "display": null,
+  "hints": [
+   "tort",
+   "claim",
+   "writ"
+  ],
+  "level": 4
+ },
+ {
+  "word": "legend",
+  "display": null,
+  "hints": [
+   "lore",
+   "told",
+   "folk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "lily",
+  "display": null,
+  "hints": [
+   "pad",
+   "pond",
+   "pure"
+  ],
+  "level": 4
+ },
+ {
+  "word": "literature",
+  "display": null,
+  "hints": [
+   "prose",
+   "verse",
+   "Bard"
+  ],
+  "level": 4
+ },
+ {
+  "word": "llama",
+  "display": null,
+  "hints": [
+   "spit",
+   "pack",
+   "shear"
+  ],
+  "level": 4
+ },
+ {
+  "word": "lotus",
+  "display": null,
+  "hints": [
+   "pose",
+   "mud",
+   "pad"
+  ],
+  "level": 4
+ },
+ {
+  "word": "loyalty",
+  "display": null,
+  "hints": [
+   "card",
+   "dog",
+   "knight"
+  ],
+  "level": 4
+ },
+ {
+  "word": "magnetism",
+  "display": null,
+  "hints": [
+   "field",
+   "poles",
+   "north"
+  ],
+  "level": 4
+ },
+ {
+  "word": "masterpiece",
+  "display": null,
+  "hints": [
+   "peak",
+   "gem",
+   "rare"
+  ],
+  "level": 4
+ },
+ {
+  "word": "matchbox",
+  "display": null,
+  "hints": [
+   "strike",
+   "sticks",
+   "slide"
+  ],
+  "level": 4
+ },
+ {
+  "word": "meerkat",
+  "display": null,
+  "hints": [
+   "mob",
+   "guard",
+   "watch"
+  ],
+  "level": 4
+ },
+ {
+  "word": "melody",
+  "display": null,
+  "hints": [
+   "hum",
+   "line",
+   "hook"
+  ],
+  "level": 4
+ },
+ {
+  "word": "metaphor",
+  "display": null,
+  "hints": [
+   "trope",
+   "verse",
+   "link"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mistletoe",
+  "display": null,
+  "hints": [
+   "kiss",
+   "hang",
+   "sprig"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mitten",
+  "display": null,
+  "hints": [
+   "thumb",
+   "string",
+   "lost"
+  ],
+  "level": 4
+ },
+ {
+  "word": "monocle",
+  "display": null,
+  "hints": [
+   "chain",
+   "posh",
+   "squint"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mood",
+  "display": null,
+  "hints": [
+   "swing",
+   "ring",
+   "vibe"
+  ],
+  "level": 4
+ },
+ {
+  "word": "mortgage",
+  "display": null,
+  "hints": [
+   "rate",
+   "deed",
+   "fixed"
+  ],
+  "level": 4
+ },
+ {
+  "word": "motivation",
+  "display": null,
+  "hints": [
+   "drive",
+   "spark",
+   "why"
+  ],
+  "level": 4
+ },
+ {
+  "word": "myth",
+  "display": null,
+  "hints": [
+   "Greek",
+   "gods",
+   "lore"
+  ],
+  "level": 4
+ },
+ {
+  "word": "naivety",
+  "display": null,
+  "hints": [
+   "green",
+   "lamb",
+   "dupe"
+  ],
+  "level": 4
+ },
+ {
+  "word": "napkin",
+  "display": null,
+  "hints": [
+   "lap",
+   "fold",
+   "ring"
+  ],
+  "level": 4
+ },
+ {
+  "word": "narwhal",
+  "display": null,
+  "hints": [
+   "tusk",
+   "pod",
+   "spear"
+  ],
+  "level": 4
+ },
+ {
+  "word": "navel",
+  "display": null,
+  "hints": [
+   "lint",
+   "gaze",
+   "cord"
+  ],
+  "level": 4
+ },
+ {
+  "word": "nettle",
+  "display": null,
+  "hints": [
+   "rash",
+   "dock",
+   "soup"
+  ],
+  "level": 4
+ },
+ {
+  "word": "nostalgia",
+  "display": null,
+  "hints": [
+   "yearn",
+   "smell",
+   "then"
+  ],
+  "level": 4
+ },
+ {
+  "word": "nostril",
+  "display": null,
+  "hints": [
+   "flare",
+   "pick",
+   "sniff"
+  ],
+  "level": 4
+ },
+ {
+  "word": "offside",
+  "display": null,
+  "hints": [
+   "flag",
+   "line",
+   "rule"
+  ],
+  "level": 4
+ },
+ {
+  "word": "optimism",
+  "display": null,
+  "hints": [
+   "half",
+   "glass",
+   "rose"
+  ],
+  "level": 4
+ },
+ {
+  "word": "orchid",
+  "display": null,
+  "hints": [
+   "rare",
+   "moth",
+   "pot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "ostrich",
+  "display": null,
+  "hints": [
+   "sand",
+   "kick",
+   "plume"
+  ],
+  "level": 4
+ },
+ {
+  "word": "otter",
+  "display": null,
+  "hints": [
+   "float",
+   "stream",
+   "clam"
+  ],
+  "level": 4
+ },
+ {
+  "word": "overalls",
+  "display": null,
+  "hints": [
+   "bib",
+   "straps",
+   "clasp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "padlock",
+  "display": null,
+  "hints": [
+   "code",
+   "spin",
+   "chain"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pangolin",
+  "display": null,
+  "hints": [
+   "scales",
+   "ants",
+   "roll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "paparazzi",
+  "display": null,
+  "hints": [
+   "lens",
+   "zoom",
+   "chase"
+  ],
+  "level": 4
+ },
+ {
+  "word": "paperclip",
+  "display": null,
+  "hints": [
+   "bend",
+   "loop",
+   "twist"
+  ],
+  "level": 4
+ },
+ {
+  "word": "parody",
+  "display": null,
+  "hints": [
+   "spoof",
+   "mock",
+   "ape"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pelican",
+  "display": null,
+  "hints": [
+   "pouch",
+   "scoop",
+   "gulp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "perfectionism",
+  "display": null,
+  "hints": [
+   "flaw",
+   "nit",
+   "ten"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pessimism",
+  "display": null,
+  "hints": [
+   "doom",
+   "gloom",
+   "cloud"
+  ],
+  "level": 4
+ },
+ {
+  "word": "phishing",
+  "display": null,
+  "hints": [
+   "lure",
+   "spoof",
+   "link"
+  ],
+  "level": 4
+ },
+ {
+  "word": "photosynthesis",
+  "display": null,
+  "hints": [
+   "starch",
+   "gas",
+   "cells"
+  ],
+  "level": 4
+ },
+ {
+  "word": "physics",
+  "display": null,
+  "hints": [
+   "force",
+   "mass",
+   "quark"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pickaxe",
+  "display": null,
+  "hints": [
+   "mine",
+   "ore",
+   "rush"
+  ],
+  "level": 4
+ },
+ {
+  "word": "piranha",
+  "display": null,
+  "hints": [
+   "school",
+   "shred",
+   "strip"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pitchfork",
+  "display": null,
+  "hints": [
+   "hay",
+   "mob",
+   "prongs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "platypus",
+  "display": null,
+  "hints": [
+   "duck",
+   "bill",
+   "eggs"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pliers",
+  "display": null,
+  "hints": [
+   "jaws",
+   "pinch",
+   "crimp"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pomegranate",
+  "display": null,
+  "hints": [
+   "seeds",
+   "stain",
+   "crown"
+  ],
+  "level": 4
+ },
+ {
+  "word": "poncho",
+  "display": null,
+  "hints": [
+   "fringe",
+   "hole",
+   "drape"
+  ],
+  "level": 4
+ },
+ {
+  "word": "poppy",
+  "display": null,
+  "hints": [
+   "seed",
+   "war",
+   "pin"
+  ],
+  "level": 4
+ },
+ {
+  "word": "porcelain",
+  "display": null,
+  "hints": [
+   "glaze",
+   "doll",
+   "kiln"
+  ],
+  "level": 4
+ },
+ {
+  "word": "porcupine",
+  "display": null,
+  "hints": [
+   "quills",
+   "pins",
+   "prick"
+  ],
+  "level": 4
+ },
+ {
+  "word": "premiere",
+  "display": null,
+  "hints": [
+   "press",
+   "rope",
+   "gown"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pride",
+  "display": null,
+  "hints": [
+   "sin",
+   "chest",
+   "fall"
+  ],
+  "level": 4
+ },
+ {
+  "word": "privacy",
+  "display": null,
+  "hints": [
+   "blinds",
+   "lock",
+   "mind"
+  ],
+  "level": 4
+ },
+ {
+  "word": "probability",
+  "display": null,
+  "hints": [
+   "odds",
+   "dice",
+   "coin"
+  ],
+  "level": 4
+ },
+ {
+  "word": "procrastination",
+  "display": null,
+  "hints": [
+   "put",
+   "stall",
+   "then"
+  ],
+  "level": 4
+ },
+ {
+  "word": "propaganda",
+  "display": null,
+  "hints": [
+   "spin",
+   "slant",
+   "brain"
+  ],
+  "level": 4
+ },
+ {
+  "word": "pulley",
+  "display": null,
+  "hints": [
+   "wheel",
+   "crane",
+   "block"
+  ],
+  "level": 4
+ },
+ {
+  "word": "raccoon",
+  "display": null,
+  "hints": [
+   "mask",
+   "bin",
+   "trash"
+  ],
+  "level": 4
+ },
+ {
+  "word": "radiator",
+  "display": null,
+  "hints": [
+   "fins",
+   "bleed",
+   "valve"
+  ],
+  "level": 4
+ },
+ {
+  "word": "rattle",
+  "display": null,
+  "hints": [
+   "shake",
+   "snake",
+   "beads"
+  ],
+  "level": 4
+ },
+ {
+  "word": "referendum",
+  "display": null,
+  "hints": [
+   "poll",
+   "yes",
+   "Swiss"
+  ],
+  "level": 4
+ },
+ {
+  "word": "reggae",
+  "display": null,
+  "hints": [
+   "roots",
+   "dub",
+   "ska"
+  ],
+  "level": 4
+ },
+ {
+  "word": "regret",
+  "display": null,
+  "hints": [
+   "rue",
+   "should",
+   "had"
+  ],
+  "level": 4
+ },
+ {
+  "word": "rehearsal",
+  "display": null,
+  "hints": [
+   "run",
+   "dress",
+   "notes"
+  ],
+  "level": 4
+ },
+ {
+  "word": "relief",
+  "display": null,
+  "hints": [
+   "phew",
+   "sigh",
+   "weight"
+  ],
+  "level": 4
+ },
+ {
+  "word": "rhythm",
+  "display": null,
+  "hints": [
+   "tap",
+   "groove",
+   "time"
+  ],
+  "level": 4
+ },
+ {
+  "word": "rickshaw",
+  "display": null,
+  "hints": [
+   "pull",
+   "cart",
+   "tuk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sandpaper",
+  "display": null,
+  "hints": [
+   "grit",
+   "smooth",
+   "grain"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sarcasm",
+  "display": null,
+  "hints": [
+   "sure",
+   "wow",
+   "tone"
+  ],
+  "level": 4
+ },
+ {
+  "word": "satire",
+  "display": null,
+  "hints": [
+   "mock",
+   "spoof",
+   "scorn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "scandal",
+  "display": null,
+  "hints": [
+   "leak",
+   "gate",
+   "press"
+  ],
+  "level": 4
+ },
+ {
+  "word": "scholarship",
+  "display": null,
+  "hints": [
+   "grant",
+   "fund",
+   "bright"
+  ],
+  "level": 4
+ },
+ {
+  "word": "scorpion",
+  "display": null,
+  "hints": [
+   "sting",
+   "curl",
+   "sand"
+  ],
+  "level": 4
+ },
+ {
+  "word": "scythe",
+  "display": null,
+  "hints": [
+   "reap",
+   "Grim",
+   "blade"
+  ],
+  "level": 4
+ },
+ {
+  "word": "seahorse",
+  "display": null,
+  "hints": [
+   "dad",
+   "curl",
+   "snout"
+  ],
+  "level": 4
+ },
+ {
+  "word": "shears",
+  "display": null,
+  "hints": [
+   "sheep",
+   "hedge",
+   "trim"
+  ],
+  "level": 4
+ },
+ {
+  "word": "shyness",
+  "display": null,
+  "hints": [
+   "blush",
+   "wall",
+   "mouse"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sickle",
+  "display": null,
+  "hints": [
+   "moon",
+   "hook",
+   "reap"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sieve",
+  "display": null,
+  "hints": [
+   "mesh",
+   "sift",
+   "strain"
+  ],
+  "level": 4
+ },
+ {
+  "word": "slang",
+  "display": null,
+  "hints": [
+   "lit",
+   "cant",
+   "yo"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sleigh",
+  "display": null,
+  "hints": [
+   "bells",
+   "reins",
+   "sack"
+  ],
+  "level": 4
+ },
+ {
+  "word": "software",
+  "display": null,
+  "hints": [
+   "patch",
+   "build",
+   "dev"
+  ],
+  "level": 4
+ },
+ {
+  "word": "spatula",
+  "display": null,
+  "hints": [
+   "flip",
+   "scrape",
+   "turn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "spreadsheet",
+  "display": null,
+  "hints": [
+   "cell",
+   "grid",
+   "sort"
+  ],
+  "level": 4
+ },
+ {
+  "word": "stalactite",
+  "display": null,
+  "hints": [
+   "drip",
+   "lime",
+   "spike"
+  ],
+  "level": 4
+ },
+ {
+  "word": "startup",
+  "display": null,
+  "hints": [
+   "pitch",
+   "seed",
+   "burn"
+  ],
+  "level": 4
+ },
+ {
+  "word": "statistics",
+  "display": null,
+  "hints": [
+   "mean",
+   "chart",
+   "poll"
+  ],
+  "level": 4
+ },
+ {
+  "word": "stethoscope",
+  "display": null,
+  "hints": [
+   "beat",
+   "chest",
+   "cold"
+  ],
+  "level": 4
+ },
+ {
+  "word": "stingray",
+  "display": null,
+  "hints": [
+   "barb",
+   "glide",
+   "kite"
+  ],
+  "level": 4
+ },
+ {
+  "word": "stubbornness",
+  "display": null,
+  "hints": [
+   "mule",
+   "ox",
+   "dig"
+  ],
+  "level": 4
+ },
+ {
+  "word": "sundial",
+  "display": null,
+  "hints": [
+   "noon",
+   "cast",
+   "stick"
+  ],
+  "level": 4
+ },
+ {
+  "word": "suspenders",
+  "display": null,
+  "hints": [
+   "straps",
+   "clips",
+   "snap"
+  ],
+  "level": 4
+ },
+ {
+  "word": "symphony",
+  "display": null,
+  "hints": [
+   "score",
+   "fifth",
+   "hall"
+  ],
+  "level": 4
+ },
+ {
+  "word": "synonym",
+  "display": null,
+  "hints": [
+   "twin",
+   "swap",
+   "list"
+  ],
+  "level": 4
+ },
+ {
+  "word": "syringe",
+  "display": null,
+  "hints": [
+   "plunge",
+   "jab",
+   "dose"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tadpole",
+  "display": null,
+  "hints": [
+   "spawn",
+   "legs",
+   "jar"
+  ],
+  "level": 4
+ },
+ {
+  "word": "teapot",
+  "display": null,
+  "hints": [
+   "spout",
+   "short",
+   "stout"
+  ],
+  "level": 4
+ },
+ {
+  "word": "temper",
+  "display": null,
+  "hints": [
+   "fuse",
+   "flare",
+   "lose"
+  ],
+  "level": 4
+ },
+ {
+  "word": "theory",
+  "display": null,
+  "hints": [
+   "string",
+   "proof",
+   "law"
+  ],
+  "level": 4
+ },
+ {
+  "word": "thesis",
+  "display": null,
+  "hints": [
+   "claim",
+   "cite",
+   "proof"
+  ],
+  "level": 4
+ },
+ {
+  "word": "thimble",
+  "display": null,
+  "hints": [
+   "prick",
+   "cap",
+   "dents"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tiara",
+  "display": null,
+  "hints": [
+   "prom",
+   "bride",
+   "gems"
+  ],
+  "level": 4
+ },
+ {
+  "word": "toga",
+  "display": null,
+  "hints": [
+   "sheet",
+   "drape",
+   "Rome"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tonsil",
+  "display": null,
+  "hints": [
+   "pair",
+   "swell",
+   "ice"
+  ],
+  "level": 4
+ },
+ {
+  "word": "toucan",
+  "display": null,
+  "hints": [
+   "bill",
+   "rain",
+   "fruit"
+  ],
+  "level": 4
+ },
+ {
+  "word": "touchscreen",
+  "display": null,
+  "hints": [
+   "tap",
+   "pinch",
+   "smudge"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tourism",
+  "display": null,
+  "hints": [
+   "guide",
+   "trap",
+   "snaps"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tournament",
+  "display": null,
+  "hints": [
+   "round",
+   "draw",
+   "seed"
+  ],
+  "level": 4
+ },
+ {
+  "word": "trowel",
+  "display": null,
+  "hints": [
+   "brick",
+   "spread",
+   "pot"
+  ],
+  "level": 4
+ },
+ {
+  "word": "trust",
+  "display": null,
+  "hints": [
+   "fall",
+   "bond",
+   "earned"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tugboat",
+  "display": null,
+  "hints": [
+   "pull",
+   "tow",
+   "dock"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tulip",
+  "display": null,
+  "hints": [
+   "bulb",
+   "Dutch",
+   "spring"
+  ],
+  "level": 4
+ },
+ {
+  "word": "turban",
+  "display": null,
+  "hints": [
+   "Sikh",
+   "wrap",
+   "wind"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tuxedo",
+  "display": null,
+  "hints": [
+   "tails",
+   "prom",
+   "bow"
+  ],
+  "level": 4
+ },
+ {
+  "word": "tweezers",
+  "display": null,
+  "hints": [
+   "brows",
+   "pluck",
+   "tip"
+  ],
+  "level": 4
+ },
+ {
+  "word": "unboxing",
+  "display": null,
+  "hints": [
+   "tape",
+   "haul",
+   "cut"
+  ],
+  "level": 4
+ },
+ {
+  "word": "update",
+  "display": null,
+  "hints": [
+   "patch",
+   "notes",
+   "wait"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vase",
+  "display": null,
+  "hints": [
+   "urn",
+   "Ming",
+   "stems"
+  ],
+  "level": 4
+ },
+ {
+  "word": "velvet",
+  "display": null,
+  "hints": [
+   "rope",
+   "plush",
+   "crushed"
+  ],
+  "level": 4
+ },
+ {
+  "word": "vocabulary",
+  "display": null,
+  "hints": [
+   "range",
+   "stock",
+   "rich"
+  ],
+  "level": 4
+ },
+ {
+  "word": "waistcoat",
+  "display": null,
+  "hints": [
+   "three",
+   "fob",
+   "piece"
+  ],
+  "level": 4
+ },
+ {
+  "word": "walrus",
+  "display": null,
+  "hints": [
+   "tusks",
+   "floe",
+   "bulk"
+  ],
+  "level": 4
+ },
+ {
+  "word": "wealth",
+  "display": null,
+  "hints": [
+   "means",
+   "net",
+   "gold"
+  ],
+  "level": 4
+ },
+ {
+  "word": "wheelbarrow",
+  "display": null,
+  "hints": [
+   "tip",
+   "load",
+   "one"
+  ],
+  "level": 4
+ },
+ {
+  "word": "whisk",
+  "display": null,
+  "hints": [
+   "froth",
+   "loops",
+   "peaks"
+  ],
+  "level": 4
+ },
+ {
+  "word": "willow",
+  "display": null,
+  "hints": [
+   "weep",
+   "bend",
+   "bank"
+  ],
+  "level": 4
+ },
+ {
+  "word": "wisdom",
+  "display": null,
+  "hints": [
+   "owl",
+   "sage",
+   "teeth"
+  ],
+  "level": 4
+ },
+ {
+  "word": "wrench",
+  "display": null,
+  "hints": [
+   "jaw",
+   "grip",
+   "plumb"
+  ],
+  "level": 4
+ }
+]

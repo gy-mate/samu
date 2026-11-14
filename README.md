@@ -7,8 +7,12 @@ Hungarian.
 
 ## Rules
 
+- On first launch the app asks for the two players' names and gives each of them a practice
+  word, with no clock and no points.
 - A guessed word gives the duo **+1** point. Every word of more than one syllable used while
   describing costs **−1** (the *Long word!* button), but the score never goes below 0.
+- *Hint* shows three clever one-syllable words for the current word, for **−0.5** point (once
+  per word).
 - *Got it*, *Got it, make it harder* and *Got it, make it easier* count the point and set the
   difficulty of the next word. *Skip it* gives no point and makes the next word easier. There are
   4 levels (🔴⭕️⭕️⭕️ … 🔴🔴🔴🔴); every game starts at the normal level 2.
@@ -22,8 +26,21 @@ Hungarian.
 - A duo's latest result can be deleted, on the game-over page or later from the main menu with
   the duo selected, so it no longer counts for the high scores.
 
-Each language has its own list of 500 words, 125 per difficulty level, in
-[src/samu/resources/words/](src/samu/resources/words/).
+## Words
+
+Each language has its own list of 1000 words, 250 per difficulty level, in
+[src/samu/resources/words/](src/samu/resources/words/). A duo doesn't get the same word again
+until it has seen every word of that language.
+
+They're built from [data/words/](data/words/), where every word has 3 clever and 9 common
+one-syllable hints, and optionally a variant shown as e.g. `gulyás(leves)`.
+[tools/build_words.py](tools/build_words.py) drops hints that aren't one syllable or give the
+word away, and levels the words by how common the word and its 9 common hints are
+([wordfreq](https://github.com/rspeer/wordfreq) data):
+
+```sh
+uv run python tools/build_words.py
+```
 
 ## Development
 
