@@ -103,9 +103,6 @@ def handover_drawer(from_name: str, to_name: str, to_index: int) -> FrameDrawer:
                     phone_height * 0.7,
                 )
 
-        warning_scale = 1 + 0.15 * math.sin(elapsed * 6)
-        _centered_text(canvas, "⚠️", width / 2, height * 0.16, 34 * warning_scale, "#e63946")
-
     return draw
 
 
