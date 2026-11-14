@@ -769,11 +769,11 @@ class Samu(toga.App):
             top_children = [
                 toga.Box(
                     children=[
+                        button("⏸", self.on_pause, width=44),
                         clock_label,
                         toga.Box(flex=1),
                         score_label,
                         toga.Box(flex=1),
-                        button("⏸", self.on_pause, width=44),
                         button(self.t("end_game"), self.on_end_game),
                     ],
                     direction=ROW,
