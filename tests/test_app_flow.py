@@ -126,6 +126,30 @@ def test_pausing_stops_the_clock_and_hides_the_word_until_resumed(data_directory
     run(scenario)
 
 
+def test_turning_the_phone_switches_the_game_screen_between_one_and_two_columns(
+    data_directory: Path,
+):
+    async def scenario(app: Samu) -> None:
+        app.window.size = (393, 852)
+        create_duo(app, "Anna", "Béla")
+        app.on_start()
+        app.on_ready(pressed_button())
+        assert shown_page(app).style.direction == "column"
+
+        app.window.size = (852, 393)
+        app.on_window_resized(app.window)
+        landscape_screen = shown_page(app)
+        assert landscape_screen.style.direction == "row"
+        assert len(landscape_screen.children) == 2
+        assert app.is_game_screen_shown, "still the same word, just laid out side by side"
+
+        app.window.size = (393, 852)
+        app.on_window_resized(app.window)
+        assert shown_page(app).style.direction == "column"
+
+    run(scenario)
+
+
 def test_new_duos_are_created_on_the_settings_page_not_the_menu(data_directory: Path):
     async def scenario(app: Samu) -> None:
         create_duo(app, "Anna", "Béla")

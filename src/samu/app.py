@@ -30,6 +30,13 @@ TUTORIAL_CLOCK_SECONDS = 1
 DIFFICULTY_CHOICES = [(-1, "next_easier"), (0, "next_same"), (+1, "next_harder")]
 
 CLOCK_REFRESH_SECONDS = 0.25
+# When to lay a newly shown screen out again, in seconds (see Samu.schedule_relayout).
+RELAYOUT_DELAYS = (0.05, 0.3)
+# In landscape, the game screen's left column (word) and right column (buttons) share the width.
+LANDSCAPE_WORD_SHARE = 3
+LANDSCAPE_BUTTON_SHARE = 2
+# The narrowest a landscape phone's button column gets, minus some slack.
+LANDSCAPE_BUTTON_COLUMN_TEXT_WIDTH = 290
 WARNING_BACKGROUND = "#fff3cd"
 DARK_TEXT = "#222222"
 MUTED_TEXT = "#666666"
@@ -73,7 +80,9 @@ def text_width(content: str, size: int, is_bold: bool) -> float:
     return width
 
 
-def wrap_to_phone_width(content: str, size: int, is_bold: bool) -> str:
+def wrap_to_phone_width(
+    content: str, size: int, is_bold: bool, max_width: float = PHONE_TEXT_WIDTH
+) -> str:
     """Break long texts into lines, since Toga labels on iOS never wrap by themselves.
 
     A label wider than the screen would otherwise widen the whole layout beyond it.
@@ -82,7 +91,7 @@ def wrap_to_phone_width(content: str, size: int, is_bold: bool) -> str:
     current_line = ""
     for word in content.split(" "):
         extended_line = f"{current_line} {word}" if current_line else word
-        if current_line and text_width(extended_line, size, is_bold) > PHONE_TEXT_WIDTH:
+        if current_line and text_width(extended_line, size, is_bold) > max_width:
             lines.append(current_line)
             current_line = word
         else:
@@ -176,11 +185,13 @@ class Samu(toga.App):
         # Chosen with the radio-like buttons; applied to the next guess, then back to "same".
         self.next_difficulty_change = 0
         self.difficulty_choice_buttons: dict[int, toga.Button] = {}
+        self.is_game_layout_landscape = False
 
         self.window = toga.MainWindow(
             title=self.formal_name,
             on_hide=self.on_window_hidden,
             on_lose_focus=self.on_window_hidden,
+            on_resize=self.on_window_resized,
         )
         self.main_window = self.window
         if self.storage.data.profiles:
@@ -217,9 +228,40 @@ class Samu(toga.App):
         self.clock_label = clock_label
         self.is_game_screen_shown = is_game_screen
         self.window.content = content
+        self.schedule_relayout(content)
 
         if animation is not None:
             animation.start()
+
+    def schedule_relayout(self, content: toga.Widget) -> None:
+        """Lay the screen out again shortly after showing it.
+
+        On iOS a scroll container can lay out its content before it knows its own width; the
+        content then shrinks to its narrowest and sits on the left. A second layout fixes that.
+        """
+        try:
+            loop = asyncio.get_running_loop()
+        except RuntimeError:
+            return
+
+        for delay in RELAYOUT_DELAYS:
+            loop.call_later(delay, self.relayout_if_shown, content)
+
+    def relayout_if_shown(self, content: toga.Widget) -> None:
+        if self.window.content is content:
+            content.refresh()
+
+    @property
+    def is_landscape(self) -> bool:
+        width, height = self.window.size
+        return width > height
+
+    def on_window_resized(self, window: toga.Window, **kwargs: object) -> None:
+        """Rebuild the game screen when the phone is turned; re-lay any other screen out."""
+        if self.is_game_screen_shown and self.is_game_layout_landscape != self.is_landscape:
+            self.show_game()
+        elif self.window.content is not None:
+            self.window.content.refresh()
 
     def duo_name_of(self, played_game: PlayedGame) -> str:
         profile = self.storage.find_profile(played_game.profile_id)
@@ -590,7 +632,7 @@ class Samu(toga.App):
             margin=SCREEN_MARGIN,
             gap=16,
         )
-        self.show(done)
+        self.show(toga.ScrollContainer(content=done, horizontal=False))
 
     # ---------------------------------------------------------------- game flow
 
@@ -672,7 +714,10 @@ class Samu(toga.App):
             gap=12,
             background_color=WARNING_BACKGROUND,
         )
-        self.show(screen, animation, clock_label=clock_label)
+        scroller = toga.ScrollContainer(
+            content=screen, horizontal=False, background_color=WARNING_BACKGROUND
+        )
+        self.show(scroller, animation, clock_label=clock_label)
         self.refresh_clock_label()
 
     def on_ready(self, widget: toga.Widget, **kwargs: object) -> None:
@@ -759,28 +804,52 @@ class Samu(toga.App):
             small_button(self.t("skip"), self.on_skip),
             small_button(self.t("penalty"), self.on_penalty),
         ]
+        self.is_game_layout_landscape = self.is_landscape
         if self.is_tutorial:
+            explanation_width = (
+                LANDSCAPE_BUTTON_COLUMN_TEXT_WIDTH
+                if self.is_game_layout_landscape
+                else PHONE_TEXT_WIDTH
+            )
             explanations = "\n".join(
-                wrap_to_phone_width(line, size=12, is_bold=False)
+                wrap_to_phone_width(line, size=12, is_bold=False, max_width=explanation_width)
                 for line in self.t("tutorial_buttons").splitlines()
             )
             bottom_children.append(toga.Label(explanations, font_size=12, color=MUTED_TEXT))
 
-        screen = toga.Box(
-            children=[
-                *top_children,
-                toga.Box(flex=1),
-                word_label,
-                hints_label,
-                hint_button,
-                note_label,
-                toga.Box(flex=1),
-                *bottom_children,
-            ],
-            direction=COLUMN,
-            margin=SCREEN_MARGIN,
-            gap=8,
-        )
+        word_area = [
+            *top_children,
+            toga.Box(flex=1),
+            word_label,
+            hints_label,
+            hint_button,
+            note_label,
+            toga.Box(flex=1),
+        ]
+        if self.is_game_layout_landscape:
+            # Side by side: the word on the left, the buttons (scrollable if short) on the right.
+            screen = toga.Box(
+                children=[
+                    toga.Box(
+                        children=word_area, direction=COLUMN, gap=6, flex=LANDSCAPE_WORD_SHARE
+                    ),
+                    toga.ScrollContainer(
+                        content=toga.Box(children=bottom_children, direction=COLUMN, gap=8),
+                        horizontal=False,
+                        flex=LANDSCAPE_BUTTON_SHARE,
+                    ),
+                ],
+                direction=ROW,
+                margin=SCREEN_MARGIN,
+                gap=16,
+            )
+        else:
+            screen = toga.Box(
+                children=[*word_area, *bottom_children],
+                direction=COLUMN,
+                margin=SCREEN_MARGIN,
+                gap=8,
+            )
         self.show(
             screen,
             clock_label=None if self.is_tutorial else clock_label,
@@ -826,9 +895,13 @@ class Samu(toga.App):
             self.difficulty_choice_buttons[change].text = f"{marker} {self.t(text_key)}"
 
     def word_font_size(self, word: str) -> int:
-        """The largest font size at which the word fits the window's width on one line."""
+        """The largest font size at which the word fits its area's width on one line."""
         window_width = self.window.size[0] or PHONE_TEXT_WIDTH + 2 * SCREEN_MARGIN
         available_width = window_width - 2 * SCREEN_MARGIN - WORD_WIDTH_SAFETY
+        if self.is_game_layout_landscape:
+            available_width *= LANDSCAPE_WORD_SHARE / (
+                LANDSCAPE_WORD_SHARE + LANDSCAPE_BUTTON_SHARE
+            )
 
         for size in range(LARGEST_WORD_FONT_SIZE, SMALLEST_WORD_FONT_SIZE, -1):
             if text_width(word, size, is_bold=True) <= available_width:
