@@ -179,9 +179,13 @@ def test_the_difficulty_choice_applies_to_one_guess_then_resets(data_directory: 
         assert app.next_difficulty_change == 0
         assert app.difficulty_choice_buttons[0].text.startswith("◉"), "back to 'same'"
 
+        app.on_skip(pressed_button())
+        assert game.difficulty == 3, "with 'same' chosen, skipping keeps the level"
+
         app.difficulty_choice_handler(-1)(pressed_button())
         app.on_skip(pressed_button())
-        assert game.difficulty == 2, "skipping still makes the next word easier"
+        assert game.difficulty == 2, "the choice applies to skipping too"
+        assert app.next_difficulty_change == 0
 
     run(scenario)
 

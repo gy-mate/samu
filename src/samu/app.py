@@ -927,6 +927,8 @@ class Samu(toga.App):
         self.continue_after_word()
 
     def on_skip(self, widget: toga.Widget, **kwargs: object) -> None:
+        difficulty_change = self.next_difficulty_change
+        self.next_difficulty_change = 0
         if self.is_tutorial:
             self.next_tutorial_turn()
             return
@@ -934,7 +936,7 @@ class Samu(toga.App):
         game = self.game
         assert game is not None
 
-        game.skip()
+        game.skip(difficulty_change)
         self.continue_after_word()
 
     def on_penalty(self, widget: toga.Widget, **kwargs: object) -> None:

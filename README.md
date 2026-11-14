@@ -13,10 +13,10 @@ Hungarian.
   describing costs **−1** (the *Long word!* button), but the score never goes below 0.
 - *Hint* shows three clever one-syllable words for the current word, for **−0.5** point (once
   per word).
-- *Got it* counts the point. Before pressing it, the radio-like *Easier / Same / Harder* choice
-  can set the next word's difficulty; it goes back to *Same* after each guess. *Skip it* gives no
-  point and makes the next word easier. There are 4 levels (🔴⭕️⭕️⭕️ … 🔴🔴🔴🔴); every game
-  starts at the normal level 2.
+- *Got it* counts the point; *Skip it* gives none. Before pressing either, the radio-like
+  *Easier / Same / Harder* choice can set the next word's difficulty; it goes back to *Same*
+  after each word. There are 4 levels (🔴⭕️⭕️⭕️ … 🔴🔴🔴🔴); every game starts at the normal
+  level 2.
 - Players take turns: A describes 2 words, then B 2, then A 4, B 4, then 5, 6, 7… each. A skip
   uses half a word of the turn. The player who starts alternates from game to game.
 - One game clock, 5 minutes by default (set on the Settings page). By default it stops while the

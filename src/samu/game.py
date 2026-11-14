@@ -138,10 +138,10 @@ class GameState:
         self.difficulty = clamp_difficulty(self.difficulty + difficulty_change)
         self.used_in_turn += GUESS_COST
 
-    def skip(self) -> None:
-        """Give up on the word; the next one is easier."""
+    def skip(self, difficulty_change: int = 0) -> None:
+        """Give up on the word; optionally make the next word harder or easier."""
         self.stats.skipped += 1
-        self.difficulty = clamp_difficulty(self.difficulty - 1)
+        self.difficulty = clamp_difficulty(self.difficulty + difficulty_change)
         self.used_in_turn += SKIP_COST
 
     def penalty(self) -> None:

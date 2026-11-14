@@ -118,11 +118,20 @@ def test_difficulty_starts_normal_and_stays_within_bounds():
     assert game.difficulty == 4
 
     for _ in range(5):
-        game.skip()
+        game.skip(difficulty_change=-1)
     assert game.difficulty == 1
 
     game.got_it(difficulty_change=-1)
     assert game.difficulty == 1
+
+
+def test_skipping_keeps_the_level_unless_a_change_is_chosen():
+    game = make_game()
+    game.skip()
+    assert game.difficulty == 2
+
+    game.skip(difficulty_change=+1)
+    assert game.difficulty == 3
 
 
 def test_next_turn_resets_the_used_quota():

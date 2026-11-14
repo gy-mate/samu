@@ -54,17 +54,17 @@ TEXTS: dict[str, dict[str, str]] = {
     "difficulty": {"en": "Difficulty", "de": "Schwierigkeit", "hu": "Nehézség"},
     "got_it": {"en": "✅  Got it", "de": "✅  Erraten", "hu": "✅  Kitalálta"},
     "next_word": {
-        "en": "After a guess, the next word is:",
-        "de": "Nach dem Erraten wird das nächste Wort:",
-        "hu": "Kitalálás után a következő szó:",
+        "en": "The next word will be:",
+        "de": "Das nächste Wort wird:",
+        "hu": "A következő szó:",
     },
     "next_easier": {"en": "⬇️ Easier", "de": "⬇️ Leichter", "hu": "⬇️ Könnyebb"},
     "next_same": {"en": "Same", "de": "Gleich", "hu": "Ugyanolyan"},
     "next_harder": {"en": "⬆️ Harder", "de": "⬆️ Schwerer", "hu": "⬆️ Nehezebb"},
     "skip": {
-        "en": "⏭  Skip it (easier)",
-        "de": "⏭  Überspringen (leichter)",
-        "hu": "⏭  Kihagyás (könnyebb)",
+        "en": "⏭  Skip it",
+        "de": "⏭  Überspringen",
+        "hu": "⏭  Kihagyás",
     },
     "penalty": {
         "en": "❌  Long word! −1",
@@ -184,22 +184,22 @@ TEXTS: dict[str, dict[str, str]] = {
     "tutorial_buttons": {
         "en": (
             "✅ Got it: guessed, +1 point\n"
-            "⬇️ ⬆️ Pick before Got it to make the next word easier / harder\n"
-            "⏭ Skip: no point, the next word is easier\n"
+            "⬇️ ⬆️ Pick before Got it or Skip to make the next word easier / harder\n"
+            "⏭ Skip: no point\n"
             "❌ Long word: you said a longer word, −1 point\n"
             "💡 Hint: 3 helping words, −0.5 point"
         ),
         "de": (
             "✅ Erraten: +1 Punkt\n"
-            "⬇️ ⬆️ Vor dem Erraten wählen: das nächste Wort wird leichter / schwerer\n"
-            "⏭ Überspringen: kein Punkt, das nächste Wort wird leichter\n"
+            "⬇️ ⬆️ Vor Erraten oder Überspringen wählen: das nächste Wort wird leichter / schwerer\n"
+            "⏭ Überspringen: kein Punkt\n"
             "❌ Langes Wort: ein längeres Wort gesagt, −1 Punkt\n"
             "💡 Tipp: 3 helfende Wörter, −0,5 Punkte"
         ),
         "hu": (
             "✅ Kitalálta: +1 pont\n"
-            "⬇️ ⬆️ Kitalálás előtt választva a következő szó könnyebb / nehezebb\n"
-            "⏭ Kihagyás: nincs pont, a következő szó könnyebb\n"
+            "⬇️ ⬆️ Kitalálás vagy kihagyás előtt választva a következő szó könnyebb / nehezebb\n"
+            "⏭ Kihagyás: nincs pont\n"
             "❌ Hosszú szó: hosszabb szót mondtál, −1 pont\n"
             "💡 Segítség: 3 segítő szó, −0,5 pont"
         ),
