@@ -45,11 +45,6 @@ TEXTS: dict[str, dict[str, str]] = {
     "today": {"en": "today", "de": "heute", "hu": "ma"},
     "no_score": {"en": "–", "de": "–", "hu": "–"},
     "score": {"en": "Score", "de": "Punkte", "hu": "Pont"},
-    "describes": {
-        "en": "{describer} describes, {guesser} guesses",
-        "de": "{describer} beschreibt, {guesser} rät",
-        "hu": "{describer} körülír, {guesser} kitalál",
-    },
     "words_left": {
         "en": "Words left in this turn: {count}",
         "de": "Wörter in diesem Zug: noch {count}",
@@ -149,6 +144,38 @@ TEXTS: dict[str, dict[str, str]] = {
         "en": "No new record this time.",
         "de": "Diesmal kein neuer Rekord.",
         "hu": "Most nem dőlt meg rekord.",
+    },
+    "settings": {"en": "⚙️  Settings", "de": "⚙️  Einstellungen", "hu": "⚙️  Beállítások"},
+    "back": {"en": "‹  Back", "de": "‹  Zurück", "hu": "‹  Vissza"},
+    "last_game": {
+        "en": "Last game: {duo}, {score} points ({when})",
+        "de": "Letztes Spiel: {duo}, {score} Punkte ({when})",
+        "hu": "Utolsó játék: {duo}, {score} pont ({when})",
+    },
+    "delete_result": {
+        "en": "🗑  Delete this result",
+        "de": "🗑  Dieses Ergebnis löschen",
+        "hu": "🗑  Eredmény törlése",
+    },
+    "delete_last_result": {
+        "en": "🗑  Delete the last result",
+        "de": "🗑  Letztes Ergebnis löschen",
+        "hu": "🗑  Utolsó eredmény törlése",
+    },
+    "delete_confirm_title": {
+        "en": "Delete result?",
+        "de": "Ergebnis löschen?",
+        "hu": "Törlöd az eredményt?",
+    },
+    "delete_confirm_message": {
+        "en": "{duo}: {score} points. It will no longer count for the high scores.",
+        "de": "{duo}: {score} Punkte. Es zählt dann nicht mehr für die Rekorde.",
+        "hu": "{duo}: {score} pont. Ezután nem számít bele a rekordokba.",
+    },
+    "result_deleted": {
+        "en": "This result was deleted.",
+        "de": "Dieses Ergebnis wurde gelöscht.",
+        "hu": "Ez az eredmény törölve.",
     },
     "play_again": {"en": "▶  Play again", "de": "▶  Nochmal spielen", "hu": "▶  Új játék"},
     "menu": {"en": "Main menu", "de": "Hauptmenü", "hu": "Főmenü"},

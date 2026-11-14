@@ -81,6 +81,7 @@ def test_a_whole_game_with_handovers_records_and_saving(data_directory: Path):
         app.on_start()
         second_game = app.game
         assert second_game is not None
+        assert second_game.describer == "Béla", "the other player starts the next game"
         app.on_ready(pressed_button())
         app.on_got_it(pressed_button())
         app.on_got_it(pressed_button())
@@ -90,7 +91,86 @@ def test_a_whole_game_with_handovers_records_and_saving(data_directory: Path):
         await let_animations_draw()
 
         app.on_celebration_done(pressed_button())
-        assert second_game.describer == "Béla", "after the celebration the turn ends as usual"
+        assert second_game.describer == "Anna", "after the celebration the turn ends as usual"
+
+    run(scenario)
+
+
+def test_starter_alternates_between_games_and_survives_a_restart(data_directory: Path):
+    starters: list[str] = []
+
+    async def play_one_game(app: Samu) -> None:
+        if app.profile is None:
+            create_duo(app, "Anna", "Béla")
+
+        app.on_start()
+        assert app.game is not None
+        starters.append(app.game.describer)
+        app.on_end_game(pressed_button())
+
+    for _ in range(3):
+        run(play_one_game)
+
+    assert starters == ["Anna", "Béla", "Anna"]
+
+
+def test_score_shown_never_goes_below_zero(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        app.on_start()
+        app.on_ready(pressed_button())
+        app.on_penalty(pressed_button())
+
+        assert app.game is not None and app.game.score == 0
+        assert app.game_screen_widgets["score"].text.endswith(": 0")
+
+    run(scenario)
+
+
+def test_the_finished_result_can_be_deleted_after_confirming(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        app.on_start()
+        app.on_ready(pressed_button())
+        app.on_got_it(pressed_button())
+        app.on_end_game(pressed_button())
+        assert len(app.storage.data.games) == 1
+
+        app.window._impl.dialog_responses = {"ConfirmDialog": [False, True]}
+        await app.on_delete_finished_game(pressed_button())
+        assert len(app.storage.data.games) == 1, "cancelling keeps the result"
+
+        await app.on_delete_finished_game(pressed_button())
+        assert app.storage.data.games == []
+        assert app.finished_game is not None and app.finished_game.is_deleted
+
+    run(scenario)
+
+
+def test_the_last_result_can_be_deleted_later_from_the_menu(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        for _ in range(2):
+            app.on_start()
+            app.on_ready(pressed_button())
+            app.on_end_game(pressed_button())
+        first_game = app.storage.data.games[0]
+
+        app.show_menu()
+        app.window._impl.dialog_responses = {"ConfirmDialog": [True]}
+        await app.on_delete_last_game_from_menu(pressed_button())
+
+        assert app.storage.data.games == [first_game]
+
+    run(scenario)
+
+
+def test_long_words_get_a_smaller_font_than_short_ones(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        short_word_size = app.word_font_size("ló")
+        long_word_size = app.word_font_size("környezetszennyezés")
+
+        assert long_word_size < short_word_size
 
     run(scenario)
 

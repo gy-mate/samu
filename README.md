@@ -8,16 +8,18 @@ Hungarian.
 ## Rules
 
 - A guessed word gives the duo **+1** point. Every word of more than one syllable used while
-  describing costs **−1** (the *Long word!* button).
+  describing costs **−1** (the *Long word!* button), but the score never goes below 0.
 - *Got it*, *Got it, make it harder* and *Got it, make it easier* count the point and set the
   difficulty of the next word. *Skip it* gives no point and makes the next word easier. There are
   4 levels (🔴⭕️⭕️⭕️ … 🔴🔴🔴🔴); every game starts at the normal level 2.
 - Players take turns: A describes 2 words, then B 2, then A 4, B 4, then 5, 6, 7… each. A skip
-  uses half a word of the turn.
-- One game clock, 5 minutes by default (set on the main menu). By default it stops while the phone
-  is passed over and during record celebrations.
+  uses half a word of the turn. The player who starts alternates from game to game.
+- One game clock, 5 minutes by default (set on the Settings page). By default it stops while the
+  phone is passed over and during record celebrations.
 - Each duo has its own profile. A celebration pops up the moment the score beats the duo's or all
   duos' best ever, or best of the day (a day runs from 05:00 to 05:00 local time).
+- The latest result can be deleted, on the game-over page or later from the main menu, so it
+  no longer counts for the high scores.
 
 Each language has its own list of 500 words, 125 per difficulty level, in
 [src/samu/resources/words/](src/samu/resources/words/).

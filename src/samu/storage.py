@@ -24,10 +24,19 @@ class Profile:
     id: str
     player_a: str
     player_b: str
+    next_starter_index: int = 0
 
     @property
     def duo_name(self) -> str:
         return f"{self.player_a} & {self.player_b}"
+
+    def take_turn_order(self) -> tuple[str, str]:
+        """The players in the order they describe in the next game; the starter alternates."""
+        players = (self.player_a, self.player_b)
+        starter_index = self.next_starter_index
+        self.next_starter_index = 1 - starter_index
+
+        return players[starter_index], players[1 - starter_index]
 
 
 @dataclass
@@ -91,8 +100,18 @@ class Storage:
 
         return profile
 
-    def add_game(self, profile_id: str, score: int, finished_at: datetime) -> None:
-        self.data.games.append(
-            PlayedGame(profile_id=profile_id, score=score, finished_at=finished_at)
-        )
+    def add_game(self, profile_id: str, score: int, finished_at: datetime) -> PlayedGame:
+        game = PlayedGame(profile_id=profile_id, score=score, finished_at=finished_at)
+        self.data.games.append(game)
         self.save()
+
+        return game
+
+    @property
+    def last_game(self) -> PlayedGame | None:
+        return self.data.games[-1] if self.data.games else None
+
+    def delete_last_game(self) -> None:
+        if self.data.games:
+            self.data.games.pop()
+            self.save()

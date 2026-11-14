@@ -5,17 +5,19 @@ A one-syllable word-describing game for two
 import asyncio
 import math
 import textwrap
+from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 import toga
+from toga.fonts import SYSTEM
 from toga.style.pack import BOLD, CENTER, COLUMN, ROW
 
 from samu.animation import CanvasAnimation, confetti_drawer, handover_drawer
-from samu.game import MAX_DIFFICULTY, GameClock, GameState
+from samu.game import MAX_DIFFICULTY, GameClock, GameState, GameStats
 from samu.i18n import LANGUAGE_NAMES, detect_language, text
-from samu.records import RecordScope, RecordTracker, best_scores
+from samu.records import PlayedGame, RecordScope, RecordTracker, best_scores
 from samu.storage import Profile, Storage
 from samu.words import WordDeck, load_words
 
@@ -25,8 +27,14 @@ CELEBRATION_BACKGROUND = "#e8f7ee"
 DARK_TEXT = "#222222"
 MUTED_TEXT = "#666666"
 
-# An iPhone screen is about 393 pt wide; minus the 16 pt margins on both sides.
+SCREEN_MARGIN = 16
+# An iPhone screen is about 393 pt wide; minus the margins on both sides.
 PHONE_TEXT_WIDTH = 350
+
+LARGEST_WORD_FONT_SIZE = 44
+SMALLEST_WORD_FONT_SIZE = 14
+# Room left beside the word, so rounding in the text measurement never clips a letter.
+WORD_WIDTH_SAFETY = 12
 
 DIFFICULTY_ON = "🔴"
 DIFFICULTY_OFF = "⭕️"
@@ -41,14 +49,8 @@ def format_clock(seconds: float) -> str:
     return f"{whole_seconds // 60}:{whole_seconds % 60:02d}"
 
 
-def format_quota(count: float) -> str:
-    whole, half = divmod(count, 1)
-    return f"{int(whole)}½" if half else str(int(whole))
-
-
-def word_font_size(word: str) -> int:
-    """Shrink long words (e.g. German compounds) so they fit a phone's width."""
-    return int(max(22, min(44, 330 / (0.62 * max(len(word), 1)))))
+def format_moment(moment: datetime) -> str:
+    return moment.astimezone().strftime("%Y-%m-%d %H:%M")
 
 
 def wrap_to_phone_width(content: str, size: int, is_bold: bool) -> str:
@@ -89,6 +91,19 @@ def big_button(content: str, on_press, **style: Any) -> toga.Button:
     return toga.Button(content, on_press=on_press, font_size=17, height=48, **style)
 
 
+def small_button(content: str, on_press, **style: Any) -> toga.Button:
+    return toga.Button(content, on_press=on_press, font_size=14, height=34, **style)
+
+
+@dataclass
+class FinishedGame:
+    duo_name: str
+    stats: GameStats
+    saved_game: PlayedGame
+    beaten_scopes: list[RecordScope]
+    is_deleted: bool = False
+
+
 class Samu(toga.App):
     def startup(self):
         self.storage = Storage(Path(self.paths.data) / "samu.json", detect_language())
@@ -99,6 +114,9 @@ class Samu(toga.App):
         self.clock_label: toga.Label | None = None
         self.is_game_screen_shown = False
         self.game_screen_widgets: dict[str, toga.Widget] = {}
+        self.finished_game: FinishedGame | None = None
+        # Never shown; only measures how wide a word would be drawn in a given font.
+        self.text_measurer = toga.Canvas()
 
         self.window = toga.MainWindow(title=self.formal_name)
         self.main_window = self.window
@@ -134,6 +152,28 @@ class Samu(toga.App):
         if animation is not None:
             animation.start()
 
+    def duo_name_of(self, played_game: PlayedGame) -> str:
+        profile = self.storage.find_profile(played_game.profile_id)
+        return profile.duo_name if profile is not None else "?"
+
+    async def confirm_deleting_last_game(self) -> bool:
+        """Ask for confirmation, then delete the most recently saved game."""
+        last_game = self.storage.last_game
+        if last_game is None:
+            return False
+
+        confirmation = toga.ConfirmDialog(
+            self.t("delete_confirm_title"),
+            self.t(
+                "delete_confirm_message", duo=self.duo_name_of(last_game), score=last_game.score
+            ),
+        )
+        if not await self.window.dialog(confirmation):
+            return False
+
+        self.storage.delete_last_game()
+        return True
+
     # --------------------------------------------------------------------- menu
 
     def show_menu(self, widget: toga.Widget | None = None) -> None:
@@ -142,11 +182,6 @@ class Samu(toga.App):
         self.profile = self.storage.find_profile(settings.last_profile_id) or (
             profiles[-1] if profiles else None
         )
-
-        language_selection = toga.Selection(
-            items=list(LANGUAGE_NAMES.values()), value=LANGUAGE_NAMES[self.language]
-        )
-        language_selection.on_change = self.on_language_change
 
         duo_section = toga.Box(direction=COLUMN, gap=6)
         duo_section.add(heading(self.t("duo"), size=18))
@@ -175,6 +210,36 @@ class Samu(toga.App):
             gap=6,
         )
 
+        start_button = big_button(self.t("start"), self.on_start, font_weight=BOLD)
+        start_button.enabled = self.profile is not None
+
+        menu = toga.Box(
+            children=[
+                heading("Samu", size=40),
+                paragraph(self.t("tagline"), color=MUTED_TEXT),
+                toga.Divider(),
+                duo_section,
+                start_button,
+                self.records_section(),
+                toga.Divider(),
+                new_duo_section,
+                toga.Divider(),
+                toga.Button(self.t("settings"), on_press=self.show_settings),
+            ],
+            direction=COLUMN,
+            margin=SCREEN_MARGIN,
+            gap=14,
+        )
+        self.show(toga.ScrollContainer(content=menu, horizontal=False))
+
+    def show_settings(self, widget: toga.Widget | None = None) -> None:
+        settings = self.storage.data.settings
+
+        language_selection = toga.Selection(
+            items=list(LANGUAGE_NAMES.values()), value=LANGUAGE_NAMES[self.language]
+        )
+        language_selection.on_change = self.on_language_change
+
         minutes_input = toga.NumberInput(
             min=1,
             max=60,
@@ -188,71 +253,77 @@ class Samu(toga.App):
             value=settings.pause_on_handover,
             on_change=self.on_pause_switch_change,
         )
-        settings_section = toga.Box(
+        settings_page = toga.Box(
             children=[
+                heading(self.t("settings"), size=28),
+                toga.Box(
+                    children=[toga.Label(self.t("language"), flex=1), language_selection],
+                    direction=ROW,
+                    align_items=CENTER,
+                ),
                 toga.Box(
                     children=[toga.Label(self.t("minutes"), flex=1), minutes_input],
                     direction=ROW,
                     align_items=CENTER,
                 ),
                 pause_switch,
+                toga.Box(flex=1),
+                big_button(self.t("back"), self.show_menu),
             ],
             direction=COLUMN,
-            gap=10,
+            margin=SCREEN_MARGIN,
+            gap=18,
         )
-
-        start_button = big_button(self.t("start"), self.on_start, font_weight=BOLD)
-        start_button.enabled = self.profile is not None
-
-        menu = toga.Box(
-            children=[
-                heading("Samu", size=40),
-                paragraph(self.t("tagline"), color=MUTED_TEXT),
-                toga.Box(
-                    children=[toga.Label(self.t("language"), flex=1), language_selection],
-                    direction=ROW,
-                    align_items=CENTER,
-                ),
-                toga.Divider(),
-                duo_section,
-                start_button,
-                self.records_section(),
-                toga.Divider(),
-                new_duo_section,
-                toga.Divider(),
-                settings_section,
-            ],
-            direction=COLUMN,
-            margin=16,
-            gap=14,
-        )
-        self.show(toga.ScrollContainer(content=menu, horizontal=False))
+        self.show(settings_page)
 
     def records_section(self) -> toga.Box:
         section = toga.Box(direction=COLUMN, gap=4)
         section.add(heading(self.t("records"), size=18))
-        if self.profile is None:
-            return section
 
-        bests = best_scores(self.storage.data.games, self.profile.id, datetime.now().astimezone())
+        if self.profile is not None:
+            bests = best_scores(
+                self.storage.data.games, self.profile.id, datetime.now().astimezone()
+            )
 
-        def score_text(scope: RecordScope) -> str:
-            best = bests[scope]
-            return self.t("no_score") if best is None else str(best)
+            def score_text(scope: RecordScope) -> str:
+                best = bests[scope]
+                return self.t("no_score") if best is None else str(best)
 
-        rows = [
-            (self.t("this_duo"), RecordScope.DUO_EVER, RecordScope.DUO_TODAY),
-            (self.t("all_duos"), RecordScope.ALL_DUOS_EVER, RecordScope.ALL_DUOS_TODAY),
-        ]
-        for title, ever_scope, today_scope in rows:
+            rows = [
+                (self.t("this_duo"), RecordScope.DUO_EVER, RecordScope.DUO_TODAY),
+                (self.t("all_duos"), RecordScope.ALL_DUOS_EVER, RecordScope.ALL_DUOS_TODAY),
+            ]
+            for title, ever_scope, today_scope in rows:
+                section.add(
+                    paragraph(
+                        f"{title}:  🏆 {self.t('ever')} {score_text(ever_scope)}"
+                        f"   ·   ☀️ {self.t('today')} {score_text(today_scope)}"
+                    )
+                )
+
+        last_game = self.storage.last_game
+        if last_game is not None:
             section.add(
                 paragraph(
-                    f"{title}:  🏆 {self.t('ever')} {score_text(ever_scope)}"
-                    f"   ·   ☀️ {self.t('today')} {score_text(today_scope)}"
+                    self.t(
+                        "last_game",
+                        duo=self.duo_name_of(last_game),
+                        score=last_game.score,
+                        when=format_moment(last_game.finished_at),
+                    ),
+                    size=13,
+                    color=MUTED_TEXT,
                 )
+            )
+            section.add(
+                small_button(self.t("delete_last_result"), self.on_delete_last_game_from_menu)
             )
 
         return section
+
+    async def on_delete_last_game_from_menu(self, widget: toga.Widget, **kwargs: object) -> None:
+        if await self.confirm_deleting_last_game():
+            self.show_menu()
 
     def on_language_change(self, widget: toga.Selection, **kwargs: object) -> None:
         chosen_name = widget.value
@@ -260,7 +331,7 @@ class Samu(toga.App):
             code for code, name in LANGUAGE_NAMES.items() if name == chosen_name
         )
         self.storage.save()
-        self.show_menu()
+        self.show_settings()
 
     def on_duo_change(self, widget: toga.Selection, **kwargs: object) -> None:
         selected_row: Any = widget.value
@@ -297,10 +368,11 @@ class Samu(toga.App):
 
         settings = self.storage.data.settings
         self.game = GameState(
-            player_names=(self.profile.player_a, self.profile.player_b),
+            player_names=self.profile.take_turn_order(),
             deck=WordDeck(load_words(self.language)),
             clock=GameClock(settings.minutes * 60),
         )
+        self.storage.save()
         previous_bests = best_scores(
             self.storage.data.games, self.profile.id, datetime.now().astimezone()
         )
@@ -337,7 +409,7 @@ class Samu(toga.App):
                 ),
             ],
             direction=COLUMN,
-            margin=16,
+            margin=SCREEN_MARGIN,
             gap=12,
             background_color=WARNING_BACKGROUND,
         )
@@ -369,14 +441,12 @@ class Samu(toga.App):
             direction=ROW,
             align_items=CENTER,
         )
-        players_label = paragraph("", size=16)
         quota_label = paragraph("", size=14, color=MUTED_TEXT)
-        difficulty_label = heading("", size=22)
-        word_label = heading("", size=44)
+        difficulty_label = heading("", size=15)
+        word_label = heading("", size=LARGEST_WORD_FONT_SIZE)
 
         self.game_screen_widgets = {
             "score": score_label,
-            "players": players_label,
             "quota": quota_label,
             "difficulty": difficulty_label,
             "word": word_label,
@@ -385,20 +455,19 @@ class Samu(toga.App):
         screen = toga.Box(
             children=[
                 top_bar,
-                players_label,
                 quota_label,
                 difficulty_label,
                 toga.Box(flex=1),
                 word_label,
                 toga.Box(flex=1),
                 big_button(self.t("got_it"), self.on_got_it, font_weight=BOLD),
-                big_button(self.t("got_it_harder"), self.on_got_it_harder),
-                big_button(self.t("got_it_easier"), self.on_got_it_easier),
-                big_button(self.t("skip"), self.on_skip),
-                big_button(self.t("penalty"), self.on_penalty),
+                small_button(self.t("got_it_harder"), self.on_got_it_harder),
+                small_button(self.t("got_it_easier"), self.on_got_it_easier),
+                small_button(self.t("skip"), self.on_skip),
+                small_button(self.t("penalty"), self.on_penalty),
             ],
             direction=COLUMN,
-            margin=16,
+            margin=SCREEN_MARGIN,
             gap=8,
         )
         self.show(screen, clock_label=clock_label, is_game_screen=True)
@@ -410,20 +479,28 @@ class Samu(toga.App):
 
         widgets = self.game_screen_widgets
         widgets["score"].text = f"{self.t('score')}: {game.score}"
-        widgets["players"].text = wrap_to_phone_width(
-            self.t("describes", describer=game.describer, guesser=game.guesser),
-            size=16,
-            is_bold=False,
-        )
         widgets["quota"].text = wrap_to_phone_width(
-            self.t("words_left", count=format_quota(game.left_in_turn)), size=14, is_bold=False
+            self.t("words_left", count=game.words_left_in_turn), size=14, is_bold=False
         )
         widgets[
             "difficulty"
         ].text = f"{self.t('difficulty')}  {difficulty_symbols(game.difficulty)}"
         widgets["word"].text = game.current_word
-        widgets["word"].style.font_size = word_font_size(game.current_word)
+        widgets["word"].style.font_size = self.word_font_size(game.current_word)
         self.refresh_clock_label()
+
+    def word_font_size(self, word: str) -> int:
+        """The largest font size at which the word fits the window's width on one line."""
+        window_width = self.window.size[0] or PHONE_TEXT_WIDTH + 2 * SCREEN_MARGIN
+        available_width = window_width - 2 * SCREEN_MARGIN - WORD_WIDTH_SAFETY
+
+        for size in range(LARGEST_WORD_FONT_SIZE, SMALLEST_WORD_FONT_SIZE, -1):
+            font = toga.Font(family=SYSTEM, size=size, weight=BOLD)
+            word_width, _ = self.text_measurer.measure_text(word, font=font)
+            if word_width <= available_width:
+                return size
+
+        return SMALLEST_WORD_FONT_SIZE
 
     def on_got_it(self, widget: toga.Widget, **kwargs: object) -> None:
         self.guessed(difficulty_change=0)
@@ -495,7 +572,7 @@ class Samu(toga.App):
                 big_button(self.t("keep_going"), self.on_celebration_done, font_weight=BOLD),
             ],
             direction=COLUMN,
-            margin=16,
+            margin=SCREEN_MARGIN,
             gap=12,
             background_color=CELEBRATION_BACKGROUND,
         )
@@ -517,34 +594,51 @@ class Samu(toga.App):
         assert game is not None and tracker is not None and self.profile is not None
 
         game.clock.pause()
-        self.storage.add_game(self.profile.id, game.score, datetime.now().astimezone())
+        saved_game = self.storage.add_game(self.profile.id, game.score, datetime.now().astimezone())
         self.game = None
+        self.finished_game = FinishedGame(
+            duo_name=self.profile.duo_name,
+            stats=game.stats,
+            saved_game=saved_game,
+            beaten_scopes=[scope for scope in RecordScope if scope in tracker.beaten],
+        )
+        self.show_game_over()
 
-        beaten_scopes = [scope for scope in RecordScope if scope in tracker.beaten]
-        record_lines = [self.t(f"record_{scope.value}") for scope in beaten_scopes]
-        animation = CanvasAnimation(confetti_drawer(), height=200) if beaten_scopes else None
+    def show_game_over(self) -> None:
+        finished = self.finished_game
+        assert finished is not None
 
+        stats = finished.stats
         children: list[toga.Widget] = [
             heading(self.t("time_up"), size=30),
             heading(
-                self.t("final_score", duo=self.profile.duo_name, score=game.score),
+                self.t("final_score", duo=finished.duo_name, score=finished.saved_game.score),
                 size=24,
             ),
             paragraph(
                 self.t(
                     "summary",
-                    guessed=game.stats.guessed,
-                    skipped=game.stats.skipped,
-                    penalties=game.stats.penalties,
+                    guessed=stats.guessed,
+                    skipped=stats.skipped,
+                    penalties=stats.penalties,
                 ),
                 color=MUTED_TEXT,
             ),
         ]
-        if animation is not None:
+
+        animation = None
+        if finished.is_deleted:
+            children.append(paragraph(self.t("result_deleted"), color="#c0392b"))
+        elif finished.beaten_scopes:
+            animation = CanvasAnimation(confetti_drawer(), height=200)
             children.append(animation.canvas)
-        children.extend(heading(f"🏆 {line}", size=18, color="#1e8449") for line in record_lines)
-        if not record_lines:
+            children.extend(
+                heading(f"🏆 {self.t(f'record_{scope.value}')}", size=18, color="#1e8449")
+                for scope in finished.beaten_scopes
+            )
+        else:
             children.append(paragraph(self.t("no_record"), color=MUTED_TEXT))
+
         children.extend(
             [
                 toga.Box(flex=1),
@@ -552,9 +646,20 @@ class Samu(toga.App):
                 big_button(self.t("menu"), self.show_menu),
             ]
         )
+        if not finished.is_deleted:
+            children.append(small_button(self.t("delete_result"), self.on_delete_finished_game))
 
-        screen = toga.Box(children=children, direction=COLUMN, margin=16, gap=12)
+        screen = toga.Box(children=children, direction=COLUMN, margin=SCREEN_MARGIN, gap=12)
         self.show(toga.ScrollContainer(content=screen, horizontal=False), animation)
+
+    async def on_delete_finished_game(self, widget: toga.Widget, **kwargs: object) -> None:
+        finished = self.finished_game
+        if finished is None or self.storage.last_game is not finished.saved_game:
+            return
+
+        if await self.confirm_deleting_last_game():
+            finished.is_deleted = True
+            self.show_game_over()
 
     # -------------------------------------------------------------------- clock
 
