@@ -1,0 +1,56 @@
+# Samu
+
+A word-describing game for two players on one phone. The player holding the phone describes a
+word to the other, using **only one-syllable words**. Built with
+[BeeWare](https://beeware.org/) (Briefcase + Toga) for iOS and macOS, in English, German and
+Hungarian.
+
+## Rules
+
+- A guessed word gives the duo **+1** point. Every word of more than one syllable used while
+  describing costs **−1** (the *Long word!* button).
+- *Got it*, *Got it, make it harder* and *Got it, make it easier* count the point and set the
+  difficulty of the next word. *Skip it* gives no point and makes the next word easier. There are
+  4 levels (🔴⭕️⭕️⭕️ … 🔴🔴🔴🔴); every game starts at the normal level 2.
+- Players take turns: A describes 2 words, then B 2, then A 4, B 4, then 5, 6, 7… each. A skip
+  uses half a word of the turn.
+- One game clock, 5 minutes by default (set on the main menu). By default it stops while the phone
+  is passed over and during record celebrations.
+- Each duo has its own profile. A celebration pops up the moment the score beats the duo's or all
+  duos' best ever, or best of the day (a day runs from 05:00 to 05:00 local time).
+
+Each language has its own list of 500 words, 125 per difficulty level, in
+[src/samu/resources/words/](src/samu/resources/words/).
+
+## Development
+
+```sh
+uv sync
+uv run pytest
+uv run ruff check && uv run ruff format --check && uv run ty check
+uv run briefcase dev          # run from source on macOS
+uv run briefcase run macOS    # build and run the macOS app bundle
+```
+
+## Installing on an iPhone
+
+Briefcase builds the Xcode project, and `xcodebuild` signs it for the device:
+
+```sh
+uv run briefcase create iOS
+uv run briefcase build iOS
+xcodebuild -project build/samu/ios/xcode/Samu.xcodeproj -scheme Samu -configuration Debug \
+  -destination id=<device-udid> -allowProvisioningUpdates DEVELOPMENT_TEAM=<team-id> \
+  -derivedDataPath build/ios-device build
+xcrun devicectl device install app --device <device-udid> \
+  build/ios-device/Build/Products/Debug-iphoneos/Samu.app
+```
+
+`xcrun devicectl list devices` shows the device's UDID. Your Apple ID must be signed in under
+Xcode › Settings › Accounts. With a free developer account, trust the developer under
+Settings › General › VPN & Device Management on the phone; the install then works for 7 days.
+
+## 📜 License
+
+This project is licensed under the _GNU General Public License v3.0_. See the
+[license file](license.txt) for its full text.
