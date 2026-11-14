@@ -126,6 +126,30 @@ def test_pausing_stops_the_clock_and_hides_the_word_until_resumed(data_directory
     run(scenario)
 
 
+def test_the_difficulty_choice_applies_to_one_guess_then_resets(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        app.on_start()
+        app.on_ready(pressed_button())
+        game = app.game
+        assert game is not None and game.difficulty == 2
+
+        app.difficulty_choice_handler(+1)(pressed_button())
+        assert app.difficulty_choice_buttons[+1].text.startswith("◉")
+        assert app.difficulty_choice_buttons[0].text.startswith("○")
+
+        app.on_got_it(pressed_button())
+        assert game.difficulty == 3
+        assert app.next_difficulty_change == 0
+        assert app.difficulty_choice_buttons[0].text.startswith("◉"), "back to 'same'"
+
+        app.difficulty_choice_handler(-1)(pressed_button())
+        app.on_skip(pressed_button())
+        assert game.difficulty == 2, "skipping still makes the next word easier"
+
+    run(scenario)
+
+
 def test_leaving_the_app_pauses_a_running_game(data_directory: Path):
     async def scenario(app: Samu) -> None:
         create_duo(app, "Anna", "Béla")
@@ -185,7 +209,8 @@ def test_a_whole_game_with_handovers_records_and_saving(data_directory: Path):
         app.on_skip(pressed_button())
         assert app.is_game_screen_shown and game.left_in_turn == 0.5
 
-        app.on_got_it_harder(pressed_button())
+        app.difficulty_choice_handler(+1)(pressed_button())
+        app.on_got_it(pressed_button())
         assert game.describer == "Béla" and not app.is_game_screen_shown
         assert not game.clock.is_running, "the clock pauses during the handover by default"
         await let_animations_draw()

@@ -26,6 +26,9 @@ from samu.words import WordDeck, load_words
 # The practice round has no clock; this one is never started.
 TUTORIAL_CLOCK_SECONDS = 1
 
+# The radio-like options for the next word's difficulty after a guess: (change, text key).
+DIFFICULTY_CHOICES = [(-1, "next_easier"), (0, "next_same"), (+1, "next_harder")]
+
 CLOCK_REFRESH_SECONDS = 0.25
 WARNING_BACKGROUND = "#fff3cd"
 DARK_TEXT = "#222222"
@@ -170,6 +173,9 @@ class Samu(toga.App):
         self.game_screen_widgets: dict[str, toga.Widget] = {}
         self.finished_game: FinishedGame | None = None
         self.is_tutorial = False
+        # Chosen with the radio-like buttons; applied to the next guess, then back to "same".
+        self.next_difficulty_change = 0
+        self.difficulty_choice_buttons: dict[int, toga.Button] = {}
 
         self.window = toga.MainWindow(
             title=self.formal_name,
@@ -628,6 +634,7 @@ class Samu(toga.App):
 
         haptics.warning()
         haptics.heavy()
+        self.next_difficulty_change = 0
 
         title_key = "first_turn" if is_first_turn else "switch_warning"
         animation = CanvasAnimation(
@@ -729,10 +736,24 @@ class Samu(toga.App):
                 difficulty_label,
             ]
 
+        self.difficulty_choice_buttons = {
+            change: button(
+                "",
+                self.difficulty_choice_handler(change),
+                font_size=13,
+                height=34,
+                flex=1,
+            )
+            for change, _ in DIFFICULTY_CHOICES
+        }
         bottom_children: list[toga.Widget] = [
             big_button(self.t("got_it"), self.on_got_it, font_weight=BOLD),
-            small_button(self.t("got_it_harder"), self.on_got_it_harder),
-            small_button(self.t("got_it_easier"), self.on_got_it_easier),
+            paragraph(self.t("next_word"), size=12, color=MUTED_TEXT),
+            toga.Box(
+                children=list(self.difficulty_choice_buttons.values()),
+                direction=ROW,
+                gap=4,
+            ),
             small_button(self.t("skip"), self.on_skip),
             small_button(self.t("penalty"), self.on_penalty),
         ]
@@ -786,7 +807,21 @@ class Samu(toga.App):
             else ""
         )
         widgets["hint_button"].enabled = not game.is_hint_shown and bool(word.hints)
+        self.update_difficulty_choice()
         self.refresh_clock_label()
+
+    def difficulty_choice_handler(self, change: int):
+        def on_choose(widget: toga.Widget, **kwargs: object) -> None:
+            self.next_difficulty_change = change
+            self.update_difficulty_choice()
+
+        return on_choose
+
+    def update_difficulty_choice(self) -> None:
+        """Mark the chosen option like a radio button: ◉ for the chosen one, ○ for the rest."""
+        for change, text_key in DIFFICULTY_CHOICES:
+            marker = "◉" if change == self.next_difficulty_change else "○"
+            self.difficulty_choice_buttons[change].text = f"{marker} {self.t(text_key)}"
 
     def word_font_size(self, word: str) -> int:
         """The largest font size at which the word fits the window's width on one line."""
@@ -800,16 +835,9 @@ class Samu(toga.App):
         return SMALLEST_WORD_FONT_SIZE
 
     def on_got_it(self, widget: toga.Widget, **kwargs: object) -> None:
-        self.guessed(difficulty_change=0)
-
-    def on_got_it_harder(self, widget: toga.Widget, **kwargs: object) -> None:
-        self.guessed(difficulty_change=+1)
-
-    def on_got_it_easier(self, widget: toga.Widget, **kwargs: object) -> None:
-        self.guessed(difficulty_change=-1)
-
-    def guessed(self, difficulty_change: int) -> None:
         haptics.success()
+        difficulty_change = self.next_difficulty_change
+        self.next_difficulty_change = 0
         if self.is_tutorial:
             self.next_tutorial_turn()
             return

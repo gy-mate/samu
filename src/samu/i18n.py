@@ -52,16 +52,14 @@ TEXTS: dict[str, dict[str, str]] = {
     },
     "difficulty": {"en": "Difficulty", "de": "Schwierigkeit", "hu": "Nehézség"},
     "got_it": {"en": "✅  Got it", "de": "✅  Erraten", "hu": "✅  Kitalálta"},
-    "got_it_harder": {
-        "en": "⬆️  Got it, make it harder",
-        "de": "⬆️  Erraten, schwerer",
-        "hu": "⬆️  Kitalálta, nehezebbet",
+    "next_word": {
+        "en": "After a guess, the next word is:",
+        "de": "Nach dem Erraten wird das nächste Wort:",
+        "hu": "Kitalálás után a következő szó:",
     },
-    "got_it_easier": {
-        "en": "⬇️  Got it, make it easier",
-        "de": "⬇️  Erraten, leichter",
-        "hu": "⬇️  Kitalálta, könnyebbet",
-    },
+    "next_easier": {"en": "⬇️ Easier", "de": "⬇️ Leichter", "hu": "⬇️ Könnyebb"},
+    "next_same": {"en": "Same", "de": "Gleich", "hu": "Ugyanolyan"},
+    "next_harder": {"en": "⬆️ Harder", "de": "⬆️ Schwerer", "hu": "⬆️ Nehezebb"},
     "skip": {
         "en": "⏭  Skip it (easier)",
         "de": "⏭  Überspringen (leichter)",
@@ -185,21 +183,21 @@ TEXTS: dict[str, dict[str, str]] = {
     "tutorial_buttons": {
         "en": (
             "✅ Got it: guessed, +1 point\n"
-            "⬆️ ⬇️ Got it, and the next word is harder / easier\n"
+            "⬇️ ⬆️ Pick before Got it to make the next word easier / harder\n"
             "⏭ Skip: no point, the next word is easier\n"
             "❌ Long word: you said a longer word, −1 point\n"
             "💡 Hint: 3 helping words, −0.5 point"
         ),
         "de": (
             "✅ Erraten: +1 Punkt\n"
-            "⬆️ ⬇️ Erraten, und das nächste Wort wird schwerer / leichter\n"
+            "⬇️ ⬆️ Vor dem Erraten wählen: das nächste Wort wird leichter / schwerer\n"
             "⏭ Überspringen: kein Punkt, das nächste Wort wird leichter\n"
             "❌ Langes Wort: ein längeres Wort gesagt, −1 Punkt\n"
             "💡 Tipp: 3 helfende Wörter, −0,5 Punkte"
         ),
         "hu": (
             "✅ Kitalálta: +1 pont\n"
-            "⬆️ ⬇️ Kitalálta, és a következő szó nehezebb / könnyebb\n"
+            "⬇️ ⬆️ Kitalálás előtt választva a következő szó könnyebb / nehezebb\n"
             "⏭ Kihagyás: nincs pont, a következő szó könnyebb\n"
             "❌ Hosszú szó: hosszabb szót mondtál, −1 pont\n"
             "💡 Segítség: 3 segítő szó, −0,5 pont"
