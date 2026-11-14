@@ -121,7 +121,6 @@ class FinishedGame:
     stats: GameStats
     saved_game: PlayedGame
     beaten_scopes: list[RecordScope]
-    is_deleted: bool = False
 
 
 class Samu(toga.App):
@@ -694,9 +693,7 @@ class Samu(toga.App):
         ]
 
         animation = None
-        if finished.is_deleted:
-            children.append(paragraph(self.t("result_deleted"), color="#c0392b"))
-        elif finished.beaten_scopes:
+        if finished.beaten_scopes:
             animation = CanvasAnimation(confetti_drawer(), height=200)
             children.append(animation.canvas)
             children.extend(
@@ -711,10 +708,9 @@ class Samu(toga.App):
                 toga.Box(flex=1),
                 big_button(self.t("play_again"), self.on_start, font_weight=BOLD),
                 big_button(self.t("menu"), self.show_menu),
+                small_button(self.t("delete_result"), self.on_delete_finished_game),
             ]
         )
-        if not finished.is_deleted:
-            children.append(small_button(self.t("delete_result"), self.on_delete_finished_game))
 
         screen = toga.Box(children=children, direction=COLUMN, margin=SCREEN_MARGIN, gap=12)
         self.show(toga.ScrollContainer(content=screen, horizontal=False), animation)
@@ -725,8 +721,8 @@ class Samu(toga.App):
             return
 
         if await self.confirm_deleting(finished.saved_game):
-            finished.is_deleted = True
-            self.show_game_over()
+            self.finished_game = None
+            self.show_menu()
 
     # -------------------------------------------------------------------- clock
 

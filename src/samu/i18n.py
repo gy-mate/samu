@@ -181,11 +181,6 @@ TEXTS: dict[str, dict[str, str]] = {
         "de": "{duo}: {score} Punkte. Es zählt dann nicht mehr für die Rekorde.",
         "hu": "{duo}: {score} pont. Ezután nem számít bele a rekordokba.",
     },
-    "result_deleted": {
-        "en": "This result was deleted.",
-        "de": "Dieses Ergebnis wurde gelöscht.",
-        "hu": "Ez az eredmény törölve.",
-    },
     "play_again": {"en": "▶  Play again", "de": "▶  Nochmal spielen", "hu": "▶  Új játék"},
     "menu": {"en": "Main menu", "de": "Hauptmenü", "hu": "Főmenü"},
 }

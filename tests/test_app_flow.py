@@ -145,7 +145,12 @@ def test_the_finished_result_can_be_deleted_after_confirming(data_directory: Pat
 
         await app.on_delete_finished_game(pressed_button())
         assert app.storage.data.games == []
-        assert app.finished_game is not None and app.finished_game.is_deleted
+        assert app.finished_game is None
+
+        scroller = app.window.content
+        assert isinstance(scroller, toga.ScrollContainer) and scroller.content is not None
+        title = scroller.content.children[0]
+        assert isinstance(title, toga.Label) and title.text == "Samu", "back on the main menu"
 
     run(scenario)
 
