@@ -33,9 +33,9 @@ TEXTS: dict[str, dict[str, str]] = {
     },
     "minutes": {"en": "Minutes per game", "de": "Minuten pro Spiel", "hu": "Perc játékonként"},
     "pause_on_handover": {
-        "en": "Pause the clock when passing the phone",
-        "de": "Uhr beim Weitergeben anhalten",
-        "hu": "Óra megállítása a telefon átadásakor",
+        "en": "Pause clock at handover",
+        "de": "Uhr bei Übergabe anhalten",
+        "hu": "Óra áll átadáskor",
     },
     "start": {"en": "▶  Start game", "de": "▶  Spiel starten", "hu": "▶  Játék indítása"},
     "records": {"en": "High scores", "de": "Rekorde", "hu": "Rekordok"},

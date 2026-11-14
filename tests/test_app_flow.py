@@ -8,11 +8,12 @@ import pytest
 
 os.environ["TOGA_BACKEND"] = "toga_dummy"
 
-import toga_dummy.paths  # noqa: E402
+import toga
+import toga_dummy.paths
 
-from samu.app import Samu  # noqa: E402
-from samu.game import GameClock  # noqa: E402
-from samu.records import RecordScope  # noqa: E402
+from samu.app import PHONE_TEXT_WIDTH, Samu, wrap_to_phone_width
+from samu.game import GameClock
+from samu.records import RecordScope
 
 
 @pytest.fixture
@@ -27,6 +28,10 @@ def run(scenario) -> None:
         await scenario(app)
 
     asyncio.run(main())
+
+
+def pressed_button() -> toga.Button:
+    return toga.Button("pressed")
 
 
 async def let_animations_draw() -> None:
@@ -50,23 +55,23 @@ def test_a_whole_game_with_handovers_records_and_saving(data_directory: Path):
         assert not game.clock.is_running, "the clock must wait for the first player"
         await let_animations_draw()
 
-        app.on_ready(app.window.content)
+        app.on_ready(pressed_button())
         assert app.is_game_screen_shown and game.clock.is_running
         assert game.current_word
 
-        app.on_got_it(app.window.content)
-        app.on_skip(app.window.content)
+        app.on_got_it(pressed_button())
+        app.on_skip(pressed_button())
         assert app.is_game_screen_shown and game.left_in_turn == 0.5
 
-        app.on_got_it_harder(app.window.content)
+        app.on_got_it_harder(pressed_button())
         assert game.describer == "Béla" and not app.is_game_screen_shown
         assert not game.clock.is_running, "the clock pauses during the handover by default"
         await let_animations_draw()
 
-        app.on_ready(app.window.content)
-        app.on_penalty(app.window.content)
+        app.on_ready(pressed_button())
+        app.on_penalty(pressed_button())
         assert game.score == 1
-        app.on_end_game(app.window.content)
+        app.on_end_game(pressed_button())
 
         assert app.game is None
         assert [saved.score for saved in app.storage.data.games] == [1]
@@ -76,15 +81,15 @@ def test_a_whole_game_with_handovers_records_and_saving(data_directory: Path):
         app.on_start()
         second_game = app.game
         assert second_game is not None
-        app.on_ready(app.window.content)
-        app.on_got_it(app.window.content)
-        app.on_got_it(app.window.content)
+        app.on_ready(pressed_button())
+        app.on_got_it(pressed_button())
+        app.on_got_it(pressed_button())
         assert app.record_tracker is not None
         assert app.record_tracker.beaten == set(RecordScope)
         assert not second_game.clock.is_running, "the celebration pauses the clock"
         await let_animations_draw()
 
-        app.on_celebration_done(app.window.content)
+        app.on_celebration_done(pressed_button())
         assert second_game.describer == "Béla", "after the celebration the turn ends as usual"
 
     run(scenario)
@@ -98,11 +103,11 @@ def test_clock_keeps_running_at_handover_when_switched_off(data_directory: Path)
         game = app.game
         assert game is not None
 
-        app.on_ready(app.window.content)
-        app.on_skip(app.window.content)
-        app.on_skip(app.window.content)
-        app.on_skip(app.window.content)
-        app.on_skip(app.window.content)
+        app.on_ready(pressed_button())
+        app.on_skip(pressed_button())
+        app.on_skip(pressed_button())
+        app.on_skip(pressed_button())
+        app.on_skip(pressed_button())
         assert game.describer == "Béla" and game.clock.is_running
 
     run(scenario)
@@ -116,13 +121,22 @@ def test_the_game_ends_when_time_is_up(data_directory: Path):
         assert game is not None
 
         game.clock = GameClock(0.05)
-        app.on_ready(app.window.content)
+        app.on_ready(pressed_button())
         await asyncio.sleep(0.5)
 
         assert app.game is None
         assert len(app.storage.data.games) == 1
 
     run(scenario)
+
+
+def test_long_headings_are_broken_into_lines_that_fit_a_phone():
+    wrapped = wrap_to_phone_width(
+        "Csere! Add át a telefont Szabolcs kezébe!", size=28, is_bold=True
+    )
+
+    assert len(wrapped.splitlines()) > 1
+    assert max(len(line) for line in wrapped.splitlines()) * 28 * 0.62 <= PHONE_TEXT_WIDTH
 
 
 def test_language_and_settings_survive_a_restart(data_directory: Path):

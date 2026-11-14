@@ -4,6 +4,7 @@ A one-syllable word-describing game for two
 
 import asyncio
 import math
+import textwrap
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -23,6 +24,9 @@ WARNING_BACKGROUND = "#fff3cd"
 CELEBRATION_BACKGROUND = "#e8f7ee"
 DARK_TEXT = "#222222"
 MUTED_TEXT = "#666666"
+
+# An iPhone screen is about 393 pt wide; minus the 16 pt margins on both sides.
+PHONE_TEXT_WIDTH = 350
 
 DIFFICULTY_ON = "🔴"
 DIFFICULTY_OFF = "⭕️"
@@ -47,8 +51,24 @@ def word_font_size(word: str) -> int:
     return int(max(22, min(44, 330 / (0.62 * max(len(word), 1)))))
 
 
+def wrap_to_phone_width(content: str, size: int, is_bold: bool) -> str:
+    """Break long texts into lines, since Toga labels on iOS never wrap by themselves.
+
+    A label wider than the screen would otherwise widen the whole layout beyond it.
+    """
+    average_character_width = size * (0.62 if is_bold else 0.56)
+    characters_per_line = max(8, int(PHONE_TEXT_WIDTH / average_character_width))
+
+    return textwrap.fill(content, width=characters_per_line, break_long_words=False)
+
+
 def heading(content: str, size: int = 24, color: str | None = None) -> toga.Label:
-    label = toga.Label(content, font_size=size, font_weight=BOLD, text_align=CENTER)
+    label = toga.Label(
+        wrap_to_phone_width(content, size, is_bold=True),
+        font_size=size,
+        font_weight=BOLD,
+        text_align=CENTER,
+    )
     if color is not None:
         label.style.color = color
 
@@ -56,7 +76,9 @@ def heading(content: str, size: int = 24, color: str | None = None) -> toga.Labe
 
 
 def paragraph(content: str, size: int = 15, color: str | None = None) -> toga.Label:
-    label = toga.Label(content, font_size=size, text_align=CENTER)
+    label = toga.Label(
+        wrap_to_phone_width(content, size, is_bold=False), font_size=size, text_align=CENTER
+    )
     if color is not None:
         label.style.color = color
 
@@ -64,7 +86,7 @@ def paragraph(content: str, size: int = 15, color: str | None = None) -> toga.La
 
 
 def big_button(content: str, on_press, **style: Any) -> toga.Button:
-    return toga.Button(content, on_press=on_press, font_size=17, height=52, **style)
+    return toga.Button(content, on_press=on_press, font_size=17, height=48, **style)
 
 
 class Samu(toga.App):
@@ -372,18 +394,12 @@ class Samu(toga.App):
                 big_button(self.t("got_it"), self.on_got_it, font_weight=BOLD),
                 big_button(self.t("got_it_harder"), self.on_got_it_harder),
                 big_button(self.t("got_it_easier"), self.on_got_it_easier),
-                toga.Box(
-                    children=[
-                        big_button(self.t("skip"), self.on_skip, flex=1),
-                        big_button(self.t("penalty"), self.on_penalty, flex=1),
-                    ],
-                    direction=ROW,
-                    gap=8,
-                ),
+                big_button(self.t("skip"), self.on_skip),
+                big_button(self.t("penalty"), self.on_penalty),
             ],
             direction=COLUMN,
             margin=16,
-            gap=10,
+            gap=8,
         )
         self.show(screen, clock_label=clock_label, is_game_screen=True)
         self.update_game_screen()
@@ -394,10 +410,14 @@ class Samu(toga.App):
 
         widgets = self.game_screen_widgets
         widgets["score"].text = f"{self.t('score')}: {game.score}"
-        widgets["players"].text = self.t(
-            "describes", describer=game.describer, guesser=game.guesser
+        widgets["players"].text = wrap_to_phone_width(
+            self.t("describes", describer=game.describer, guesser=game.guesser),
+            size=16,
+            is_bold=False,
         )
-        widgets["quota"].text = self.t("words_left", count=format_quota(game.left_in_turn))
+        widgets["quota"].text = wrap_to_phone_width(
+            self.t("words_left", count=format_quota(game.left_in_turn)), size=14, is_bold=False
+        )
         widgets[
             "difficulty"
         ].text = f"{self.t('difficulty')}  {difficulty_symbols(game.difficulty)}"
@@ -534,7 +554,7 @@ class Samu(toga.App):
         )
 
         screen = toga.Box(children=children, direction=COLUMN, margin=16, gap=12)
-        self.show(screen, animation)
+        self.show(toga.ScrollContainer(content=screen, horizontal=False), animation)
 
     # -------------------------------------------------------------------- clock
 
