@@ -67,12 +67,38 @@ def test_four_skips_end_a_two_word_turn():
 def test_scoring_and_penalty_do_not_use_the_quota():
     game = make_game()
     game.got_it()
+    game.got_it()
+    game.penalty()
+
+    assert game.score == 1
+    assert game.used_in_turn == 2
+    assert (game.stats.guessed, game.stats.penalties) == (2, 1)
+
+
+def test_score_never_goes_below_zero():
+    game = make_game()
+    game.got_it()
     game.penalty()
     game.penalty()
 
-    assert game.score == -1
-    assert game.used_in_turn == 1
-    assert (game.stats.guessed, game.stats.penalties) == (1, 2)
+    assert game.score == 0
+    assert game.stats.penalties == 2
+
+
+def test_words_left_is_a_whole_number_rounded_up():
+    game = make_game()
+    game.next_turn()
+    game.next_turn()
+    assert game.words_left_in_turn == 4
+
+    game.skip()
+    assert game.words_left_in_turn == 4, "3½ left still means up to 4 more words"
+
+    game.got_it()
+    game.got_it()
+    game.got_it()
+    assert game.left_in_turn == 0.5
+    assert game.words_left_in_turn == 1
 
 
 def test_difficulty_starts_normal_and_stays_within_bounds():

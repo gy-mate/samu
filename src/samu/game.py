@@ -1,5 +1,6 @@
 """Game rules of Samu, free of any UI code so they can be unit-tested."""
 
+import math
 import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
@@ -105,6 +106,11 @@ class GameState:
         return max(0.0, self.turn_quota - self.used_in_turn)
 
     @property
+    def words_left_in_turn(self) -> int:
+        """At most how many more words this turn shows; a half left still gets a word."""
+        return math.ceil(self.left_in_turn)
+
+    @property
     def is_turn_over(self) -> bool:
         return self.used_in_turn >= self.turn_quota
 
@@ -126,8 +132,8 @@ class GameState:
         self.used_in_turn += SKIP_COST
 
     def penalty(self) -> None:
-        """The describer used a word of more than one syllable."""
-        self.score -= 1
+        """The describer used a word of more than one syllable; the score never goes below 0."""
+        self.score = max(0, self.score - 1)
         self.stats.penalties += 1
 
     def next_turn(self) -> None:
