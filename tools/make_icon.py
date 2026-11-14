@@ -30,7 +30,7 @@ Point = tuple[float, float]
 LIGHT_DIRECTION = (-0.45, -0.6, 0.66)
 LIGHT_DIRECTION_2D = (-0.6, -0.8)
 
-MESH_CELLS = 13
+MESH_CELLS = 9
 VERTEX_JITTER = 0.34
 FACET_DEPTH = 0.6
 
@@ -50,32 +50,32 @@ FLAME_INNER: Color = (255, 214, 102)
 GLOW: tuple[int, int, int] = (255, 150, 70)
 
 CAVE_CENTER_X = 0.5
-CAVE_FLOOR_Y = 0.75
-CAVE_HALF_WIDTH = 0.3
-CAVE_HEIGHT = 0.52
-CAVE_VANISHING_POINT = (0.51, 0.55)
+CAVE_FLOOR_Y = 0.85
+CAVE_HALF_WIDTH = 0.4
+CAVE_HEIGHT = 0.66
+CAVE_VANISHING_POINT = (0.51, 0.6)
 ARCH_SEGMENTS = 13
 ARCH_ROUGHNESS = 0.07
-LIP_SCALE = 1.14
+LIP_SCALE = 1.12
 TUNNEL_RING_SCALES = [1.0, 0.81, 0.64, 0.49, 0.36, 0.2]
 
 # Hanging from the arch: (position along it from 0 = right foot to 1 = left foot,
 # half of the base's span in the same units, length).
 STALACTITES = [
-    (0.33, 0.022, 0.07),
-    (0.45, 0.026, 0.13),
-    (0.55, 0.02, 0.08),
-    (0.66, 0.016, 0.05),
+    (0.33, 0.022, 0.09),
+    (0.45, 0.026, 0.16),
+    (0.55, 0.02, 0.1),
+    (0.66, 0.016, 0.06),
 ]
 # Resting at the entrance: (center x, center y, radius).
-BOULDERS = [(0.19, 0.765, 0.065), (0.82, 0.775, 0.055), (0.33, 0.8, 0.032), (0.68, 0.805, 0.028)]
+BOULDERS = [(0.1, 0.87, 0.075), (0.9, 0.885, 0.065), (0.23, 0.92, 0.035), (0.78, 0.925, 0.032)]
 
 # The bonfire sits on the tunnel floor, a little inside the entrance.
-FIRE_BASE = (0.5, 0.715)
-FIRE_WIDTH = 0.1
-FIRE_HEIGHT = 0.12
+FIRE_BASE = (0.5, 0.79)
+FIRE_WIDTH = 0.17
+FIRE_HEIGHT = 0.21
 # Soft light around the fire: (radius, opacity) of each low-poly ring, outermost first.
-GLOW_RINGS = [(0.2, 16), (0.14, 22), (0.09, 28), (0.05, 34)]
+GLOW_RINGS = [(0.3, 16), (0.21, 22), (0.13, 30), (0.07, 38)]
 GLOW_BLUR = 0.025
 GLOW_CORNERS = 9
 
@@ -173,7 +173,7 @@ def facet_brightness(triangle: list[tuple[float, float, float]]) -> float:
         normal = (-normal[0], -normal[1], -normal[2])
 
     lighting = sum(n / length * light for n, light in zip(normal, LIGHT_DIRECTION, strict=True))
-    return 0.74 + 0.4 * lighting
+    return 0.64 + 0.55 * lighting
 
 
 def draw_rock_face(canvas: Canvas) -> None:
@@ -219,7 +219,7 @@ def draw_ring(
     for corner in range(len(outer)):
         outward = outward_direction(closed_outer[corner], closed_outer[corner + 1])
         face_direction = (-outward[0], -outward[1]) if faces_inward else outward
-        brightness = 0.82 + 0.38 * facing_light(face_direction)
+        brightness = 0.8 + 0.5 * facing_light(face_direction)
         canvas.polygon(
             [closed_outer[corner], closed_outer[corner + 1], closed_inner[corner]],
             color,
