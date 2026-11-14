@@ -148,9 +148,9 @@ TEXTS: dict[str, dict[str, str]] = {
     "settings": {"en": "⚙️  Settings", "de": "⚙️  Einstellungen", "hu": "⚙️  Beállítások"},
     "back": {"en": "‹  Back", "de": "‹  Zurück", "hu": "‹  Vissza"},
     "last_game": {
-        "en": "Last game: {duo}, {score} points ({when})",
-        "de": "Letztes Spiel: {duo}, {score} Punkte ({when})",
-        "hu": "Utolsó játék: {duo}, {score} pont ({when})",
+        "en": "Last game of this duo: {score} points ({when})",
+        "de": "Letztes Spiel dieses Duos: {score} Punkte ({when})",
+        "hu": "A páros utolsó játéka: {score} pont ({when})",
     },
     "delete_result": {
         "en": "🗑  Delete this result",

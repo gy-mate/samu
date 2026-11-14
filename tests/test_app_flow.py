@@ -147,20 +147,33 @@ def test_the_finished_result_can_be_deleted_after_confirming(data_directory: Pat
     run(scenario)
 
 
-def test_the_last_result_can_be_deleted_later_from_the_menu(data_directory: Path):
+def play_and_end_a_game(app: Samu) -> None:
+    app.on_start()
+    app.on_ready(pressed_button())
+    app.on_end_game(pressed_button())
+
+
+def test_the_menu_deletes_the_selected_duos_last_result(data_directory: Path):
     async def scenario(app: Samu) -> None:
         create_duo(app, "Anna", "Béla")
-        for _ in range(2):
-            app.on_start()
-            app.on_ready(pressed_button())
-            app.on_end_game(pressed_button())
-        first_game = app.storage.data.games[0]
+        anna_and_bela = app.profile
+        assert anna_and_bela is not None
+        play_and_end_a_game(app)
+        play_and_end_a_game(app)
+        first_game, second_game = app.storage.data.games
 
+        app.show_menu()
+        create_duo(app, "Csaba", "Dóra")
+        play_and_end_a_game(app)
+        other_duos_game = app.storage.data.games[-1]
+
+        app.storage.data.settings.last_profile_id = anna_and_bela.id
         app.show_menu()
         app.window._impl.dialog_responses = {"ConfirmDialog": [True]}
         await app.on_delete_last_game_from_menu(pressed_button())
 
-        assert app.storage.data.games == [first_game]
+        assert app.storage.data.games == [first_game, other_duos_game]
+        assert second_game not in app.storage.data.games
 
     run(scenario)
 

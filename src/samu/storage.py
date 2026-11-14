@@ -107,11 +107,14 @@ class Storage:
 
         return game
 
-    @property
-    def last_game(self) -> PlayedGame | None:
-        return self.data.games[-1] if self.data.games else None
+    def last_game_of(self, profile_id: str) -> PlayedGame | None:
+        return next(
+            (game for game in reversed(self.data.games) if game.profile_id == profile_id), None
+        )
 
-    def delete_last_game(self) -> None:
-        if self.data.games:
-            self.data.games.pop()
-            self.save()
+    def is_saved(self, game: PlayedGame) -> bool:
+        return any(saved_game is game for saved_game in self.data.games)
+
+    def delete_game(self, game: PlayedGame) -> None:
+        self.data.games = [saved_game for saved_game in self.data.games if saved_game is not game]
+        self.save()

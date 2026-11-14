@@ -18,8 +18,8 @@ Hungarian.
   phone is passed over and during record celebrations.
 - Each duo has its own profile. A celebration pops up the moment the score beats the duo's or all
   duos' best ever, or best of the day (a day runs from 05:00 to 05:00 local time).
-- The latest result can be deleted, on the game-over page or later from the main menu, so it
-  no longer counts for the high scores.
+- A duo's latest result can be deleted, on the game-over page or later from the main menu with
+  the duo selected, so it no longer counts for the high scores.
 
 Each language has its own list of 500 words, 125 per difficulty level, in
 [src/samu/resources/words/](src/samu/resources/words/).

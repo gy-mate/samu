@@ -156,22 +156,16 @@ class Samu(toga.App):
         profile = self.storage.find_profile(played_game.profile_id)
         return profile.duo_name if profile is not None else "?"
 
-    async def confirm_deleting_last_game(self) -> bool:
-        """Ask for confirmation, then delete the most recently saved game."""
-        last_game = self.storage.last_game
-        if last_game is None:
-            return False
-
+    async def confirm_deleting(self, game: PlayedGame) -> bool:
+        """Ask for confirmation, then delete a saved game."""
         confirmation = toga.ConfirmDialog(
             self.t("delete_confirm_title"),
-            self.t(
-                "delete_confirm_message", duo=self.duo_name_of(last_game), score=last_game.score
-            ),
+            self.t("delete_confirm_message", duo=self.duo_name_of(game), score=game.score),
         )
         if not await self.window.dialog(confirmation):
             return False
 
-        self.storage.delete_last_game()
+        self.storage.delete_game(game)
         return True
 
     # --------------------------------------------------------------------- menu
@@ -301,15 +295,14 @@ class Samu(toga.App):
                     )
                 )
 
-        last_game = self.storage.last_game
-        if last_game is not None:
+        duo_last_game = self.storage.last_game_of(self.profile.id) if self.profile else None
+        if duo_last_game is not None:
             section.add(
                 paragraph(
                     self.t(
                         "last_game",
-                        duo=self.duo_name_of(last_game),
-                        score=last_game.score,
-                        when=format_moment(last_game.finished_at),
+                        score=duo_last_game.score,
+                        when=format_moment(duo_last_game.finished_at),
                     ),
                     size=13,
                     color=MUTED_TEXT,
@@ -322,7 +315,11 @@ class Samu(toga.App):
         return section
 
     async def on_delete_last_game_from_menu(self, widget: toga.Widget, **kwargs: object) -> None:
-        if await self.confirm_deleting_last_game():
+        if self.profile is None:
+            return
+
+        duo_last_game = self.storage.last_game_of(self.profile.id)
+        if duo_last_game is not None and await self.confirm_deleting(duo_last_game):
             self.show_menu()
 
     def on_language_change(self, widget: toga.Selection, **kwargs: object) -> None:
@@ -654,10 +651,10 @@ class Samu(toga.App):
 
     async def on_delete_finished_game(self, widget: toga.Widget, **kwargs: object) -> None:
         finished = self.finished_game
-        if finished is None or self.storage.last_game is not finished.saved_game:
+        if finished is None or not self.storage.is_saved(finished.saved_game):
             return
 
-        if await self.confirm_deleting_last_game():
+        if await self.confirm_deleting(finished.saved_game):
             finished.is_deleted = True
             self.show_game_over()
 
