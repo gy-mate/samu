@@ -64,6 +64,7 @@ requires = [
 ]
 test_requires = [
     "pytest",
+    "toga-dummy~=0.5.0",
 ]
 
 [tool.briefcase.app.samu.macOS]
