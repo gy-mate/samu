@@ -20,7 +20,7 @@ class RecordScope(Enum):
 @dataclass(frozen=True)
 class PlayedGame:
     profile_id: str
-    score: int
+    score: float
     finished_at: datetime
 
 
@@ -32,13 +32,13 @@ def game_day(moment: datetime) -> date:
     return (moment - timedelta(hours=DAY_STARTS_AT_HOUR)).date()
 
 
-def _best(scores: Iterable[int]) -> int | None:
+def _best(scores: Iterable[float]) -> float | None:
     return max(scores, default=None)
 
 
 def best_scores(
     games: Iterable[PlayedGame], profile_id: str, now: datetime
-) -> dict[RecordScope, int | None]:
+) -> dict[RecordScope, float | None]:
     """The best score in every scope, or None where no game has been played yet."""
     games = list(games)
     today = game_day(now)
@@ -57,11 +57,11 @@ def best_scores(
 class RecordTracker:
     """Notices, during a game, the moment the score beats an earlier best for the first time."""
 
-    def __init__(self, previous_bests: dict[RecordScope, int | None]):
+    def __init__(self, previous_bests: dict[RecordScope, float | None]):
         self._previous_bests = previous_bests
         self.beaten: set[RecordScope] = set()
 
-    def update(self, score: int) -> RecordScope | None:
+    def update(self, score: float) -> RecordScope | None:
         """Return the most prestigious scope newly beaten by this score, if any."""
         newly_beaten = [
             scope

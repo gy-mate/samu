@@ -135,9 +135,84 @@ TEXTS: dict[str, dict[str, str]] = {
         "hu": "{duo}: {score} pont",
     },
     "summary": {
-        "en": "Guessed: {guessed} · Skipped: {skipped} · Long words: {penalties}",
-        "de": "Erraten: {guessed} · Übersprungen: {skipped} · Lange Wörter: {penalties}",
-        "hu": "Kitalálva: {guessed} · Kihagyva: {skipped} · Hosszú szavak: {penalties}",
+        "en": "Guessed: {guessed} · Skipped: {skipped} · Long words: {penalties} · Hints: {hints}",
+        "de": (
+            "Erraten: {guessed} · Übersprungen: {skipped} · Lange Wörter: {penalties}"
+            " · Tipps: {hints}"
+        ),
+        "hu": (
+            "Kitalálva: {guessed} · Kihagyva: {skipped} · Hosszú szavak: {penalties}"
+            " · Segítségek: {hints}"
+        ),
+    },
+    "hint": {
+        "en": "💡  Hint (−0.5)",
+        "de": "💡  Tipp (−0,5)",
+        "hu": "💡  Segítség (−0,5)",
+    },
+    "welcome_title": {
+        "en": "Welcome to Samu!",
+        "de": "Willkommen bei Samu!",
+        "hu": "Üdv a Samuban!",
+    },
+    "welcome_text": {
+        "en": "Two players, one phone. Who's playing?",
+        "de": "Zwei Spieler, ein Handy. Wer spielt?",
+        "hu": "Két játékos, egy telefon. Kik játszanak?",
+    },
+    "start_tutorial": {
+        "en": "▶  Start the practice round",
+        "de": "▶  Übungsrunde starten",
+        "hu": "▶  Gyakorlókör indítása",
+    },
+    "tutorial_title": {
+        "en": "Practice word: no clock, no points",
+        "de": "Übungswort: keine Uhr, keine Punkte",
+        "hu": "Gyakorlószó: nincs óra, nincs pont",
+    },
+    "tutorial_rule": {
+        "en": "Describe it to {guesser} with one-syllable words only!",
+        "de": "Beschreib es {guesser} nur mit einsilbigen Wörtern!",
+        "hu": "Írd körül {guesser} számára csak egy szótagú szavakkal!",
+    },
+    "tutorial_buttons": {
+        "en": (
+            "✅ Got it: guessed, +1 point\n"
+            "⬆️ ⬇️ Got it, and the next word is harder / easier\n"
+            "⏭ Skip: no point, the next word is easier\n"
+            "❌ Long word: you said a longer word, −1 point\n"
+            "💡 Hint: 3 helping words, −0.5 point"
+        ),
+        "de": (
+            "✅ Erraten: +1 Punkt\n"
+            "⬆️ ⬇️ Erraten, und das nächste Wort wird schwerer / leichter\n"
+            "⏭ Überspringen: kein Punkt, das nächste Wort wird leichter\n"
+            "❌ Langes Wort: ein längeres Wort gesagt, −1 Punkt\n"
+            "💡 Tipp: 3 helfende Wörter, −0,5 Punkte"
+        ),
+        "hu": (
+            "✅ Kitalálta: +1 pont\n"
+            "⬆️ ⬇️ Kitalálta, és a következő szó nehezebb / könnyebb\n"
+            "⏭ Kihagyás: nincs pont, a következő szó könnyebb\n"
+            "❌ Hosszú szó: hosszabb szót mondtál, −1 pont\n"
+            "💡 Segítség: 3 segítő szó, −0,5 pont"
+        ),
+    },
+    "tutorial_penalty_note": {
+        "en": "❌ In a real game, that would cost 1 point.",
+        "de": "❌ Im echten Spiel kostet das 1 Punkt.",
+        "hu": "❌ Igazi játékban ez 1 pontba kerülne.",
+    },
+    "skip_tutorial": {"en": "Skip", "de": "Überspringen", "hu": "Kihagyom"},
+    "tutorial_done_title": {
+        "en": "You're ready!",
+        "de": "Ihr seid bereit!",
+        "hu": "Készen álltok!",
+    },
+    "tutorial_done_text": {
+        "en": "Start your first real game from the main menu. Good luck!",
+        "de": "Startet euer erstes echtes Spiel im Hauptmenü. Viel Glück!",
+        "hu": "Az első igazi játékot a főmenüből indíthatjátok. Sok sikert!",
     },
     "no_record": {
         "en": "No new record this time.",

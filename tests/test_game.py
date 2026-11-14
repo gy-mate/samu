@@ -3,7 +3,7 @@ import random
 import pytest
 
 from samu.game import GameClock, GameState, words_in_round
-from samu.words import WordDeck
+from samu.words import Word, WordDeck
 
 
 class FakeTime:
@@ -14,8 +14,16 @@ class FakeTime:
         return self.now
 
 
+def make_words(per_level: int) -> list[Word]:
+    return [
+        Word(f"word{level}-{index}", level, hints=("a", "b", "c"))
+        for level in range(1, 5)
+        for index in range(per_level)
+    ]
+
+
 def make_game(duration_seconds: float = 300) -> GameState:
-    deck = WordDeck({level: [f"word{level}-{i}" for i in range(5)] for level in range(1, 5)})
+    deck = WordDeck(make_words(per_level=5), used=set())
     return GameState(player_names=("Anna", "Béla"), deck=deck, clock=GameClock(duration_seconds))
 
 
@@ -149,17 +157,61 @@ def test_clock_only_counts_down_while_running():
 
 @pytest.mark.parametrize("level", [1, 2, 3, 4])
 def test_deck_draws_requested_level_without_repeats(level: int):
-    words_by_level = {lvl: [f"w{lvl}-{i}" for i in range(3)] for lvl in range(1, 5)}
-    deck = WordDeck(words_by_level, rng=random.Random(1))
+    words = make_words(per_level=3)
+    deck = WordDeck(words, used=set(), rng=random.Random(1))
 
-    drawn = [deck.draw(level) for _ in range(3)]
-    assert sorted(drawn) == sorted(words_by_level[level])
+    drawn = sorted(deck.draw(level).text for _ in range(3))
+    assert drawn == sorted(word.text for word in words if word.level == level)
 
 
-def test_deck_falls_back_to_nearest_level_then_refills():
-    deck = WordDeck({1: ["easy"], 2: ["normal"], 4: ["hard"]}, rng=random.Random(1))
+def test_deck_falls_back_to_nearest_level_then_starts_over():
+    words = [Word("easy", 1), Word("normal", 2), Word("hard", 4)]
+    used: set[str] = set()
+    deck = WordDeck(words, used=used, rng=random.Random(1))
 
-    assert deck.draw(2) == "normal"
-    assert deck.draw(2) == "easy"
-    assert deck.draw(2) == "hard"
-    assert deck.draw(2) == "normal"
+    assert [deck.draw(2).text for _ in range(3)] == ["normal", "easy", "hard"]
+    assert used == {"easy", "normal", "hard"}
+
+    assert deck.draw(2).text == "normal"
+    assert used == {"normal"}, "once every word was used, the memory starts over"
+
+
+def test_deck_skips_words_the_duo_has_already_seen_and_reports_each_draw():
+    words = make_words(per_level=2)
+    seen_before = {word.text for word in words if word.level == 1}
+    used = set(seen_before)
+    reported: list[str] = []
+    deck = WordDeck(words, used=used, on_draw=lambda word: reported.append(word.text))
+
+    drawn = deck.draw(1)
+
+    assert drawn.text not in seen_before
+    assert drawn.level == 2, "the nearest level with unseen words"
+    assert reported == [drawn.text]
+    assert drawn.text in used
+
+
+def test_word_shows_its_variant_when_it_has_one():
+    assert Word("gulyás", 2, display="gulyás(leves)").shown == "gulyás(leves)"
+    assert Word("kutya", 1).shown == "kutya"
+
+
+def test_hint_costs_half_a_point_once_per_word_and_never_goes_below_zero():
+    game = make_game()
+    game.draw_word()
+    game.got_it()
+    game.use_hint()
+    game.use_hint()
+    assert game.score == 0.5
+    assert game.stats.hints == 1
+
+    game.use_hint()
+    assert game.score == 0.5, "only one hint per word"
+
+    game.draw_word()
+    assert not game.is_hint_shown
+    game.use_hint()
+    game.draw_word()
+    game.use_hint()
+    assert game.score == 0
+    assert game.stats.hints == 3

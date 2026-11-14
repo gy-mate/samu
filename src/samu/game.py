@@ -5,7 +5,7 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
-from samu.words import WordDeck
+from samu.words import Word, WordDeck
 
 MIN_DIFFICULTY = 1
 MAX_DIFFICULTY = 4
@@ -13,6 +13,7 @@ NORMAL_DIFFICULTY = 2
 
 GUESS_COST = 1.0
 SKIP_COST = 0.5
+HINT_COST = 0.5
 
 
 def words_in_round(round_index: int) -> int:
@@ -65,6 +66,7 @@ class GameStats:
     guessed: int = 0
     skipped: int = 0
     penalties: int = 0
+    hints: int = 0
 
 
 @dataclass
@@ -74,11 +76,12 @@ class GameState:
     player_names: tuple[str, str]
     deck: WordDeck
     clock: GameClock
-    score: int = 0
+    score: float = 0
     difficulty: int = NORMAL_DIFFICULTY
     turn_index: int = 0
     used_in_turn: float = 0.0
-    current_word: str = ""
+    current_word: Word | None = None
+    is_hint_shown: bool = False
     stats: GameStats = field(default_factory=GameStats)
 
     @property
@@ -114,9 +117,19 @@ class GameState:
     def is_turn_over(self) -> bool:
         return self.used_in_turn >= self.turn_quota
 
-    def draw_word(self) -> str:
+    def draw_word(self) -> Word:
         self.current_word = self.deck.draw(self.difficulty)
+        self.is_hint_shown = False
         return self.current_word
+
+    def use_hint(self) -> None:
+        """Show the current word's hints, once per word, for half a point."""
+        if self.is_hint_shown:
+            return
+
+        self.is_hint_shown = True
+        self.score = max(0, self.score - HINT_COST)
+        self.stats.hints += 1
 
     def got_it(self, difficulty_change: int = 0) -> None:
         """The guesser found the word; optionally make the next word harder or easier."""

@@ -25,10 +25,16 @@ class Profile:
     player_a: str
     player_b: str
     next_starter_index: int = 0
+    # Per language, the words this duo has already seen; they don't come up again until
+    # every word of that language has been used.
+    used_words: dict[str, set[str]] = field(default_factory=dict)
 
     @property
     def duo_name(self) -> str:
         return f"{self.player_a} & {self.player_b}"
+
+    def used_words_in(self, language: str) -> set[str]:
+        return self.used_words.setdefault(language, set())
 
     def take_turn_order(self) -> tuple[str, str]:
         """The players in the order they describe in the next game; the starter alternates."""
@@ -65,16 +71,27 @@ class Storage:
             for game in raw.get("games", [])
         ]
 
-        return SavedData(
-            settings=Settings(**raw["settings"]),
-            profiles=[Profile(**profile) for profile in raw.get("profiles", [])],
-            games=games,
-        )
+        profiles = []
+        for raw_profile in raw.get("profiles", []):
+            used_words = raw_profile.pop("used_words", {})
+            profile = Profile(**raw_profile)
+            profile.used_words = {language: set(words) for language, words in used_words.items()}
+            profiles.append(profile)
+
+        return SavedData(settings=Settings(**raw["settings"]), profiles=profiles, games=games)
 
     def save(self) -> None:
         raw = {
             "settings": asdict(self.data.settings),
-            "profiles": [asdict(profile) for profile in self.data.profiles],
+            "profiles": [
+                {
+                    **asdict(profile),
+                    "used_words": {
+                        language: sorted(words) for language, words in profile.used_words.items()
+                    },
+                }
+                for profile in self.data.profiles
+            ],
             "games": [
                 {
                     "profile_id": game.profile_id,
@@ -113,7 +130,7 @@ class Storage:
             self.data.settings.last_profile_id = None
         self.save()
 
-    def add_game(self, profile_id: str, score: int, finished_at: datetime) -> PlayedGame:
+    def add_game(self, profile_id: str, score: float, finished_at: datetime) -> PlayedGame:
         game = PlayedGame(profile_id=profile_id, score=score, finished_at=finished_at)
         self.data.games.append(game)
         self.save()

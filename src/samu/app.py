@@ -4,6 +4,7 @@ A one-syllable word-describing game for two
 
 import asyncio
 import functools
+import inspect
 import math
 from dataclasses import dataclass
 from datetime import datetime
@@ -14,12 +15,16 @@ import toga
 from toga.fonts import SYSTEM
 from toga.style.pack import BOLD, CENTER, COLUMN, NORMAL, ROW
 
+from samu import haptics
 from samu.animation import CanvasAnimation, confetti_drawer, handover_drawer
-from samu.game import MAX_DIFFICULTY, GameClock, GameState, GameStats
+from samu.game import MAX_DIFFICULTY, MIN_DIFFICULTY, GameClock, GameState, GameStats
 from samu.i18n import LANGUAGE_NAMES, detect_language, text
 from samu.records import PlayedGame, RecordScope, RecordTracker, best_scores
 from samu.storage import Profile, Storage
 from samu.words import WordDeck, load_words
+
+# The practice round has no clock; this one is never started.
+TUTORIAL_CLOCK_SECONDS = 1
 
 CLOCK_REFRESH_SECONDS = 0.25
 WARNING_BACKGROUND = "#fff3cd"
@@ -107,12 +112,42 @@ def paragraph(content: str, size: int = 15, color: str | None = None) -> toga.La
     return label
 
 
+def format_score(score: float, language: str) -> str:
+    """Whole scores without decimals; half points with the language's decimal separator."""
+    if score == int(score):
+        return str(int(score))
+
+    formatted = f"{score:.1f}"
+    return formatted if language == "en" else formatted.replace(".", ",")
+
+
+def with_tap_feedback(handler):
+    """Wrap a button handler so that pressing the button also gives a light haptic tap."""
+    if inspect.iscoroutinefunction(handler):
+
+        async def tapped_async(widget: toga.Widget, **kwargs: object) -> None:
+            haptics.tap()
+            await handler(widget, **kwargs)
+
+        return tapped_async
+
+    def tapped(widget: toga.Widget, **kwargs: object) -> None:
+        haptics.tap()
+        handler(widget, **kwargs)
+
+    return tapped
+
+
+def button(content: str, on_press, **style: Any) -> toga.Button:
+    return toga.Button(content, on_press=with_tap_feedback(on_press), **style)
+
+
 def big_button(content: str, on_press, **style: Any) -> toga.Button:
-    return toga.Button(content, on_press=on_press, font_size=17, height=48, **style)
+    return button(content, on_press, font_size=17, height=48, **style)
 
 
 def small_button(content: str, on_press, **style: Any) -> toga.Button:
-    return toga.Button(content, on_press=on_press, font_size=14, height=34, **style)
+    return button(content, on_press, font_size=14, height=34, **style)
 
 
 @dataclass
@@ -134,10 +169,14 @@ class Samu(toga.App):
         self.is_game_screen_shown = False
         self.game_screen_widgets: dict[str, toga.Widget] = {}
         self.finished_game: FinishedGame | None = None
+        self.is_tutorial = False
 
         self.window = toga.MainWindow(title=self.formal_name)
         self.main_window = self.window
-        self.show_menu()
+        if self.storage.data.profiles:
+            self.show_menu()
+        else:
+            self.show_welcome()
         self.window.show()
 
         self.clock_refresher = asyncio.create_task(self.refresh_clock_forever())
@@ -150,6 +189,9 @@ class Samu(toga.App):
 
     def t(self, key: str, **values: object) -> str:
         return text(key, self.language, **values)
+
+    def score_text(self, score: float) -> str:
+        return format_score(score, self.language)
 
     def show(
         self,
@@ -177,7 +219,11 @@ class Samu(toga.App):
         """Ask for confirmation, then delete a saved game."""
         confirmation = toga.ConfirmDialog(
             self.t("delete_confirm_title"),
-            self.t("delete_confirm_message", duo=self.duo_name_of(game), score=game.score),
+            self.t(
+                "delete_confirm_message",
+                duo=self.duo_name_of(game),
+                score=self.score_text(game.score),
+            ),
         )
         if not await self.window.dialog(confirmation):
             return False
@@ -214,7 +260,7 @@ class Samu(toga.App):
             children=[
                 heading(self.t("new_duo"), size=18),
                 toga.Box(children=[self.player_a_input, self.player_b_input], direction=ROW, gap=8),
-                toga.Button(self.t("create_duo"), on_press=self.on_create_duo),
+                button(self.t("create_duo"), self.on_create_duo),
                 self.new_duo_error,
             ],
             direction=COLUMN,
@@ -231,11 +277,12 @@ class Samu(toga.App):
                 toga.Divider(),
                 duo_section,
                 start_button,
+                toga.Divider(),
                 self.records_section(),
                 toga.Divider(),
                 new_duo_section,
                 toga.Divider(),
-                toga.Button(self.t("settings"), on_press=self.show_settings),
+                button(self.t("settings"), self.show_settings),
             ],
             direction=COLUMN,
             margin=SCREEN_MARGIN,
@@ -385,7 +432,7 @@ class Samu(toga.App):
 
             def score_text(scope: RecordScope) -> str:
                 best = bests[scope]
-                return self.t("no_score") if best is None else str(best)
+                return self.t("no_score") if best is None else self.score_text(best)
 
             rows = [
                 (self.t("this_duo"), RecordScope.DUO_EVER, RecordScope.DUO_TODAY),
@@ -405,7 +452,7 @@ class Samu(toga.App):
                 paragraph(
                     self.t(
                         "last_game",
-                        score=duo_last_game.score,
+                        score=self.score_text(duo_last_game.score),
                         when=format_moment(duo_last_game.finished_at),
                     ),
                     size=13,
@@ -459,6 +506,80 @@ class Samu(toga.App):
         self.storage.data.settings.pause_on_handover = widget.value
         self.storage.save()
 
+    # ------------------------------------------------------------- first launch
+
+    def show_welcome(self) -> None:
+        """On first launch: ask for the two players' names, then start a practice round."""
+        player_a_input = toga.TextInput(placeholder=self.t("player_a"))
+        player_b_input = toga.TextInput(placeholder=self.t("player_b"))
+        error_label = paragraph("", size=13, color="#c0392b")
+
+        def on_start_tutorial(widget: toga.Widget, **kwargs: object) -> None:
+            names = self.validated_names(player_a_input, player_b_input, error_label)
+            if names is None:
+                return
+
+            self.profile = self.storage.add_profile(*names)
+            self.start_tutorial()
+
+        welcome = toga.Box(
+            children=[
+                heading("Samu", size=40),
+                heading(self.t("welcome_title"), size=24),
+                paragraph(self.t("tagline"), color=MUTED_TEXT),
+                paragraph(self.t("welcome_text"), size=17),
+                player_a_input,
+                player_b_input,
+                error_label,
+                big_button(self.t("start_tutorial"), on_start_tutorial, font_weight=BOLD),
+            ],
+            direction=COLUMN,
+            margin=SCREEN_MARGIN,
+            gap=12,
+        )
+        self.show(toga.ScrollContainer(content=welcome, horizontal=False))
+
+    def start_tutorial(self) -> None:
+        """One easy practice word for each player: no clock, no points, no records."""
+        assert self.profile is not None
+
+        self.is_tutorial = True
+        self.game = GameState(
+            player_names=(self.profile.player_a, self.profile.player_b),
+            deck=self.deck_for(self.profile),
+            clock=GameClock(TUTORIAL_CLOCK_SECONDS),
+            difficulty=MIN_DIFFICULTY,
+        )
+        self.show_handover(is_first_turn=True)
+
+    def next_tutorial_turn(self) -> None:
+        game = self.game
+        assert game is not None
+
+        if game.describer_index == 0:
+            game.next_turn()
+            self.show_handover()
+        else:
+            self.finish_tutorial()
+
+    def finish_tutorial(self, widget: toga.Widget | None = None, **kwargs: object) -> None:
+        self.is_tutorial = False
+        self.game = None
+        haptics.success()
+
+        done = toga.Box(
+            children=[
+                heading(self.t("tutorial_done_title"), size=30),
+                paragraph(self.t("tutorial_done_text"), size=17),
+                toga.Box(flex=1),
+                big_button(self.t("menu"), self.show_menu, font_weight=BOLD),
+            ],
+            direction=COLUMN,
+            margin=SCREEN_MARGIN,
+            gap=16,
+        )
+        self.show(done)
+
     # ---------------------------------------------------------------- game flow
 
     def on_start(self, widget: toga.Widget | None = None, **kwargs: object) -> None:
@@ -466,9 +587,10 @@ class Samu(toga.App):
             return
 
         settings = self.storage.data.settings
+        self.is_tutorial = False
         self.game = GameState(
             player_names=self.profile.take_turn_order(),
-            deck=WordDeck(load_words(self.language)),
+            deck=self.deck_for(self.profile),
             clock=GameClock(settings.minutes * 60),
         )
         self.storage.save()
@@ -478,35 +600,60 @@ class Samu(toga.App):
         self.record_tracker = RecordTracker(previous_bests)
         self.show_handover(is_first_turn=True)
 
+    def deck_for(self, profile: Profile) -> WordDeck:
+        """A deck in the current language that skips the words this duo has already seen."""
+        return WordDeck(
+            load_words(self.language),
+            used=profile.used_words_in(self.language),
+            on_draw=lambda word: self.storage.save(),
+        )
+
     def show_handover(self, is_first_turn: bool = False) -> None:
         game = self.game
         assert game is not None
 
-        clock_keeps_running = not is_first_turn and not self.storage.data.settings.pause_on_handover
+        clock_keeps_running = (
+            not is_first_turn
+            and not self.is_tutorial
+            and not self.storage.data.settings.pause_on_handover
+        )
         if clock_keeps_running:
             game.clock.resume()
         else:
             game.clock.pause()
 
+        haptics.warning()
+        haptics.heavy()
+
         title_key = "first_turn" if is_first_turn else "switch_warning"
-        clock_status_key = "clock_running" if clock_keeps_running else "clock_paused"
         animation = CanvasAnimation(
             handover_drawer(game.guesser, game.describer, game.describer_index)
         )
-        clock_label = heading("", size=20, color=DARK_TEXT)
+        children: list[toga.Widget] = [
+            heading(self.t(title_key, describer=game.describer), size=28, color="#c0392b"),
+            animation.canvas,
+            paragraph(self.t("hide_screen", guesser=game.guesser), size=17, color=DARK_TEXT),
+        ]
 
+        clock_label = None
+        if self.is_tutorial:
+            children.append(paragraph(self.t("tutorial_title"), size=17, color=DARK_TEXT))
+        else:
+            clock_status_key = "clock_running" if clock_keeps_running else "clock_paused"
+            clock_label = heading("", size=20, color=DARK_TEXT)
+            children.extend(
+                [
+                    paragraph(self.t("turn_size", count=game.turn_quota), size=17, color=DARK_TEXT),
+                    paragraph(self.t(clock_status_key), color=DARK_TEXT),
+                    clock_label,
+                ]
+            )
+
+        children.append(
+            big_button(self.t("ready", describer=game.describer), self.on_ready, font_weight=BOLD)
+        )
         screen = toga.Box(
-            children=[
-                heading(self.t(title_key, describer=game.describer), size=28, color="#c0392b"),
-                animation.canvas,
-                paragraph(self.t("hide_screen", guesser=game.guesser), size=17, color=DARK_TEXT),
-                paragraph(self.t("turn_size", count=game.turn_quota), size=17, color=DARK_TEXT),
-                paragraph(self.t(clock_status_key), color=DARK_TEXT),
-                clock_label,
-                big_button(
-                    self.t("ready", describer=game.describer), self.on_ready, font_weight=BOLD
-                ),
-            ],
+            children=children,
             direction=COLUMN,
             margin=SCREEN_MARGIN,
             gap=12,
@@ -519,7 +666,8 @@ class Samu(toga.App):
         game = self.game
         assert game is not None
 
-        game.clock.resume()
+        if not self.is_tutorial:
+            game.clock.resume()
         game.draw_word()
         self.show_game()
 
@@ -529,63 +677,110 @@ class Samu(toga.App):
 
         clock_label = heading("", size=22)
         score_label = heading("", size=22)
-        top_bar = toga.Box(
-            children=[
-                clock_label,
-                toga.Box(flex=1),
-                score_label,
-                toga.Box(flex=1),
-                toga.Button(self.t("end_game"), on_press=self.on_end_game),
-            ],
-            direction=ROW,
-            align_items=CENTER,
-        )
         quota_label = paragraph("", size=14, color=MUTED_TEXT)
         difficulty_label = heading("", size=15)
         word_label = heading("", size=LARGEST_WORD_FONT_SIZE)
+        hints_label = paragraph("", size=17)
+        hint_button = small_button(self.t("hint"), self.on_hint)
+        note_label = paragraph("", size=13, color="#c0392b")
 
         self.game_screen_widgets = {
             "score": score_label,
             "quota": quota_label,
             "difficulty": difficulty_label,
             "word": word_label,
+            "hints": hints_label,
+            "hint_button": hint_button,
+            "note": note_label,
         }
+
+        if self.is_tutorial:
+            top_children: list[toga.Widget] = [
+                toga.Box(
+                    children=[
+                        heading(self.t("tutorial_title"), size=15, color=MUTED_TEXT),
+                        toga.Box(flex=1),
+                        small_button(self.t("skip_tutorial"), self.finish_tutorial),
+                    ],
+                    direction=ROW,
+                    align_items=CENTER,
+                ),
+                heading(self.t("tutorial_rule", guesser=game.guesser), size=17),
+            ]
+        else:
+            top_children = [
+                toga.Box(
+                    children=[
+                        clock_label,
+                        toga.Box(flex=1),
+                        score_label,
+                        toga.Box(flex=1),
+                        button(self.t("end_game"), self.on_end_game),
+                    ],
+                    direction=ROW,
+                    align_items=CENTER,
+                ),
+                quota_label,
+                difficulty_label,
+            ]
+
+        bottom_children: list[toga.Widget] = [
+            big_button(self.t("got_it"), self.on_got_it, font_weight=BOLD),
+            small_button(self.t("got_it_harder"), self.on_got_it_harder),
+            small_button(self.t("got_it_easier"), self.on_got_it_easier),
+            small_button(self.t("skip"), self.on_skip),
+            small_button(self.t("penalty"), self.on_penalty),
+        ]
+        if self.is_tutorial:
+            explanations = "\n".join(
+                wrap_to_phone_width(line, size=12, is_bold=False)
+                for line in self.t("tutorial_buttons").splitlines()
+            )
+            bottom_children.append(toga.Label(explanations, font_size=12, color=MUTED_TEXT))
 
         screen = toga.Box(
             children=[
-                top_bar,
-                quota_label,
-                difficulty_label,
+                *top_children,
                 toga.Box(flex=1),
                 word_label,
+                hints_label,
+                hint_button,
+                note_label,
                 toga.Box(flex=1),
-                big_button(self.t("got_it"), self.on_got_it, font_weight=BOLD),
-                small_button(self.t("got_it_harder"), self.on_got_it_harder),
-                small_button(self.t("got_it_easier"), self.on_got_it_easier),
-                small_button(self.t("skip"), self.on_skip),
-                small_button(self.t("penalty"), self.on_penalty),
+                *bottom_children,
             ],
             direction=COLUMN,
             margin=SCREEN_MARGIN,
             gap=8,
         )
-        self.show(screen, clock_label=clock_label, is_game_screen=True)
+        self.show(
+            screen,
+            clock_label=None if self.is_tutorial else clock_label,
+            is_game_screen=True,
+        )
         self.update_game_screen()
 
     def update_game_screen(self) -> None:
         game = self.game
-        assert game is not None
+        assert game is not None and game.current_word is not None
 
+        word = game.current_word
         widgets = self.game_screen_widgets
-        widgets["score"].text = f"{self.t('score')}: {game.score}"
+        widgets["score"].text = f"{self.t('score')}: {self.score_text(game.score)}"
         widgets["quota"].text = wrap_to_phone_width(
             self.t("words_left", count=game.words_left_in_turn), size=14, is_bold=False
         )
         widgets[
             "difficulty"
         ].text = f"{self.t('difficulty')}  {difficulty_symbols(game.difficulty)}"
-        widgets["word"].text = game.current_word
-        widgets["word"].style.font_size = self.word_font_size(game.current_word)
+        widgets["word"].text = word.shown
+        widgets["word"].style.font_size = self.word_font_size(word.shown)
+        widgets["hints"].text = (
+            wrap_to_phone_width(" · ".join(word.hints), size=17, is_bold=False)
+            if game.is_hint_shown
+            else ""
+        )
+        widgets["hint_button"].enabled = not game.is_hint_shown and bool(word.hints)
         self.refresh_clock_label()
 
     def word_font_size(self, word: str) -> int:
@@ -609,6 +804,11 @@ class Samu(toga.App):
         self.guessed(difficulty_change=-1)
 
     def guessed(self, difficulty_change: int) -> None:
+        haptics.success()
+        if self.is_tutorial:
+            self.next_tutorial_turn()
+            return
+
         game = self.game
         tracker = self.record_tracker
         assert game is not None and tracker is not None
@@ -619,6 +819,10 @@ class Samu(toga.App):
         self.continue_after_word()
 
     def on_skip(self, widget: toga.Widget, **kwargs: object) -> None:
+        if self.is_tutorial:
+            self.next_tutorial_turn()
+            return
+
         game = self.game
         assert game is not None
 
@@ -626,10 +830,24 @@ class Samu(toga.App):
         self.continue_after_word()
 
     def on_penalty(self, widget: toga.Widget, **kwargs: object) -> None:
+        haptics.error()
+        if self.is_tutorial:
+            self.game_screen_widgets["note"].text = wrap_to_phone_width(
+                self.t("tutorial_penalty_note"), size=13, is_bold=False
+            )
+            return
+
         game = self.game
         assert game is not None
 
         game.penalty()
+        self.update_game_screen()
+
+    def on_hint(self, widget: toga.Widget, **kwargs: object) -> None:
+        game = self.game
+        assert game is not None
+
+        game.use_hint()
         self.update_game_screen()
 
     def continue_after_word(self) -> None:
@@ -660,6 +878,7 @@ class Samu(toga.App):
         assert game is not None and tracker is not None and self.profile is not None
 
         game.clock.pause()
+        haptics.heavy()
         saved_game = self.storage.add_game(self.profile.id, game.score, datetime.now().astimezone())
         self.game = None
         self.finished_game = FinishedGame(
@@ -678,7 +897,11 @@ class Samu(toga.App):
         children: list[toga.Widget] = [
             heading(self.t("time_up"), size=30),
             heading(
-                self.t("final_score", duo=finished.duo_name, score=finished.saved_game.score),
+                self.t(
+                    "final_score",
+                    duo=finished.duo_name,
+                    score=self.score_text(finished.saved_game.score),
+                ),
                 size=24,
             ),
             paragraph(
@@ -687,6 +910,7 @@ class Samu(toga.App):
                     guessed=stats.guessed,
                     skipped=stats.skipped,
                     penalties=stats.penalties,
+                    hints=stats.hints,
                 ),
                 color=MUTED_TEXT,
             ),
@@ -694,6 +918,7 @@ class Samu(toga.App):
 
         animation = None
         if finished.beaten_scopes:
+            haptics.success()
             animation = CanvasAnimation(confetti_drawer(), height=200)
             children.append(animation.canvas)
             children.extend(

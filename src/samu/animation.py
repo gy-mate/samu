@@ -1,6 +1,7 @@
 """Looping Canvas animations: passing the phone between players, and record confetti."""
 
 import asyncio
+import functools
 import math
 import random
 import time
@@ -11,7 +12,12 @@ import toga
 from toga.constants import Baseline
 from toga.fonts import SYSTEM
 
-FRAMES_PER_SECOND = 30
+FALLBACK_FRAMES_PER_SECOND = 60
+
+PHONE_FLIGHT_SECONDS = 1.4
+PHONE_REST_SECONDS = 0.35
+PHONE_FADE_SECONDS = 0.3
+PHONE_LOOP_SECONDS = PHONE_FLIGHT_SECONDS + PHONE_REST_SECONDS + 2 * PHONE_FADE_SECONDS
 
 CONFETTI_COLORS = ["#e63946", "#f4a261", "#e9c46a", "#2a9d8f", "#457b9d", "#9b5de5", "#f15bb5"]
 PLAYER_COLORS = ["#457b9d", "#e76f51"]
@@ -19,8 +25,25 @@ PLAYER_COLORS = ["#457b9d", "#e76f51"]
 FrameDrawer = Callable[[toga.Canvas, float, float, float], None]
 
 
+@functools.cache
+def screen_frames_per_second() -> int:
+    """The highest refresh rate of the screen, e.g. 120 on a ProMotion iPhone."""
+    try:
+        from rubicon.objc import ObjCClass
+
+        if toga.platform.current_platform == "iOS":
+            return int(ObjCClass("UIScreen").mainScreen.maximumFramesPerSecond)
+
+        if toga.platform.current_platform == "macOS":
+            return int(ObjCClass("NSScreen").mainScreen.maximumFramesPerSecond)
+    except Exception:
+        pass
+
+    return FALLBACK_FRAMES_PER_SECOND
+
+
 class CanvasAnimation:
-    """Redraws a canvas about 30 times a second with a frame drawer until stopped."""
+    """Redraws a canvas at the screen's refresh rate with a frame drawer until stopped."""
 
     def __init__(self, draw_frame: FrameDrawer, height: int = 220):
         self.canvas = toga.Canvas(height=height, flex=1, on_resize=self._on_resize)
@@ -43,25 +66,69 @@ class CanvasAnimation:
             self._task = None
 
     async def _run(self) -> None:
+        frame_duration = 1 / screen_frames_per_second()
         started_at = time.monotonic()
+        next_frame_at = started_at
         while True:
             self.canvas.root_state.drawing_actions.clear()
             self._draw_frame(self.canvas, time.monotonic() - started_at, self._width, self._height)
             self.canvas.redraw()
-            await asyncio.sleep(1 / FRAMES_PER_SECOND)
+
+            # Schedule against the clock rather than sleeping a fixed time, so frames don't drift.
+            next_frame_at = max(next_frame_at + frame_duration, time.monotonic())
+            await asyncio.sleep(next_frame_at - time.monotonic())
+
+
+_text_widths: dict[tuple[str, int], float] = {}
 
 
 def _centered_text(
     canvas: toga.Canvas, text: str, center_x: float, center_y: float, size: float, color: str
 ) -> None:
     font = toga.Font(family=SYSTEM, size=round(size), weight="bold")
-    text_width, _ = canvas.measure_text(text, font=font)
+    width_key = (text, round(size))
+    if width_key not in _text_widths:
+        _text_widths[width_key] = canvas.measure_text(text, font=font)[0]
+
+    text_width = _text_widths[width_key]
     canvas.fill_style = color
     canvas.fill_text(text, center_x - text_width / 2, center_y, font=font, baseline=Baseline.MIDDLE)
 
 
+def ease_in_out(progress: float) -> float:
+    return 0.5 - math.cos(min(1.0, max(0.0, progress)) * math.pi) / 2
+
+
+def phone_pose(
+    elapsed: float, left_x: float, right_x: float, ground_y: float, height: float
+) -> tuple[float, float, float, float]:
+    """Where the phone is (x, y), how it's tilted and how big it is at a moment of the loop.
+
+    It flies in an arc to the next player, rests there, shrinks away and grows back at the
+    start, so the loop never jumps.
+    """
+    cycle_time = elapsed % PHONE_LOOP_SECONDS
+    flight_end = PHONE_FLIGHT_SECONDS
+    rest_end = flight_end + PHONE_REST_SECONDS
+    shrink_end = rest_end + PHONE_FADE_SECONDS
+
+    if cycle_time < flight_end:
+        progress = ease_in_out(cycle_time / PHONE_FLIGHT_SECONDS)
+        x = left_x + (right_x - left_x) * progress
+        y = ground_y - math.sin(progress * math.pi) * height * 0.45
+        return x, y, math.sin(progress * math.pi) * 0.7, 1.0
+
+    if cycle_time < rest_end:
+        return right_x, ground_y, 0.0, 1.0
+
+    if cycle_time < shrink_end:
+        return right_x, ground_y, 0.0, 1 - ease_in_out((cycle_time - rest_end) / PHONE_FADE_SECONDS)
+
+    return left_x, ground_y, 0.0, ease_in_out((cycle_time - shrink_end) / PHONE_FADE_SECONDS)
+
+
 def handover_drawer(from_name: str, to_name: str, to_index: int) -> FrameDrawer:
-    """A phone flying in an arc from one player to the other, with a pulsing warning."""
+    """A phone flying in an arc from one player to the other."""
     from_color = PLAYER_COLORS[1 - to_index]
     to_color = PLAYER_COLORS[to_index]
 
@@ -80,17 +147,15 @@ def handover_drawer(from_name: str, to_name: str, to_index: int) -> FrameDrawer:
             _centered_text(canvas, name[:1].upper(), center_x, avatar_y, avatar_radius, "white")
             _centered_text(canvas, name, center_x, avatar_y + avatar_radius * 1.6, 16, color)
 
-        flight_duration = 1.6
-        progress = (elapsed % flight_duration) / flight_duration
-        eased_progress = 0.5 - math.cos(progress * math.pi) / 2
-        phone_x = left_x + (right_x - left_x) * eased_progress
-        phone_y = avatar_y - math.sin(eased_progress * math.pi) * height * 0.45
-        phone_width = avatar_radius * 0.75
+        phone_x, phone_y, tilt, scale = phone_pose(elapsed, left_x, right_x, avatar_y, height)
+        phone_width = avatar_radius * 0.75 * scale
         phone_height = phone_width * 1.8
+        if scale <= 0:
+            return
 
         with canvas.state():
             canvas.translate(phone_x, phone_y)
-            canvas.rotate(eased_progress * 2 * math.pi)
+            canvas.rotate(tilt)
             with canvas.fill(color="#222222"):
                 canvas.round_rect(
                     -phone_width / 2, -phone_height / 2, phone_width, phone_height, phone_width / 5

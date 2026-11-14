@@ -39,9 +39,98 @@ async def let_animations_draw() -> None:
 
 
 def create_duo(app: Samu, player_a: str, player_b: str) -> None:
+    """Create a duo through the main menu's form (skipping the first-launch welcome)."""
+    app.show_menu()
     app.player_a_input.value = player_a
     app.player_b_input.value = player_b
     app.on_create_duo(app.player_a_input)
+
+
+def shown_page(app: Samu) -> toga.Widget:
+    content = app.window.content
+    if isinstance(content, toga.ScrollContainer):
+        assert content.content is not None
+        return content.content
+
+    assert content is not None
+    return content
+
+
+def texts_on(page: toga.Widget) -> list[str]:
+    """The texts of the page's labels and buttons (line breaks undone), nested boxes included."""
+    found = []
+    for child in page.children:
+        if isinstance(child, (toga.Label, toga.Button)):
+            found.append(child.text.replace("\n", " "))
+        found.extend(texts_on(child))
+
+    return found
+
+
+def test_first_launch_asks_for_names_then_gives_each_player_a_practice_word(
+    data_directory: Path,
+):
+    async def scenario(app: Samu) -> None:
+        welcome = shown_page(app)
+        assert app.t("welcome_title") in texts_on(welcome)
+
+        name_inputs = [child for child in welcome.children if isinstance(child, toga.TextInput)]
+        name_inputs[0].value = "Anna"
+        name_inputs[1].value = "Béla"
+        start_button = next(
+            child
+            for child in welcome.children
+            if isinstance(child, toga.Button) and child.text == app.t("start_tutorial")
+        )
+        start_button.on_press()
+
+        assert app.is_tutorial and app.profile is not None
+        game = app.game
+        assert game is not None and game.describer == "Anna"
+        app.on_ready(pressed_button())
+        assert game.current_word is not None and game.current_word.level == 1
+        assert not game.clock.is_running, "the practice round has no clock"
+        assert app.t("tutorial_title") in texts_on(shown_page(app))
+
+        app.on_penalty(pressed_button())
+        app.on_hint(pressed_button())
+        app.on_got_it(pressed_button())
+        assert game.describer == "Béla"
+
+        app.on_ready(pressed_button())
+        app.on_skip(pressed_button())
+        assert not app.is_tutorial and app.game is None
+        assert app.t("tutorial_done_title") in texts_on(shown_page(app))
+        assert app.storage.data.games == [], "the practice round isn't saved"
+        assert len(app.profile.used_words_in(app.language)) == 2
+
+    run(scenario)
+
+
+def test_a_duo_doesnt_see_the_same_word_again_after_a_restart(data_directory: Path):
+    first_game_words: set[str] = set()
+
+    async def first_launch(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        app.on_start()
+        app.on_ready(pressed_button())
+        app.on_skip(pressed_button())
+        app.on_skip(pressed_button())
+        assert app.profile is not None
+        first_game_words.update(app.profile.used_words_in(app.language))
+        app.on_end_game(pressed_button())
+
+    async def second_launch(app: Samu) -> None:
+        assert app.profile is not None
+        assert app.profile.used_words_in(app.language) == first_game_words
+        app.on_start()
+        app.on_ready(pressed_button())
+        assert app.game is not None and app.game.current_word is not None
+        assert app.game.current_word.text not in first_game_words
+
+    run(first_launch)
+    assert len(first_game_words) == 3
+    run(second_launch)
 
 
 def test_a_whole_game_with_handovers_records_and_saving(data_directory: Path):
