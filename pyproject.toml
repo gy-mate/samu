@@ -1,0 +1,80 @@
+# This project was generated with 0.4.7 using template: https://github.com/beeware/briefcase-template @ v0.4.7
+[project]
+name = "samu"
+version = "1.0.0"
+description = "A one-syllable word-describing game for two"
+requires-python = ">=3.15"
+
+[dependency-groups]
+dev = [
+    "briefcase~=0.4.7",
+    "pytest",
+    "ruff",
+    "ty",
+    "toga-cocoa~=0.5.0",
+    "toga-dummy~=0.5.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+# The UI texts and word lists are full of intentional non-ASCII typography.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ty.environment]
+root = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+# tests/ isn't a package, and Briefcase's tests/samu.py would hide the samu package if pytest
+# put tests/ on sys.path, as the default import mode does.
+addopts = ["--import-mode=importlib"]
+
+[tool.briefcase]
+project_name = "Samu"
+bundle = "hu.gy-mate"
+version = "1.0.0"
+url = "https://gy-mate.hu/samu"
+license = "GPL-3.0-only"
+license-files = ["license.txt"]
+author = "Máté Gyöngyösi"
+author_email = "gyongyosimate1@gmail.com"
+
+[tool.briefcase.app.samu]
+formal_name = "Samu"
+description = "A one-syllable word-describing game for two"
+long_description = """Describe the word to your partner using one-syllable words only.
+Two players, one phone, a ticking clock and a high score to beat.
+"""
+sources = [
+    "src/samu",
+]
+test_sources = [
+    "tests",
+]
+
+requires = [
+]
+test_requires = [
+    "pytest",
+]
+
+[tool.briefcase.app.samu.macOS]
+universal_build = true
+requires = [
+    "toga-cocoa~=0.5.0",
+    "std-nslog~=2.0.0",
+]
+
+# Mobile deployments
+[tool.briefcase.app.samu.iOS]
+requires = [
+    "toga-iOS~=0.5.0",
+]
