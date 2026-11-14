@@ -20,9 +20,9 @@ Hungarian.
 - Players take turns: A describes 2 words, then B 2, then A 4, B 4, then 5, 6, 7… each. A skip
   uses half a word of the turn. The player who starts alternates from game to game.
 - One game clock, 5 minutes by default (set on the Settings page). By default it stops while the
-  phone is passed over.
-- Each duo has its own profile; duos can be renamed and deleted (with all their results) on the
-  Settings page. The game-over page celebrates when the score beat the duo's or all duos' best
+  phone is passed over. ⏸ pauses the game and hides the word; leaving the app pauses it too.
+- Each duo has its own profile; duos are created, renamed and deleted (with all their results)
+  on the Settings page. The game-over page celebrates when the score beat the duo's or all duos' best
   ever, or best of the day (a day runs from 05:00 to 05:00 local time).
 - A duo's latest result can be deleted, on the game-over page or later from the main menu with
   the duo selected, so it no longer counts for the high scores.
@@ -53,6 +53,17 @@ uv run briefcase dev          # run from source on macOS
 uv run briefcase run macOS    # build and run the macOS app bundle
 uv run python tools/make_icon.py  # redraw the app icon into icons/
 ```
+
+## macOS app (.dmg)
+
+```sh
+uv run briefcase build macOS
+uv run briefcase package macOS --adhoc-sign
+```
+
+This writes `dist/Samu-<version>.dmg`; open it and drag Samu into Applications. The app is
+ad-hoc signed (no Apple Developer ID), so on another Mac Gatekeeper blocks the first launch:
+right-click Samu › Open, or allow it under System Settings › Privacy & Security.
 
 ## Installing on an iPhone
 
