@@ -1,0 +1,135 @@
+"""Game rules of Samu, free of any UI code so they can be unit-tested."""
+
+import time
+from collections.abc import Callable
+from dataclasses import dataclass, field
+
+from samu.words import WordDeck
+
+MIN_DIFFICULTY = 1
+MAX_DIFFICULTY = 4
+NORMAL_DIFFICULTY = 2
+
+GUESS_COST = 1.0
+SKIP_COST = 0.5
+
+
+def words_in_round(round_index: int) -> int:
+    """How many words each player gets in the given (0-based) round: 2, 4, 5, 6, 7…"""
+    if round_index == 0:
+        return 2
+
+    return round_index + 3
+
+
+def clamp_difficulty(level: int) -> int:
+    return max(MIN_DIFFICULTY, min(MAX_DIFFICULTY, level))
+
+
+class GameClock:
+    """A countdown that can be paused, measured with a monotonic time source."""
+
+    def __init__(self, duration_seconds: float, now: Callable[[], float] = time.monotonic):
+        self._now = now
+        self._remaining_at_last_pause = duration_seconds
+        self._resumed_at: float | None = None
+
+    @property
+    def is_running(self) -> bool:
+        return self._resumed_at is not None
+
+    def resume(self) -> None:
+        if self._resumed_at is None:
+            self._resumed_at = self._now()
+
+    def pause(self) -> None:
+        if self._resumed_at is not None:
+            self._remaining_at_last_pause = self.remaining()
+            self._resumed_at = None
+
+    def remaining(self) -> float:
+        if self._resumed_at is None:
+            return max(0.0, self._remaining_at_last_pause)
+
+        elapsed_since_resume = self._now() - self._resumed_at
+        return max(0.0, self._remaining_at_last_pause - elapsed_since_resume)
+
+    @property
+    def is_over(self) -> bool:
+        return self.remaining() <= 0
+
+
+@dataclass
+class GameStats:
+    guessed: int = 0
+    skipped: int = 0
+    penalties: int = 0
+
+
+@dataclass
+class GameState:
+    """One game of a duo: the shared score, the turn order and the word on screen."""
+
+    player_names: tuple[str, str]
+    deck: WordDeck
+    clock: GameClock
+    score: int = 0
+    difficulty: int = NORMAL_DIFFICULTY
+    turn_index: int = 0
+    used_in_turn: float = 0.0
+    current_word: str = ""
+    stats: GameStats = field(default_factory=GameStats)
+
+    @property
+    def round_index(self) -> int:
+        return self.turn_index // 2
+
+    @property
+    def describer_index(self) -> int:
+        return self.turn_index % 2
+
+    @property
+    def describer(self) -> str:
+        return self.player_names[self.describer_index]
+
+    @property
+    def guesser(self) -> str:
+        return self.player_names[1 - self.describer_index]
+
+    @property
+    def turn_quota(self) -> int:
+        return words_in_round(self.round_index)
+
+    @property
+    def left_in_turn(self) -> float:
+        return max(0.0, self.turn_quota - self.used_in_turn)
+
+    @property
+    def is_turn_over(self) -> bool:
+        return self.used_in_turn >= self.turn_quota
+
+    def draw_word(self) -> str:
+        self.current_word = self.deck.draw(self.difficulty)
+        return self.current_word
+
+    def got_it(self, difficulty_change: int = 0) -> None:
+        """The guesser found the word; optionally make the next word harder or easier."""
+        self.score += 1
+        self.stats.guessed += 1
+        self.difficulty = clamp_difficulty(self.difficulty + difficulty_change)
+        self.used_in_turn += GUESS_COST
+
+    def skip(self) -> None:
+        """Give up on the word; the next one is easier."""
+        self.stats.skipped += 1
+        self.difficulty = clamp_difficulty(self.difficulty - 1)
+        self.used_in_turn += SKIP_COST
+
+    def penalty(self) -> None:
+        """The describer used a word of more than one syllable."""
+        self.score -= 1
+        self.stats.penalties += 1
+
+    def next_turn(self) -> None:
+        self.turn_index += 1
+        self.used_in_turn = 0.0
