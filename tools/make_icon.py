@@ -1,4 +1,4 @@
-"""Draw Samu's app icon: a dark, low-poly (prism-style) cave, and export every size Briefcase needs.
+"""Draw Samu's app icon, a low-poly (prism-style) cave entrance, in every size Briefcase needs.
 
 Usage: uv run python tools/make_icon.py
 
@@ -21,40 +21,50 @@ ICNS_SIZES = [16, 32, 128, 256, 512]
 
 RENDER_SIZE = 2048
 FINAL_SIZE = 1024
-MESH_CELLS = 15
-VERTEX_JITTER = 0.32
-FACET_DEPTH = 0.55
-LIGHT_DIRECTION = (-0.45, -0.6, 0.66)
-SEED = 7
+SEED = 11
 
 Color = tuple[float, float, float]
+Point = tuple[float, float]
 
-SKY_TOP: Color = (10, 14, 34)
-SKY_HORIZON: Color = (34, 40, 86)
-ROCK_LIGHT: Color = (62, 76, 104)
-ROCK_DARK: Color = (26, 32, 50)
-GROUND: Color = (18, 22, 34)
-CAVE_RIM: Color = (20, 22, 34)
-CAVE_DEPTH: Color = (5, 5, 9)
-CAVE_GLIMMER: Color = (66, 38, 20)
+# Light falls from the top left. In 3D for the rock mesh, in 2D for the cave's own facets.
+LIGHT_DIRECTION = (-0.45, -0.6, 0.66)
+LIGHT_DIRECTION_2D = (-0.6, -0.8)
 
-RIDGE = [
-    (0.0, 0.40),
-    (0.16, 0.27),
-    (0.33, 0.33),
-    (0.52, 0.13),
-    (0.72, 0.28),
-    (0.86, 0.21),
-    (1.0, 0.30),
-]
+MESH_CELLS = 13
+VERTEX_JITTER = 0.34
+FACET_DEPTH = 0.6
+
+ROCK_LIGHT: Color = (104, 118, 152)
+ROCK_DARK: Color = (58, 68, 98)
+GROUND_NEAR: Color = (78, 82, 104)
+GROUND_FAR: Color = (50, 54, 72)
+LIP: Color = (92, 104, 136)
+CAVE_WALL: Color = (52, 56, 80)
+CAVE_DEPTH: Color = (16, 17, 26)
+CAVE_GLOW: Color = (122, 80, 48)
+STALACTITE: Color = (88, 98, 128)
+BOULDER: Color = (96, 106, 134)
+
 CAVE_CENTER_X = 0.5
 CAVE_FLOOR_Y = 0.86
-CAVE_HALF_WIDTH = 0.27
-CAVE_HEIGHT = 0.44
-CAVE_VANISHING_POINT = (0.53, 0.70)
-ARCH_SEGMENTS = 11
-ARCH_ROUGHNESS = 0.12
-TUNNEL_RING_SCALES = [1.0, 0.78, 0.57, 0.38, 0.2]
+CAVE_HALF_WIDTH = 0.36
+CAVE_HEIGHT = 0.64
+CAVE_VANISHING_POINT = (0.53, 0.64)
+ARCH_SEGMENTS = 13
+ARCH_ROUGHNESS = 0.07
+LIP_SCALE = 1.13
+TUNNEL_RING_SCALES = [1.0, 0.81, 0.64, 0.49, 0.36, 0.2]
+
+# Hanging from the arch: (position along it from 0 = right foot to 1 = left foot,
+# half of the base's span in the same units, length).
+STALACTITES = [
+    (0.33, 0.022, 0.1),
+    (0.45, 0.026, 0.19),
+    (0.55, 0.02, 0.11),
+    (0.66, 0.016, 0.07),
+]
+# Resting at the entrance: (center x, center y, radius).
+BOULDERS = [(0.15, 0.885, 0.085), (0.86, 0.9, 0.07), (0.31, 0.93, 0.04), (0.7, 0.94, 0.035)]
 
 
 def mix(first: Color, second: Color, amount: float) -> Color:
@@ -64,79 +74,41 @@ def mix(first: Color, second: Color, amount: float) -> Color:
     return red, green, blue
 
 
-def ridge_height(x: float) -> float:
-    for (left_x, left_y), (right_x, right_y) in itertools.pairwise(RIDGE):
-        if left_x <= x <= right_x:
-            return left_y + (right_y - left_y) * (x - left_x) / (right_x - left_x)
+def shaded(color: Color, brightness: float) -> tuple[int, int, int]:
+    red, green, blue = (max(0, min(255, int(channel * brightness))) for channel in color)
 
-    return RIDGE[-1][1]
+    return red, green, blue
 
 
-def scene_color(x: float, y: float) -> Color:
-    """The flat color of the sky, rock and ground at a point, before facet shading."""
-    if y >= CAVE_FLOOR_Y:
-        return mix(GROUND, CAVE_DEPTH, (y - CAVE_FLOOR_Y) / (1 - CAVE_FLOOR_Y) * 0.6)
-
-    ridge = ridge_height(x)
-    if y < ridge:
-        return mix(SKY_TOP, SKY_HORIZON, y / ridge)
-
-    return mix(ROCK_LIGHT, ROCK_DARK, (y - ridge) / (1 - ridge) * 0.9 + x * 0.25)
+def facing_light(direction: Point) -> float:
+    """How much a face pointing in the given 2D direction faces the light, from -1 to 1."""
+    length = math.hypot(*direction) or 1
+    return (direction[0] * LIGHT_DIRECTION_2D[0] + direction[1] * LIGHT_DIRECTION_2D[1]) / length
 
 
-def cave_outline(scale: float, roughness: list[float]) -> list[tuple[float, float]]:
-    """The cave mouth's rough arch, shrunk by `scale` towards the vanishing point deep inside."""
-    vanishing_x, vanishing_y = CAVE_VANISHING_POINT
-    arch = [
-        (
-            CAVE_CENTER_X
-            + CAVE_HALF_WIDTH * roughness[step] * math.cos(math.pi * step / ARCH_SEGMENTS),
-            CAVE_FLOOR_Y - CAVE_HEIGHT * roughness[step] * math.sin(math.pi * step / ARCH_SEGMENTS),
-        )
-        for step in range(ARCH_SEGMENTS + 1)
-    ]
+class Canvas:
+    def __init__(self, rng: random.Random):
+        self.image = Image.new("RGB", (RENDER_SIZE, RENDER_SIZE))
+        self.draw = ImageDraw.Draw(self.image)
+        self.rng = rng
 
-    return [
-        (vanishing_x + (x - vanishing_x) * scale, vanishing_y + (y - vanishing_y) * scale)
-        for x, y in arch
-    ]
-
-
-def draw_cave(draw: ImageDraw.ImageDraw, rng: random.Random) -> None:
-    """A faceted tunnel: rings of triangles that darken towards a faint glow far inside."""
-
-    def fill(corners: list[tuple[float, float]], color: Color) -> None:
-        shade = rng.uniform(0.82, 1.18)
-        draw.polygon(
+    def polygon(self, corners: list[Point], color: Color, brightness: float = 1.0) -> None:
+        """Fill a facet; a little random variation keeps neighbouring facets apart."""
+        jittered_brightness = brightness * self.rng.uniform(0.94, 1.06)
+        self.draw.polygon(
             [(x * RENDER_SIZE, y * RENDER_SIZE) for x, y in corners],
-            fill=tuple(min(255, int(channel * shade)) for channel in color),
+            fill=shaded(color, jittered_brightness),
         )
 
-    outlines = [
-        cave_outline(
-            scale,
-            roughness=[
-                rng.uniform(1 - ARCH_ROUGHNESS, 1 + ARCH_ROUGHNESS)
-                for _ in range(ARCH_SEGMENTS + 1)
-            ],
-        )
-        for scale in TUNNEL_RING_SCALES
-    ]
-    for ring_index, (outer, inner) in enumerate(itertools.pairwise(outlines)):
-        ring_color = mix(CAVE_RIM, CAVE_DEPTH, ring_index / (len(outlines) - 2))
-        closed_outer = [*outer, outer[0]]
-        closed_inner = [*inner, inner[0]]
-        for corner in range(len(closed_outer) - 1):
-            fill([closed_outer[corner], closed_outer[corner + 1], closed_inner[corner]], ring_color)
-            fill(
-                [closed_outer[corner + 1], closed_inner[corner + 1], closed_inner[corner]],
-                ring_color,
-            )
 
-    innermost = outlines[-1]
-    for corner in range(len(innermost)):
-        next_corner = innermost[(corner + 1) % len(innermost)]
-        fill([CAVE_VANISHING_POINT, innermost[corner], next_corner], CAVE_GLIMMER)
+# ----------------------------------------------------------------------------- rock face
+
+
+def rock_color(x: float, y: float) -> Color:
+    if y >= CAVE_FLOOR_Y:
+        return mix(GROUND_NEAR, GROUND_FAR, (y - CAVE_FLOOR_Y) / (1 - CAVE_FLOOR_Y))
+
+    return mix(ROCK_LIGHT, ROCK_DARK, y * 0.7 + x * 0.35)
 
 
 def mesh_vertices(rng: random.Random) -> list[list[tuple[float, float, float]]]:
@@ -158,25 +130,7 @@ def mesh_vertices(rng: random.Random) -> list[list[tuple[float, float, float]]]:
     return rows
 
 
-def facet_brightness(triangle: list[tuple[float, float, float]]) -> float:
-    """Lambert shading of the tilted triangle, which gives each facet its own shade."""
-    (ax, ay, az), (bx, by, bz), (cx, cy, cz) = triangle
-    edge_1 = (bx - ax, by - ay, bz - az)
-    edge_2 = (cx - ax, cy - ay, cz - az)
-    normal = (
-        edge_1[1] * edge_2[2] - edge_1[2] * edge_2[1],
-        edge_1[2] * edge_2[0] - edge_1[0] * edge_2[2],
-        edge_1[0] * edge_2[1] - edge_1[1] * edge_2[0],
-    )
-    length = math.hypot(*normal) or 1
-    if normal[2] < 0:
-        normal = tuple(-component for component in normal)
-
-    lighting = sum(n / length * light for n, light in zip(normal, LIGHT_DIRECTION, strict=True))
-    return 0.72 + 0.42 * lighting
-
-
-def triangles(rows: list[list[tuple[float, float, float]]]):
+def mesh_triangles(rows: list[list[tuple[float, float, float]]]):
     for row in range(MESH_CELLS):
         for column in range(MESH_CELLS):
             top_left = rows[row][column]
@@ -191,38 +145,155 @@ def triangles(rows: list[list[tuple[float, float, float]]]):
                 yield [top_right, bottom_right, bottom_left]
 
 
-def draw_stars(draw: ImageDraw.ImageDraw, rng: random.Random) -> None:
-    for _ in range(14):
-        x = rng.uniform(0.04, 0.96)
-        y = rng.uniform(0.03, ridge_height(x) - 0.05)
-        radius = rng.uniform(0.0025, 0.006) * RENDER_SIZE
-        brightness = int(rng.uniform(150, 235))
-        center = (x * RENDER_SIZE, y * RENDER_SIZE)
-        draw.ellipse(
-            [center[0] - radius, center[1] - radius, center[0] + radius, center[1] + radius],
-            fill=(brightness, brightness, min(255, brightness + 20)),
+def facet_brightness(triangle: list[tuple[float, float, float]]) -> float:
+    """Lambert shading of the tilted triangle, which gives each facet its own shade."""
+    (ax, ay, az), (bx, by, bz), (cx, cy, cz) = triangle
+    edge_1 = (bx - ax, by - ay, bz - az)
+    edge_2 = (cx - ax, cy - ay, cz - az)
+    normal = (
+        edge_1[1] * edge_2[2] - edge_1[2] * edge_2[1],
+        edge_1[2] * edge_2[0] - edge_1[0] * edge_2[2],
+        edge_1[0] * edge_2[1] - edge_1[1] * edge_2[0],
+    )
+    length = math.hypot(*normal) or 1
+    if normal[2] < 0:
+        normal = (-normal[0], -normal[1], -normal[2])
+
+    lighting = sum(n / length * light for n, light in zip(normal, LIGHT_DIRECTION, strict=True))
+    return 0.74 + 0.4 * lighting
+
+
+def draw_rock_face(canvas: Canvas) -> None:
+    for triangle in mesh_triangles(mesh_vertices(canvas.rng)):
+        centroid_x = sum(vertex[0] for vertex in triangle) / 3
+        centroid_y = sum(vertex[1] for vertex in triangle) / 3
+        corners = [(x, y) for x, y, _ in triangle]
+        canvas.polygon(corners, rock_color(centroid_x, centroid_y), facet_brightness(triangle))
+
+
+# ------------------------------------------------------------------------------- the cave
+
+
+def cave_outline(scale: float, roughness: list[float]) -> list[Point]:
+    """The rough arch of the entrance, from its right foot over the top to its left foot,
+    scaled by `scale` around the vanishing point deep inside."""
+    vanishing_x, vanishing_y = CAVE_VANISHING_POINT
+    arch = []
+    for step in range(ARCH_SEGMENTS + 1):
+        angle = math.pi * step / ARCH_SEGMENTS
+        x = CAVE_CENTER_X + CAVE_HALF_WIDTH * roughness[step] * math.cos(angle)
+        y = CAVE_FLOOR_Y - CAVE_HEIGHT * roughness[step] * math.sin(angle)
+        arch.append(
+            (vanishing_x + (x - vanishing_x) * scale, vanishing_y + (y - vanishing_y) * scale)
         )
+
+    return arch
+
+
+def outward_direction(first: Point, second: Point) -> Point:
+    """Which way the edge between two outline points faces, away from the cave's inside."""
+    middle_x = (first[0] + second[0]) / 2
+    middle_y = (first[1] + second[1]) / 2
+    return middle_x - CAVE_VANISHING_POINT[0], middle_y - CAVE_VANISHING_POINT[1]
+
+
+def draw_ring(
+    canvas: Canvas, outer: list[Point], inner: list[Point], color: Color, faces_inward: bool
+) -> None:
+    """A band of facets between two closed outlines, each lit by the way it faces."""
+    closed_outer = [*outer, outer[0]]
+    closed_inner = [*inner, inner[0]]
+    for corner in range(len(outer)):
+        outward = outward_direction(closed_outer[corner], closed_outer[corner + 1])
+        face_direction = (-outward[0], -outward[1]) if faces_inward else outward
+        brightness = 0.82 + 0.38 * facing_light(face_direction)
+        canvas.polygon(
+            [closed_outer[corner], closed_outer[corner + 1], closed_inner[corner]],
+            color,
+            brightness,
+        )
+        canvas.polygon(
+            [closed_outer[corner + 1], closed_inner[corner + 1], closed_inner[corner]],
+            color,
+            brightness * 0.93,
+        )
+
+
+def point_along(outline: list[Point], fraction: float) -> Point:
+    """The point at a fraction of the outline's corners, between them where it falls there."""
+    position = fraction * (len(outline) - 1)
+    index = min(len(outline) - 2, int(position))
+    (first_x, first_y), (second_x, second_y) = outline[index], outline[index + 1]
+    within = position - index
+
+    return first_x + (second_x - first_x) * within, first_y + (second_y - first_y) * within
+
+
+def draw_stalactite(
+    canvas: Canvas, mouth: list[Point], position: float, half_span: float, length: float
+) -> None:
+    """A two-faced spike hanging from the arch's edge: lit on its left, in shadow on its right."""
+    base_right = point_along(mouth, position - half_span)
+    base_left = point_along(mouth, position + half_span)
+    ridge = point_along(mouth, position + half_span * 0.15)
+    tip = ((base_left[0] + base_right[0]) / 2, max(base_left[1], base_right[1]) + length)
+    canvas.polygon([base_left, ridge, tip], STALACTITE, 1.15)
+    canvas.polygon([ridge, base_right, tip], STALACTITE, 0.68)
+
+
+def draw_boulder(canvas: Canvas, center_x: float, center_y: float, radius: float) -> None:
+    """A low-poly rock: a fan of facets around an off-centre peak, lit from the top left."""
+    corner_count = 7
+    corners = []
+    for corner in range(corner_count):
+        angle = 2 * math.pi * corner / corner_count + canvas.rng.uniform(-0.25, 0.25)
+        corner_radius = radius * canvas.rng.uniform(0.82, 1.12)
+        y = center_y + math.sin(angle) * corner_radius * 0.7
+        corners.append(
+            (center_x + math.cos(angle) * corner_radius, min(y, center_y + radius * 0.35))
+        )
+
+    peak = (center_x - radius * 0.18, center_y - radius * 0.3)
+    for first, second in itertools.pairwise([*corners, corners[0]]):
+        middle = ((first[0] + second[0]) / 2, (first[1] + second[1]) / 2)
+        direction = (middle[0] - peak[0], middle[1] - peak[1])
+        canvas.polygon([peak, first, second], BOULDER, 0.86 + 0.4 * facing_light(direction))
+
+
+def draw_cave(canvas: Canvas) -> None:
+    roughness = [
+        canvas.rng.uniform(1 - ARCH_ROUGHNESS, 1 + ARCH_ROUGHNESS) for _ in range(ARCH_SEGMENTS + 1)
+    ]
+    lip = cave_outline(LIP_SCALE, roughness)
+    rings = [cave_outline(scale, roughness) for scale in TUNNEL_RING_SCALES]
+
+    draw_ring(canvas, lip, rings[0], LIP, faces_inward=False)
+    for ring_index, (outer, inner) in enumerate(itertools.pairwise(rings)):
+        depth = ring_index / (len(rings) - 2)
+        draw_ring(canvas, outer, inner, mix(CAVE_WALL, CAVE_DEPTH, depth), faces_inward=True)
+
+    innermost = rings[-1]
+    for first, second in itertools.pairwise([*innermost, innermost[0]]):
+        canvas.polygon(
+            [CAVE_VANISHING_POINT, first, second], CAVE_GLOW, canvas.rng.uniform(0.55, 0.95)
+        )
+
+    for position, width, length in STALACTITES:
+        draw_stalactite(canvas, rings[0], position, width, length)
+
+    for center_x, center_y, radius in BOULDERS:
+        draw_boulder(canvas, center_x, center_y, radius)
 
 
 def render_icon() -> Image.Image:
-    rng = random.Random(SEED)
-    image = Image.new("RGB", (RENDER_SIZE, RENDER_SIZE))
-    draw = ImageDraw.Draw(image)
+    canvas = Canvas(random.Random(SEED))
+    draw_rock_face(canvas)
+    draw_cave(canvas)
 
-    for triangle in triangles(mesh_vertices(rng)):
-        centroid_x = sum(vertex[0] for vertex in triangle) / 3
-        centroid_y = sum(vertex[1] for vertex in triangle) / 3
-        shade = facet_brightness(triangle)
-        red, green, blue = (
-            min(255, int(channel * shade)) for channel in scene_color(centroid_x, centroid_y)
-        )
-        corners = [(x * RENDER_SIZE, y * RENDER_SIZE) for x, y, _ in triangle]
-        draw.polygon(corners, fill=(red, green, blue))
+    return canvas.image.resize((FINAL_SIZE, FINAL_SIZE), Image.Resampling.LANCZOS)
 
-    draw_cave(draw, rng)
-    draw_stars(draw, rng)
 
-    return image.resize((FINAL_SIZE, FINAL_SIZE), Image.Resampling.LANCZOS)
+# --------------------------------------------------------------------------------- export
 
 
 def export(icon: Image.Image) -> None:
