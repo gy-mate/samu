@@ -1,0 +1,98 @@
+"""Settings, duo profiles and finished games, kept in one JSON file."""
+
+import json
+import uuid
+from dataclasses import asdict, dataclass, field
+from datetime import datetime
+from pathlib import Path
+
+from samu.records import PlayedGame
+
+DEFAULT_MINUTES = 5
+
+
+@dataclass
+class Settings:
+    language: str
+    minutes: int = DEFAULT_MINUTES
+    pause_on_handover: bool = True
+    last_profile_id: str | None = None
+
+
+@dataclass
+class Profile:
+    id: str
+    player_a: str
+    player_b: str
+
+    @property
+    def duo_name(self) -> str:
+        return f"{self.player_a} & {self.player_b}"
+
+
+@dataclass
+class SavedData:
+    settings: Settings
+    profiles: list[Profile] = field(default_factory=list)
+    games: list[PlayedGame] = field(default_factory=list)
+
+
+class Storage:
+    def __init__(self, path: Path, default_language: str):
+        self._path = path
+        self.data = self._load(default_language)
+
+    def _load(self, default_language: str) -> SavedData:
+        if not self._path.exists():
+            return SavedData(settings=Settings(language=default_language))
+
+        raw = json.loads(self._path.read_text(encoding="utf-8"))
+        games = [
+            PlayedGame(
+                profile_id=game["profile_id"],
+                score=game["score"],
+                finished_at=datetime.fromisoformat(game["finished_at"]),
+            )
+            for game in raw.get("games", [])
+        ]
+
+        return SavedData(
+            settings=Settings(**raw["settings"]),
+            profiles=[Profile(**profile) for profile in raw.get("profiles", [])],
+            games=games,
+        )
+
+    def save(self) -> None:
+        raw = {
+            "settings": asdict(self.data.settings),
+            "profiles": [asdict(profile) for profile in self.data.profiles],
+            "games": [
+                {
+                    "profile_id": game.profile_id,
+                    "score": game.score,
+                    "finished_at": game.finished_at.isoformat(),
+                }
+                for game in self.data.games
+            ],
+        }
+        self._path.parent.mkdir(parents=True, exist_ok=True)
+        temporary_path = self._path.with_suffix(".tmp")
+        temporary_path.write_text(json.dumps(raw, ensure_ascii=False, indent=2), encoding="utf-8")
+        temporary_path.replace(self._path)
+
+    def find_profile(self, profile_id: str | None) -> Profile | None:
+        return next((profile for profile in self.data.profiles if profile.id == profile_id), None)
+
+    def add_profile(self, player_a: str, player_b: str) -> Profile:
+        profile = Profile(id=uuid.uuid4().hex, player_a=player_a, player_b=player_b)
+        self.data.profiles.append(profile)
+        self.data.settings.last_profile_id = profile.id
+        self.save()
+
+        return profile
+
+    def add_game(self, profile_id: str, score: int, finished_at: datetime) -> None:
+        self.data.games.append(
+            PlayedGame(profile_id=profile_id, score=score, finished_at=finished_at)
+        )
+        self.save()
