@@ -263,20 +263,6 @@ class Samu(toga.App):
         else:
             duo_section.add(paragraph(self.t("no_duo_yet"), color=MUTED_TEXT))
 
-        self.player_a_input = toga.TextInput(placeholder=self.t("player_a"), flex=1)
-        self.player_b_input = toga.TextInput(placeholder=self.t("player_b"), flex=1)
-        self.new_duo_error = paragraph("", size=13, color="#c0392b")
-        new_duo_section = toga.Box(
-            children=[
-                heading(self.t("new_duo"), size=18),
-                toga.Box(children=[self.player_a_input, self.player_b_input], direction=ROW, gap=8),
-                button(self.t("create_duo"), self.on_create_duo),
-                self.new_duo_error,
-            ],
-            direction=COLUMN,
-            gap=6,
-        )
-
         start_button = big_button(self.t("start"), self.on_start, font_weight=BOLD)
         start_button.enabled = self.profile is not None
 
@@ -289,8 +275,6 @@ class Samu(toga.App):
                 start_button,
                 toga.Divider(),
                 self.records_section(),
-                toga.Divider(),
-                new_duo_section,
                 toga.Divider(),
                 button(self.t("settings"), self.show_settings),
             ],
@@ -338,6 +322,8 @@ class Samu(toga.App):
                 toga.Divider(),
                 self.duos_section(),
                 toga.Divider(),
+                self.new_duo_section(),
+                toga.Divider(),
                 big_button(self.t("back"), self.show_menu),
             ],
             direction=COLUMN,
@@ -350,7 +336,7 @@ class Samu(toga.App):
         section = toga.Box(direction=COLUMN, gap=8)
         section.add(heading(self.t("duos"), size=18))
         if not self.storage.data.profiles:
-            section.add(paragraph(self.t("no_duo_yet"), color=MUTED_TEXT))
+            section.add(paragraph(self.t("no_duos"), color=MUTED_TEXT))
 
         for profile in self.storage.data.profiles:
             duo_label = toga.Label(
@@ -370,6 +356,22 @@ class Samu(toga.App):
             )
 
         return section
+
+    def new_duo_section(self) -> toga.Box:
+        self.player_a_input = toga.TextInput(placeholder=self.t("player_a"), flex=1)
+        self.player_b_input = toga.TextInput(placeholder=self.t("player_b"), flex=1)
+        self.new_duo_error = paragraph("", size=13, color="#c0392b")
+
+        return toga.Box(
+            children=[
+                heading(self.t("new_duo"), size=18),
+                toga.Box(children=[self.player_a_input, self.player_b_input], direction=ROW, gap=8),
+                button(self.t("create_duo"), self.on_create_duo),
+                self.new_duo_error,
+            ],
+            direction=COLUMN,
+            gap=6,
+        )
 
     def edit_duo_handler(self, profile: Profile):
         def on_edit(widget: toga.Widget, **kwargs: object) -> None:
@@ -502,8 +504,8 @@ class Samu(toga.App):
         if names is None:
             return
 
-        self.storage.add_profile(*names)
-        self.show_menu()
+        self.profile = self.storage.add_profile(*names)
+        self.show_settings()
 
     def on_minutes_change(self, widget: toga.NumberInput, **kwargs: object) -> None:
         if widget.value is None:

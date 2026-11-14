@@ -39,8 +39,8 @@ async def let_animations_draw() -> None:
 
 
 def create_duo(app: Samu, player_a: str, player_b: str) -> None:
-    """Create a duo through the main menu's form (skipping the first-launch welcome)."""
-    app.show_menu()
+    """Create a duo through the form on the Settings page (skipping the first-launch welcome)."""
+    app.show_settings()
     app.player_a_input.value = player_a
     app.player_b_input.value = player_b
     app.on_create_duo(app.player_a_input)
@@ -122,6 +122,18 @@ def test_pausing_stops_the_clock_and_hides_the_word_until_resumed(data_directory
 
         app.on_resume(pressed_button())
         assert game.clock.is_running and app.is_game_screen_shown
+
+    run(scenario)
+
+
+def test_new_duos_are_created_on_the_settings_page_not_the_menu(data_directory: Path):
+    async def scenario(app: Samu) -> None:
+        create_duo(app, "Anna", "Béla")
+        assert app.t("new_duo") in texts_on(shown_page(app)), "still on Settings"
+        assert app.profile is not None and app.profile.duo_name == "Anna & Béla"
+
+        app.show_menu()
+        assert app.t("new_duo") not in texts_on(shown_page(app))
 
     run(scenario)
 
