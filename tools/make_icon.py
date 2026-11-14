@@ -13,7 +13,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 ICONS_DIRECTORY = Path(__file__).resolve().parent.parent / "icons"
 PNG_SIZES = [20, 29, 40, 58, 60, 76, 80, 87, 120, 152, 167, 180, 640, 1024, 1280, 1920]
@@ -41,30 +41,43 @@ GROUND_FAR: Color = (50, 54, 72)
 LIP: Color = (92, 104, 136)
 CAVE_WALL: Color = (52, 56, 80)
 CAVE_DEPTH: Color = (16, 17, 26)
-CAVE_GLOW: Color = (122, 80, 48)
 STALACTITE: Color = (88, 98, 128)
 BOULDER: Color = (96, 106, 134)
+LOG: Color = (92, 58, 36)
+FLAME_OUTER: Color = (226, 92, 38)
+FLAME_MIDDLE: Color = (246, 150, 52)
+FLAME_INNER: Color = (255, 214, 102)
+GLOW: tuple[int, int, int] = (255, 150, 70)
 
 CAVE_CENTER_X = 0.5
-CAVE_FLOOR_Y = 0.86
-CAVE_HALF_WIDTH = 0.36
-CAVE_HEIGHT = 0.64
-CAVE_VANISHING_POINT = (0.53, 0.64)
+CAVE_FLOOR_Y = 0.75
+CAVE_HALF_WIDTH = 0.3
+CAVE_HEIGHT = 0.52
+CAVE_VANISHING_POINT = (0.51, 0.55)
 ARCH_SEGMENTS = 13
 ARCH_ROUGHNESS = 0.07
-LIP_SCALE = 1.13
+LIP_SCALE = 1.14
 TUNNEL_RING_SCALES = [1.0, 0.81, 0.64, 0.49, 0.36, 0.2]
 
 # Hanging from the arch: (position along it from 0 = right foot to 1 = left foot,
 # half of the base's span in the same units, length).
 STALACTITES = [
-    (0.33, 0.022, 0.1),
-    (0.45, 0.026, 0.19),
-    (0.55, 0.02, 0.11),
-    (0.66, 0.016, 0.07),
+    (0.33, 0.022, 0.07),
+    (0.45, 0.026, 0.13),
+    (0.55, 0.02, 0.08),
+    (0.66, 0.016, 0.05),
 ]
 # Resting at the entrance: (center x, center y, radius).
-BOULDERS = [(0.15, 0.885, 0.085), (0.86, 0.9, 0.07), (0.31, 0.93, 0.04), (0.7, 0.94, 0.035)]
+BOULDERS = [(0.19, 0.765, 0.065), (0.82, 0.775, 0.055), (0.33, 0.8, 0.032), (0.68, 0.805, 0.028)]
+
+# The bonfire sits on the tunnel floor, a little inside the entrance.
+FIRE_BASE = (0.5, 0.715)
+FIRE_WIDTH = 0.1
+FIRE_HEIGHT = 0.12
+# Soft light around the fire: (radius, opacity) of each low-poly ring, outermost first.
+GLOW_RINGS = [(0.2, 16), (0.14, 22), (0.09, 28), (0.05, 34)]
+GLOW_BLUR = 0.025
+GLOW_CORNERS = 9
 
 
 def mix(first: Color, second: Color, amount: float) -> Color:
@@ -274,15 +287,91 @@ def draw_cave(canvas: Canvas) -> None:
 
     innermost = rings[-1]
     for first, second in itertools.pairwise([*innermost, innermost[0]]):
-        canvas.polygon(
-            [CAVE_VANISHING_POINT, first, second], CAVE_GLOW, canvas.rng.uniform(0.55, 0.95)
-        )
+        canvas.polygon([CAVE_VANISHING_POINT, first, second], CAVE_DEPTH)
 
     for position, width, length in STALACTITES:
         draw_stalactite(canvas, rings[0], position, width, length)
 
     for center_x, center_y, radius in BOULDERS:
         draw_boulder(canvas, center_x, center_y, radius)
+
+    draw_glow(canvas)
+    draw_bonfire(canvas)
+
+
+def draw_glow(canvas: Canvas) -> None:
+    """Warm, see-through low-poly rings around the fire that tint the cave around it."""
+    overlay = Image.new("RGBA", canvas.image.size, (0, 0, 0, 0))
+    overlay_draw = ImageDraw.Draw(overlay)
+    center_x, center_y = FIRE_BASE[0], FIRE_BASE[1] - FIRE_HEIGHT * 0.4
+    for radius, opacity in GLOW_RINGS:
+        corners = []
+        for corner in range(GLOW_CORNERS):
+            angle = 2 * math.pi * corner / GLOW_CORNERS + canvas.rng.uniform(-0.15, 0.15)
+            corner_radius = radius * canvas.rng.uniform(0.9, 1.08)
+            corners.append(
+                (
+                    (center_x + math.cos(angle) * corner_radius) * RENDER_SIZE,
+                    (center_y + math.sin(angle) * corner_radius * 0.8) * RENDER_SIZE,
+                )
+            )
+        overlay_draw.polygon(corners, fill=(*GLOW, opacity))
+
+    overlay = overlay.filter(ImageFilter.GaussianBlur(GLOW_BLUR * RENDER_SIZE))
+    canvas.image = Image.alpha_composite(canvas.image.convert("RGBA"), overlay).convert("RGB")
+    canvas.draw = ImageDraw.Draw(canvas.image)
+
+
+def draw_bonfire(canvas: Canvas) -> None:
+    """Two crossed logs and layered two-faced flames, each face lit on its left."""
+    base_x, base_y = FIRE_BASE
+    half_width = FIRE_WIDTH / 2
+    log_height = FIRE_HEIGHT * 0.12
+
+    for direction in (-1, 1):
+        far_end = (base_x + direction * half_width, base_y - log_height * 1.4)
+        near_end = (base_x - direction * half_width, base_y + log_height * 0.3)
+        thickness = log_height / 2
+        canvas.polygon(
+            [
+                (far_end[0], far_end[1] - thickness),
+                (near_end[0], near_end[1] - thickness),
+                (near_end[0], near_end[1] + thickness),
+                (far_end[0], far_end[1] + thickness),
+            ],
+            LOG,
+            1.0 if direction < 0 else 0.8,
+        )
+
+    flame_base_y = base_y - log_height
+    for color, width_share, height_share in (
+        (FLAME_OUTER, 1.0, 1.0),
+        (FLAME_MIDDLE, 0.7, 0.72),
+        (FLAME_INNER, 0.4, 0.45),
+    ):
+        flame_half_width = half_width * 0.85 * width_share
+        left = (base_x - flame_half_width, flame_base_y)
+        right = (base_x + flame_half_width, flame_base_y)
+        tip = (base_x + flame_half_width * 0.15, flame_base_y - FIRE_HEIGHT * height_share)
+        middle = (base_x - flame_half_width * 0.1, flame_base_y)
+        canvas.polygon([left, middle, tip], color, 1.08)
+        canvas.polygon([middle, right, tip], color, 0.88)
+
+    for side, height_share in ((-1, 0.62), (1, 0.5)):
+        tongue_base = base_x + side * half_width * 0.55
+        tongue_tip = (
+            tongue_base + side * half_width * 0.25,
+            flame_base_y - FIRE_HEIGHT * height_share,
+        )
+        canvas.polygon(
+            [
+                (tongue_base - half_width * 0.2, flame_base_y),
+                (tongue_base + half_width * 0.2, flame_base_y),
+                tongue_tip,
+            ],
+            FLAME_OUTER,
+            0.95,
+        )
 
 
 def render_icon() -> Image.Image:
