@@ -2,8 +2,8 @@
 
 A word-describing game for two players on one phone. The player holding the phone describes a
 word to the other, using **only one-syllable words**. Built with
-[BeeWare](https://beeware.org/) (Briefcase + Toga) for iOS, Android and macOS, in English,
-German and Hungarian.
+[BeeWare](https://beeware.org/) (Briefcase + Toga) for iOS, Android, macOS and Linux, in
+English, German and Hungarian.
 
 ## Rules
 
@@ -117,6 +117,35 @@ defaults in `~/Library/Caches/org.beeware.briefcase` instead.
    [Android code signing](https://briefcase.beeware.org/en/stable/how-to/code-signing/android/)
    and [publishing](https://briefcase.beeware.org/en/stable/how-to/publishing/android/) guides
    describe, starting with `uv run briefcase package android`.
+
+## Linux Flatpak (in Docker)
+
+Briefcase builds Flatpaks only on Linux, so [packaging/linux/Dockerfile](packaging/linux/Dockerfile)
+runs it in a Debian container. Each run also runs the tests and starts the built app headless for
+20 seconds. On an Apple Silicon Mac this works for arm64 only: Docker's x86_64 emulation can't
+create the user namespaces flatpak-builder's sandbox needs.
+
+1. Start Docker, and check that its disk has about 10 GB free: `docker system df`, and
+   `docker run --rm alpine:latest df -h /`.
+2. Build the arm64 bundle:
+   ```sh
+   docker build --platform linux/arm64 -t samu-flatpak-arm64 packaging/linux
+   docker run --rm --privileged --platform linux/arm64 -v "$PWD":/src:ro -v "$PWD/dist":/out \
+     -v samu-flatpak-arm64:/root/.local/share/flatpak -v samu-cache-arm64:/root/.cache \
+     samu-flatpak-arm64
+   ```
+   `--privileged` lets flatpak-builder sandbox the build. The two named volumes keep the GNOME
+   runtime and the downloads for the next build.
+3. On an x86_64 Linux machine, build the amd64 bundle the same way, with `amd64` in place of
+   `arm64` everywhere.
+4. They land in `dist/`: `Samu-<version>-aarch64.flatpak` and `Samu-<version>-x86_64.flatpak`.
+   Install one on a Linux machine with Flathub set up (for the GNOME runtime), then run it:
+   ```sh
+   flatpak install --user Samu-<version>-x86_64.flatpak
+   flatpak run hu.gymate.samu
+   ```
+   On Linux the app ID is `hu.gymate.samu`, as Flatpak IDs can't have a hyphen before their last
+   segment.
 
 ## 📜 License
 

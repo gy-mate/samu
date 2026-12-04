@@ -84,6 +84,19 @@ requires = [
     "std-nslog~=2.0.0",
 ]
 
+[tool.briefcase.app.samu.linux]
+requires = [
+    "toga-gtk~=0.5.0",
+]
+
+[tool.briefcase.app.samu.linux.flatpak]
+# Flatpak app IDs may only have a hyphen in their last segment and Briefcase allows no
+# underscores, so on Linux the app is hu.gymate.samu.
+bundle = "hu.gymate"
+flatpak_runtime = "org.gnome.Platform"
+flatpak_runtime_version = "51"
+flatpak_sdk = "org.gnome.Sdk"
+
 # Mobile deployments
 [tool.briefcase.app.samu.iOS]
 requires = [
