@@ -27,6 +27,27 @@ def make_game(duration_seconds: float = 300) -> GameState:
     return GameState(player_names=("Anna", "Béla"), deck=deck, clock=GameClock(duration_seconds))
 
 
+def test_an_overtime_guess_is_worth_half_a_point_and_stops_the_clock():
+    game = make_game()
+    game.clock.resume()
+    game.draw_word()
+    game.got_it()
+
+    game.start_overtime()
+    assert not game.clock.is_running
+    game.got_it()
+    assert game.score == 1.5
+
+
+def test_skipping_in_overtime_costs_no_points():
+    game = make_game()
+    game.got_it()
+    game.start_overtime()
+    game.skip()
+
+    assert game.score == 1
+
+
 def test_every_game_lasts_six_minutes():
     assert GAME_SECONDS == 6 * 60
 

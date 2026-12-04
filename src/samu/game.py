@@ -17,6 +17,8 @@ NORMAL_DIFFICULTY = 2
 GUESS_COST = 1.0
 SKIP_COST = 0.5
 HINT_COST = 0.5
+# The word on screen when the time runs out may still be guessed, for half a point.
+OVERTIME_GUESS_POINTS = 0.5
 
 
 def words_in_round(round_index: int) -> int:
@@ -85,6 +87,7 @@ class GameState:
     used_in_turn: float = 0.0
     current_word: Word | None = None
     is_hint_shown: bool = False
+    is_overtime: bool = False
     stats: GameStats = field(default_factory=GameStats)
 
     @property
@@ -134,9 +137,14 @@ class GameState:
         self.score = max(0, self.score - HINT_COST)
         self.stats.hints += 1
 
+    def start_overtime(self) -> None:
+        """The time is up, but the word on screen may still be finished for half a point."""
+        self.is_overtime = True
+        self.clock.pause()
+
     def got_it(self, difficulty_change: int = 0) -> None:
         """The guesser found the word; optionally make the next word harder or easier."""
-        self.score += 1
+        self.score += OVERTIME_GUESS_POINTS if self.is_overtime else 1
         self.stats.guessed += 1
         self.difficulty = clamp_difficulty(self.difficulty + difficulty_change)
         self.used_in_turn += GUESS_COST

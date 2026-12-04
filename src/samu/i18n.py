@@ -52,6 +52,16 @@ TEXTS: dict[str, dict[str, str]] = {
     },
     "difficulty": {"en": "Difficulty", "de": "Schwierigkeit", "hu": "Nehézség"},
     "got_it": {"en": "✅  Got it", "de": "✅  Erraten", "hu": "✅  Kitalálta"},
+    "got_it_overtime": {
+        "en": "✅  Got it (+0.5)",
+        "de": "✅  Erraten (+0,5)",
+        "hu": "✅  Kitalálta (+0,5)",
+    },
+    "overtime_note": {
+        "en": "Time's up! You can still finish this last word, for half a point.",
+        "de": "Die Zeit ist um! Dieses letzte Wort dürft ihr noch für einen halben Punkt erraten.",
+        "hu": "Lejárt az idő! Ezt az utolsó szót még kitalálhatjátok fél pontért.",
+    },
     "next_word": {
         "en": "The next word will be:",
         "de": "Das nächste Wort wird:",

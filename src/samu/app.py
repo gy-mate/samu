@@ -47,6 +47,7 @@ LANDSCAPE_BUTTON_COLUMN_TEXT_WIDTH = 290
 WARNING_BACKGROUND = "#fff3cd"
 DARK_TEXT = "#222222"
 MUTED_TEXT = "#666666"
+ALERT_TEXT = "#c0392b"
 
 SCREEN_MARGIN = 16
 # An iPhone screen is about 393 pt wide; minus the margins on both sides and some slack.
@@ -396,7 +397,7 @@ class Samu(toga.App):
     def new_duo_section(self) -> toga.Box:
         self.player_a_input = toga.TextInput(placeholder=self.t("player_a"), flex=1)
         self.player_b_input = toga.TextInput(placeholder=self.t("player_b"), flex=1)
-        self.new_duo_error = paragraph("", size=13, color="#c0392b")
+        self.new_duo_error = paragraph("", size=13, color=ALERT_TEXT)
 
         return toga.Box(
             children=[
@@ -430,7 +431,7 @@ class Samu(toga.App):
     def show_duo_editor(self, profile: Profile) -> None:
         player_a_input = toga.TextInput(value=profile.player_a)
         player_b_input = toga.TextInput(value=profile.player_b)
-        error_label = paragraph("", size=13, color="#c0392b")
+        error_label = paragraph("", size=13, color=ALERT_TEXT)
 
         def on_save(widget: toga.Widget, **kwargs: object) -> None:
             names = self.validated_names(player_a_input, player_b_input, error_label)
@@ -553,7 +554,7 @@ class Samu(toga.App):
         """On first launch: ask for the two players' names, then start a practice round."""
         player_a_input = toga.TextInput(placeholder=self.t("player_a"))
         player_b_input = toga.TextInput(placeholder=self.t("player_b"))
-        error_label = paragraph("", size=13, color="#c0392b")
+        error_label = paragraph("", size=13, color=ALERT_TEXT)
 
         def on_start_tutorial(widget: toga.Widget, **kwargs: object) -> None:
             names = self.validated_names(player_a_input, player_b_input, error_label)
@@ -671,7 +672,7 @@ class Samu(toga.App):
             handover_drawer(game.guesser, game.describer, game.describer_index)
         )
         children: list[toga.Widget] = [
-            heading(self.t(title_key, describer=game.describer), size=28, color="#c0392b"),
+            heading(self.t(title_key, describer=game.describer), size=28, color=ALERT_TEXT),
             animation.canvas,
             paragraph(self.t("hide_screen", guesser=game.guesser), size=17, color=DARK_TEXT),
         ]
@@ -721,12 +722,12 @@ class Samu(toga.App):
 
         clock_label = heading("", size=22)
         score_label = heading("", size=22)
-        quota_label = paragraph("", size=14, color=MUTED_TEXT)
+        quota_label = paragraph("", size=14, color=ALERT_TEXT if game.is_overtime else MUTED_TEXT)
         difficulty_label = heading("", size=15)
         word_label = heading("", size=LARGEST_WORD_FONT_SIZE)
         hints_label = paragraph("", size=17)
         hint_button = small_button(self.t("hint"), self.on_hint)
-        note_label = paragraph("", size=13, color="#c0392b")
+        note_label = paragraph("", size=13, color=ALERT_TEXT)
 
         self.game_screen_widgets = {
             "score": score_label,
@@ -752,10 +753,12 @@ class Samu(toga.App):
                 heading(self.t("tutorial_rule", guesser=game.guesser), size=17),
             ]
         else:
+            # In overtime the clock has stopped at 0:00, so there's nothing left to pause.
+            pause_buttons = [] if game.is_overtime else [button("⏸", self.on_pause, width=44)]
             top_children = [
                 toga.Box(
                     children=[
-                        button("⏸", self.on_pause, width=44),
+                        *pause_buttons,
                         clock_label,
                         toga.Box(flex=1),
                         score_label,
@@ -766,8 +769,9 @@ class Samu(toga.App):
                     align_items=CENTER,
                 ),
                 quota_label,
-                difficulty_label,
             ]
+            if not game.is_overtime:
+                top_children.append(difficulty_label)
 
         self.difficulty_choice_buttons = {
             change: button(
@@ -779,17 +783,24 @@ class Samu(toga.App):
             )
             for change, _ in DIFFICULTY_CHOICES
         }
-        bottom_children: list[toga.Widget] = [
-            big_button(self.t("got_it"), self.on_got_it, font_weight=BOLD),
-            paragraph(self.t("next_word"), size=12, color=MUTED_TEXT),
-            toga.Box(
-                children=list(self.difficulty_choice_buttons.values()),
-                direction=ROW,
-                gap=4,
-            ),
-            small_button(self.t("skip"), self.on_skip),
-            small_button(self.t("penalty"), self.on_penalty),
-        ]
+        if game.is_overtime:
+            # Only the word on screen is left: no next word to choose, no hint, no penalty.
+            bottom_children: list[toga.Widget] = [
+                big_button(self.t("got_it_overtime"), self.on_got_it, font_weight=BOLD),
+                small_button(self.t("skip"), self.on_skip),
+            ]
+        else:
+            bottom_children = [
+                big_button(self.t("got_it"), self.on_got_it, font_weight=BOLD),
+                paragraph(self.t("next_word"), size=12, color=MUTED_TEXT),
+                toga.Box(
+                    children=list(self.difficulty_choice_buttons.values()),
+                    direction=ROW,
+                    gap=4,
+                ),
+                small_button(self.t("skip"), self.on_skip),
+                small_button(self.t("penalty"), self.on_penalty),
+            ]
         self.is_game_layout_landscape = self.is_landscape
         if self.is_tutorial:
             explanation_width = (
@@ -808,7 +819,7 @@ class Samu(toga.App):
             toga.Box(flex=1),
             word_label,
             hints_label,
-            hint_button,
+            *([] if game.is_overtime else [hint_button]),
             note_label,
             toga.Box(flex=1),
         ]
@@ -850,9 +861,12 @@ class Samu(toga.App):
         word = game.current_word
         widgets = self.game_screen_widgets
         widgets["score"].text = f"{self.t('score')}: {self.score_text(game.score)}"
-        widgets["quota"].text = wrap_to_phone_width(
-            self.t("words_left", count=game.words_left_in_turn), size=14, is_bold=False
+        quota_text = (
+            self.t("overtime_note")
+            if game.is_overtime
+            else self.t("words_left", count=game.words_left_in_turn)
         )
+        widgets["quota"].text = wrap_to_phone_width(quota_text, size=14, is_bold=False)
         widgets[
             "difficulty"
         ].text = f"{self.t('difficulty')}  {difficulty_symbols(game.difficulty)}"
@@ -950,7 +964,7 @@ class Samu(toga.App):
         game = self.game
         assert game is not None
 
-        if game.clock.is_over:
+        if game.is_overtime or game.clock.is_over:
             self.finish_game()
             return
 
@@ -1100,7 +1114,19 @@ class Samu(toga.App):
 
             self.refresh_clock_label()
             if self.game.clock.is_running and self.game.clock.is_over:
-                self.finish_game()
+                self.on_time_up()
+
+    def on_time_up(self) -> None:
+        """A word on screen may still be finished for half a point; otherwise the game ends."""
+        game = self.game
+        assert game is not None
+
+        if self.is_game_screen_shown and game.current_word is not None:
+            game.start_overtime()
+            haptics.warning()
+            self.show_game()
+        else:
+            self.finish_game()
 
 
 def main():

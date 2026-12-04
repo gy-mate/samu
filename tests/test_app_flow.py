@@ -11,7 +11,13 @@ os.environ["TOGA_BACKEND"] = "toga_dummy"
 import toga
 import toga_dummy.paths
 
-from samu.app import PHONE_TEXT_WIDTH, Samu, text_width, wrap_to_phone_width
+from samu.app import (
+    CLOCK_REFRESH_SECONDS,
+    PHONE_TEXT_WIDTH,
+    Samu,
+    text_width,
+    wrap_to_phone_width,
+)
 from samu.game import GameClock
 from samu.records import RecordScope
 
@@ -407,19 +413,89 @@ def test_clock_keeps_running_at_handover_when_switched_off(data_directory: Path)
     run(scenario)
 
 
-def test_the_game_ends_when_time_is_up(data_directory: Path):
+class ManualTime:
+    """A time source that only moves when a test moves it, so slow machines can't race it."""
+
+    def __init__(self) -> None:
+        self.now = 0.0
+
+    def __call__(self) -> float:
+        return self.now
+
+
+async def run_out_of_time(time_source: ManualTime) -> None:
+    time_source.now += 3600
+    await asyncio.sleep(CLOCK_REFRESH_SECONDS * 3)
+
+
+async def play_until_time_is_up(app: Samu) -> None:
+    """Start a game, in portrait, whose clock runs out while the second word is on screen."""
+    app.window.size = (393, 852)
+    create_duo(app, "Anna", "Béla")
+    app.on_start()
+    game = app.game
+    assert game is not None
+
+    time_source = ManualTime()
+    game.clock = GameClock(60, now=time_source)
+    app.on_ready(pressed_button())
+    app.on_got_it(pressed_button())
+    await run_out_of_time(time_source)
+
+
+def test_the_word_on_screen_can_be_finished_for_half_a_point_after_time_is_up(
+    data_directory: Path,
+):
+    async def scenario(app: Samu) -> None:
+        await play_until_time_is_up(app)
+        game = app.game
+        assert game is not None and game.is_overtime and app.is_game_screen_shown
+
+        texts = texts_on(shown_page(app))
+        assert app.t("got_it_overtime") in texts and app.t("skip") in texts
+        for hidden_button in ("got_it", "hint", "penalty", "next_same"):
+            assert not any(text.endswith(app.t(hidden_button)) for text in texts), hidden_button
+        assert "⏸" not in texts
+
+        app.on_got_it(pressed_button())
+        assert app.game is None
+        assert [saved.score for saved in app.storage.data.games] == [1.5]
+
+    run(scenario)
+
+
+def test_skipping_the_overtime_word_ends_the_game_without_losing_points(
+    data_directory: Path,
+):
+    async def scenario(app: Samu) -> None:
+        await play_until_time_is_up(app)
+        assert app.game is not None and app.game.is_overtime
+
+        app.on_skip(pressed_button())
+        assert app.game is None
+        assert [saved.score for saved in app.storage.data.games] == [1]
+
+    run(scenario)
+
+
+def test_the_game_ends_at_once_when_time_runs_out_during_a_handover(data_directory: Path):
     async def scenario(app: Samu) -> None:
         create_duo(app, "Anna", "Béla")
+        app.storage.data.settings.pause_on_handover = False
         app.on_start()
         game = app.game
         assert game is not None
 
-        game.clock = GameClock(0.05)
+        time_source = ManualTime()
+        game.clock = GameClock(60, now=time_source)
         app.on_ready(pressed_button())
-        await asyncio.sleep(0.5)
+        app.on_got_it(pressed_button())
+        app.on_got_it(pressed_button())
+        assert not app.is_game_screen_shown, "it's the handover to Béla"
+        await run_out_of_time(time_source)
 
         assert app.game is None
-        assert len(app.storage.data.games) == 1
+        assert [saved.score for saved in app.storage.data.games] == [2]
 
     run(scenario)
 

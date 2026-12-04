@@ -21,9 +21,12 @@ Hungarian.
   uses half a word of the turn. The player who starts alternates from game to game.
 - One game clock: every game lasts 6 minutes, so all scores compare. By default it stops while the
   phone is passed over. ⏸ pauses the game and hides the word; leaving the app pauses it too.
+- When the time is up, the word on screen can still be finished: guessing it gives **+0.5**,
+  skipping it costs nothing, and either ends the game.
 - Each duo has its own profile; duos are created, renamed and deleted (with all their results)
-  on the Settings page. The game-over page celebrates when the score beat the duo's or all duos' best
-  ever, or best of the day (a day runs from 05:00 to 05:00 local time).
+  on the Settings page. The game-over page celebrates when the score beat the duo's or all duos'
+  best ever, or best of the day (a day runs from 05:00 to 05:00 local time). It names only the
+  rarest of the records broken.
 - A duo's latest result can be deleted, on the game-over page or later from the main menu with
   the duo selected, so it no longer counts for the high scores.
 
