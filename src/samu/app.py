@@ -1057,9 +1057,10 @@ class Samu(toga.App):
             haptics.success()
             animation = CanvasAnimation(confetti_drawer(), height=200)
             children.append(animation.canvas)
-            children.extend(
-                heading(f"🏆 {self.t(f'record_{scope.value}')}", size=18, color="#1e8449")
-                for scope in finished.beaten_scopes
+            # Only the rarest record broken is shown; beaten_scopes runs from rarest to commonest.
+            rarest_scope = finished.beaten_scopes[0]
+            children.append(
+                heading(self.t(f"record_{rarest_scope.value}"), size=18, color="#1e8449")
             )
         else:
             children.append(paragraph(self.t("no_record"), color=MUTED_TEXT))

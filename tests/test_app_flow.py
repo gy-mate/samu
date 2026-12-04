@@ -281,6 +281,12 @@ def test_a_whole_game_with_handovers_records_and_saving(data_directory: Path):
         assert app.finished_game is not None
         assert app.finished_game.beaten_scopes == list(RecordScope)
         assert app.animation is not None, "the records are celebrated at the end"
+        game_over_texts = texts_on(shown_page(app))
+        shown_records = [
+            scope for scope in RecordScope if app.t(f"record_{scope.value}") in game_over_texts
+        ]
+        assert shown_records == [RecordScope.ALL_DUOS_EVER], "only the rarest record is shown"
+        assert not any("🏆" in text for text in game_over_texts)
         await let_animations_draw()
 
     run(scenario)
