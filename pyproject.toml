@@ -32,6 +32,8 @@ ignore = ["RUF001", "RUF002", "RUF003"]
 
 [tool.ty.environment]
 root = ["src", "tools"]
+# Samu runs on macOS, iOS, Android, Linux and Windows, so check the code for every platform.
+python-platform = "all"
 
 [tool.pytest.ini_options]
 pythonpath = ["src", "tools"]
@@ -89,3 +91,12 @@ requires = [
 [tool.briefcase.app.samu.iOS.info]
 # Lets animations run above 60 fps on ProMotion iPhones.
 CADisableMinimumFrameDurationOnPhone = true
+
+[tool.briefcase.app.samu.android]
+requires = [
+    "toga-android~=0.5.0",
+]
+base_theme = "Theme.MaterialComponents.Light.DarkActionBar"
+build_gradle_dependencies = [
+    "com.google.android.material:material:1.13.0",
+]

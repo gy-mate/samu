@@ -2,8 +2,8 @@
 
 A word-describing game for two players on one phone. The player holding the phone describes a
 word to the other, using **only one-syllable words**. Built with
-[BeeWare](https://beeware.org/) (Briefcase + Toga) for iOS and macOS, in English, German and
-Hungarian.
+[BeeWare](https://beeware.org/) (Briefcase + Toga) for iOS, Android and macOS, in English,
+German and Hungarian.
 
 ## Rules
 
@@ -85,6 +85,38 @@ xcrun devicectl device install app --device <device-udid> \
 `xcrun devicectl list devices` shows the device's UDID. Your Apple ID must be signed in under
 Xcode › Settings › Accounts. With a free developer account, trust the developer under
 Settings › General › VPN & Device Management on the phone; the install then works for 7 days.
+
+## Android (emulator)
+
+Briefcase downloads its own JDK, the Android SDK and an emulator, several GB in all. These steps
+keep them on an external drive (here `/Volumes/Elements_2TB`); drop steps 1–2 to use Briefcase's
+defaults in `~/Library/Caches/org.beeware.briefcase` instead.
+
+1. Create the folders on the drive, and link the emulator's folder there (Briefcase always looks
+   for emulators in `~/.android/avd`):
+   ```sh
+   mkdir -p /Volumes/Elements_2TB/briefcase_JDK-SDK-emulator /Volumes/Elements_2TB/gradle \
+     /Volumes/Elements_2TB/android-avd ~/.android
+   ln -s /Volumes/Elements_2TB/android-avd ~/.android/avd
+   ```
+2. In every shell you build Android in, point Briefcase and Gradle at the drive:
+   ```sh
+   export BRIEFCASE_HOME=/Volumes/Elements_2TB/briefcase_JDK-SDK-emulator
+   export GRADLE_USER_HOME=/Volumes/Elements_2TB/gradle
+   ```
+3. Create the Gradle project. The first time, this installs the SDK and asks you to accept
+   Google's Android SDK licenses:
+   ```sh
+   uv run briefcase create android
+   ```
+4. Build the app and start it in an emulator named `beePhone`, created on the first run:
+   ```sh
+   uv run briefcase run android -u -d '{"avd":"beePhone"}'
+   ```
+5. To publish it, sign it as Briefcase's
+   [Android code signing](https://briefcase.beeware.org/en/stable/how-to/code-signing/android/)
+   and [publishing](https://briefcase.beeware.org/en/stable/how-to/publishing/android/) guides
+   describe, starting with `uv run briefcase package android`.
 
 ## 📜 License
 

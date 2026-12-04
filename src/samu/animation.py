@@ -4,6 +4,7 @@ import asyncio
 import functools
 import math
 import random
+import sys
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
@@ -12,7 +13,10 @@ import toga
 from toga.constants import Baseline
 from toga.fonts import SYSTEM
 
+from samu import android
+
 FALLBACK_FRAMES_PER_SECOND = 60
+LOWEST_PLAUSIBLE_FRAMES_PER_SECOND = 24
 
 PHONE_FLIGHT_SECONDS = 1.4
 PHONE_REST_SECONDS = 0.35
@@ -29,17 +33,49 @@ FrameDrawer = Callable[[toga.Canvas, float, float, float], None]
 def screen_frames_per_second() -> int:
     """The highest refresh rate of the screen, e.g. 120 on a ProMotion iPhone."""
     try:
+        frames_per_second = _platform_frames_per_second()
+    except Exception:
+        frames_per_second = None
+
+    # Some platforms report 0 or 1 when they don't know (Windows' "hardware default").
+    if frames_per_second is None or frames_per_second < LOWEST_PLAUSIBLE_FRAMES_PER_SECOND:
+        return FALLBACK_FRAMES_PER_SECOND
+
+    return round(frames_per_second)
+
+
+def _platform_frames_per_second() -> float | None:
+    platform = toga.platform.current_platform
+    if platform in ("iOS", "macOS"):
         from rubicon.objc import ObjCClass
 
-        if toga.platform.current_platform == "iOS":
-            return int(ObjCClass("UIScreen").mainScreen.maximumFramesPerSecond)
+        screen_class = "UIScreen" if platform == "iOS" else "NSScreen"
+        return ObjCClass(screen_class).mainScreen.maximumFramesPerSecond
 
-        if toga.platform.current_platform == "macOS":
-            return int(ObjCClass("NSScreen").mainScreen.maximumFramesPerSecond)
-    except Exception:
-        pass
+    if platform == "android":
+        display = android.current_activity().getWindowManager().getDefaultDisplay()
+        return max(mode.getRefreshRate() for mode in display.getSupportedModes())
 
-    return FALLBACK_FRAMES_PER_SECOND
+    if platform == "linux":
+        from gi.repository import Gdk  # ty: ignore[import-not-found]
+
+        display = Gdk.Display.get_default()
+        monitor = display.get_primary_monitor() or display.get_monitor(0)
+        return monitor.get_refresh_rate() / 1000  # GTK reports millihertz.
+
+    if sys.platform == "win32":
+        import ctypes
+
+        vertical_refresh_rate_index = 116  # VREFRESH for GetDeviceCaps.
+        screen_device_context = ctypes.windll.user32.GetDC(None)
+        try:
+            return ctypes.windll.gdi32.GetDeviceCaps(
+                screen_device_context, vertical_refresh_rate_index
+            )
+        finally:
+            ctypes.windll.user32.ReleaseDC(None, screen_device_context)
+
+    return None
 
 
 class CanvasAnimation:

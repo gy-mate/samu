@@ -1,6 +1,12 @@
 """UI texts in English, German and Hungarian, and detection of the phone's language."""
 
 import locale
+import os
+import sys
+
+import toga
+
+from samu import android
 
 LANGUAGE_NAMES = {
     "en": "English",
@@ -284,17 +290,58 @@ def text(key: str, language: str, **values: object) -> str:
 
 
 def _preferred_language_codes() -> list[str]:
+    """The user's languages in order of preference, as codes like "hu-HU" or "de_DE"."""
     try:
-        from rubicon.objc import ObjCClass
+        platform = toga.platform.current_platform
+        if platform in ("iOS", "macOS"):
+            return _apple_language_codes()
 
-        preferred_languages = ObjCClass("NSLocale").preferredLanguages
-        return [
-            str(preferred_languages.objectAtIndex(index))
-            for index in range(len(preferred_languages))
-        ]
+        if platform == "android":
+            return _android_language_codes()
+
+        if sys.platform == "win32":
+            return _windows_language_codes()
     except Exception:
-        system_locale = locale.getlocale()[0] or ""
-        return [system_locale]
+        pass
+
+    return _posix_language_codes()
+
+
+def _apple_language_codes() -> list[str]:
+    from rubicon.objc import ObjCClass
+
+    preferred_languages = ObjCClass("NSLocale").preferredLanguages
+    return [
+        str(preferred_languages.objectAtIndex(index)) for index in range(len(preferred_languages))
+    ]
+
+
+def _android_language_codes() -> list[str]:
+    preferred_languages = android.java_class("android.os.LocaleList").getDefault()
+    return [
+        preferred_languages.get(index).toLanguageTag()
+        for index in range(preferred_languages.size())
+    ]
+
+
+def _windows_language_codes() -> list[str]:
+    import ctypes
+
+    return [windows_language_code(ctypes.windll.kernel32.GetUserDefaultUILanguage())]
+
+
+def windows_language_code(language_id: int) -> str:
+    """The code of a Windows language ID, e.g. "hu_HU" for 0x040E; "" if it's unknown."""
+    return locale.windows_locale.get(language_id, "")
+
+
+def _posix_language_codes() -> list[str]:
+    """Linux's (and the fallback's) languages: $LANGUAGE's list, then the locale settings."""
+    codes = os.environ.get("LANGUAGE", "").split(":")
+    codes.extend(os.environ.get(name, "") for name in ("LC_ALL", "LC_MESSAGES", "LANG"))
+    codes.append(locale.getlocale()[0] or "")
+
+    return [code for code in codes if code]
 
 
 def detect_language() -> str:
