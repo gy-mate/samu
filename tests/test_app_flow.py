@@ -8,6 +8,9 @@ import pytest
 
 os.environ["TOGA_BACKEND"] = "toga_dummy"
 
+# toga-dummy needs Pillow, which has no build for Android yet.
+pytest.importorskip("PIL", reason="toga-dummy needs Pillow, which this platform lacks")
+
 import toga
 import toga_dummy.paths
 

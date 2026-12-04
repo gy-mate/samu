@@ -6,7 +6,7 @@ iPhone's proportions.
 
 from typing import Any
 
-import toga
+from samu import android
 
 ANDROID_SCALE = 0.75
 # Without a font size a widget gets the platform's default: 17 pt on iOS, but a small 14 sp on
@@ -15,7 +15,7 @@ IOS_DEFAULT_SIZE = 17
 
 
 def is_android() -> bool:
-    return toga.platform.current_platform == "android"
+    return android.is_android_backend()
 
 
 def toga_size(points: float) -> int:

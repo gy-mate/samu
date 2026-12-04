@@ -6,7 +6,7 @@ It does nothing on the other platforms.
 import functools
 from typing import Any
 
-import toga
+import toga.platform
 
 from samu import android
 
@@ -31,7 +31,7 @@ def _is_ios() -> bool:
 
 
 def _is_android() -> bool:
-    return toga.platform.current_platform == "android"
+    return android.is_android_backend()
 
 
 @functools.cache

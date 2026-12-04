@@ -64,6 +64,8 @@ sources = [
 ]
 test_sources = [
     "tests",
+    # The word tests check hints with the same syllable counter that builds the word lists.
+    "tools/syllables.py",
 ]
 
 requires = [

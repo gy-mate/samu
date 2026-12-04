@@ -3,6 +3,12 @@
 from typing import Any
 
 import toga
+import toga.platform
+
+
+def is_android_backend() -> bool:
+    """Whether Samu runs with Toga's Android backend, not e.g. the tests' dummy one on Android."""
+    return toga.platform.backend == "toga_android"
 
 
 def current_activity() -> Any:

@@ -10,6 +10,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 
 import toga
+import toga.platform
 from toga.constants import Baseline
 from toga.fonts import SYSTEM
 
@@ -53,11 +54,11 @@ def _platform_frames_per_second() -> float | None:
         screen_class = "UIScreen" if platform == "iOS" else "NSScreen"
         return ObjCClass(screen_class).mainScreen.maximumFramesPerSecond
 
-    if platform == "android":
+    if android.is_android_backend():
         display = android.current_activity().getWindowManager().getDefaultDisplay()
         return max(mode.getRefreshRate() for mode in display.getSupportedModes())
 
-    if platform == "linux":
+    if toga.platform.backend == "toga_gtk":
         from gi.repository import Gdk  # ty: ignore[import-not-found]
 
         display = Gdk.Display.get_default()

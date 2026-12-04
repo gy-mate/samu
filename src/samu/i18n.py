@@ -4,7 +4,7 @@ import locale
 import os
 import sys
 
-import toga
+import toga.platform
 
 from samu import android
 
