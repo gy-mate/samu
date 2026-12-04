@@ -2,7 +2,11 @@
 
 Usage: uv run python tools/make_icon.py
 
-Writes icons/samu-<size>.png for iOS (and its splash screen) and icons/samu.icns for macOS.
+Writes into icons/:
+- samu-<size>.png for iOS (and its splash screen) and Linux;
+- samu-round-<size>.png, samu-square-<size>.png (also the splash screen) and
+  samu-adaptive-<size>.png for Android;
+- samu.icns for macOS and samu.ico for Windows.
 """
 
 import itertools
@@ -16,8 +20,18 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
 
 ICONS_DIRECTORY = Path(__file__).resolve().parent.parent / "icons"
-PNG_SIZES = [20, 29, 40, 58, 60, 76, 80, 87, 120, 152, 167, 180, 640, 1024, 1280, 1920]
+IOS_SIZES = [20, 29, 40, 58, 60, 76, 80, 87, 120, 152, 167, 180, 640, 1024, 1280, 1920]
+LINUX_SIZES = [16, 32, 64, 128, 256, 512]
 ICNS_SIZES = [16, 32, 128, 256, 512]
+ICO_SIZES = [16, 24, 32, 48, 64, 128, 256]
+ANDROID_LAUNCHER_SIZES = [48, 72, 96, 144, 192]
+ANDROID_SPLASH_SIZES = [320, 480, 640, 960, 1280]
+ANDROID_ADAPTIVE_SIZES = [108, 162, 216, 324, 432]
+
+# Android masks an adaptive icon's 108 dp layer down to its middle 72 dp. The icon fills this
+# share of the layer, over a blurred copy of itself, so little of the cave is cut off.
+ADAPTIVE_ICON_SHARE = 0.8
+ADAPTIVE_BACKDROP_BLUR = 0.04
 
 RENDER_SIZE = 2048
 FINAL_SIZE = 1024
@@ -385,12 +399,47 @@ def render_icon() -> Image.Image:
 # --------------------------------------------------------------------------------- export
 
 
+def resized(icon: Image.Image, size: int) -> Image.Image:
+    return icon.resize((size, size), Image.Resampling.LANCZOS)
+
+
+def round_icon(icon: Image.Image) -> Image.Image:
+    """The icon cut to a circle, for Android's round launcher icons."""
+    mask = Image.new("L", icon.size, 0)
+    ImageDraw.Draw(mask).ellipse((0, 0, icon.width - 1, icon.height - 1), fill=255)
+    rounded = icon.convert("RGBA")
+    rounded.putalpha(mask)
+
+    return rounded
+
+
+def adaptive_icon(icon: Image.Image) -> Image.Image:
+    """Android's adaptive-icon layer: the icon, a bit smaller, over a blurred copy of itself."""
+    layer = icon.filter(ImageFilter.GaussianBlur(icon.width * ADAPTIVE_BACKDROP_BLUR))
+    inner_size = round(icon.width * ADAPTIVE_ICON_SHARE)
+    offset = (icon.width - inner_size) // 2
+    layer.paste(resized(icon, inner_size), (offset, offset))
+
+    return layer
+
+
 def export(icon: Image.Image) -> None:
     ICONS_DIRECTORY.mkdir(exist_ok=True)
-    for size in PNG_SIZES:
-        icon.resize((size, size), Image.Resampling.LANCZOS).save(
-            ICONS_DIRECTORY / f"samu-{size}.png"
-        )
+    for size in sorted(set(IOS_SIZES + LINUX_SIZES)):
+        resized(icon, size).save(ICONS_DIRECTORY / f"samu-{size}.png")
+
+    round_launcher_icon = round_icon(icon)
+    for size in ANDROID_LAUNCHER_SIZES:
+        resized(round_launcher_icon, size).save(ICONS_DIRECTORY / f"samu-round-{size}.png")
+
+    for size in ANDROID_LAUNCHER_SIZES + ANDROID_SPLASH_SIZES:
+        resized(icon, size).save(ICONS_DIRECTORY / f"samu-square-{size}.png")
+
+    adaptive_layer = adaptive_icon(icon)
+    for size in ANDROID_ADAPTIVE_SIZES:
+        resized(adaptive_layer, size).save(ICONS_DIRECTORY / f"samu-adaptive-{size}.png")
+
+    icon.save(ICONS_DIRECTORY / "samu.ico", sizes=[(size, size) for size in ICO_SIZES])
 
     with tempfile.TemporaryDirectory() as temporary_directory:
         iconset = Path(temporary_directory) / "samu.iconset"
