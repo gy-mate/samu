@@ -118,12 +118,26 @@ defaults in `~/Library/Caches/org.beeware.briefcase` instead.
    and [publishing](https://briefcase.beeware.org/en/stable/how-to/publishing/android/) guides
    describe, starting with `uv run briefcase package android`.
 
+## Builds on GitHub Actions
+
+[.github/workflows/ci.yml](.github/workflows/ci.yml) runs on every pull request and every push
+to `main` (or by hand under Actions › CI › Run workflow). It checks formatting, lint and types and
+runs the tests, then for each of macOS, iOS, Android, Windows and Linux (Flatpak on x86_64 and
+aarch64) builds the app, runs the test suite inside it and packages it. The packages are the
+run's artifacts: `Samu-macOS` (.dmg), `Samu-Android` (unsigned .aab), `Samu-Windows` (.msi) and
+`Samu-Flatpak-x86_64` / `Samu-Flatpak-aarch64` (.flatpak). None of them is signed; iOS has no
+artifact, as iPhone builds go through Xcode (see above).
+
+On Android, the UI-flow tests are skipped: they use Toga's dummy backend, which needs Pillow, and
+Pillow has no Android build yet.
+
 ## Linux Flatpak (in Docker)
 
 Briefcase builds Flatpaks only on Linux, so [packaging/linux/Dockerfile](packaging/linux/Dockerfile)
 runs it in a Debian container. Each run also runs the tests and starts the built app headless for
 20 seconds. On an Apple Silicon Mac this works for arm64 only: Docker's x86_64 emulation can't
-create the user namespaces flatpak-builder's sandbox needs.
+create the user namespaces flatpak-builder's sandbox needs, so get the x86_64 bundle from the
+GitHub Actions run instead.
 
 1. Start Docker, and check that its disk has about 10 GB free: `docker system df`, and
    `docker run --rm alpine:latest df -h /`.
@@ -149,7 +163,7 @@ create the user namespaces flatpak-builder's sandbox needs.
 
 ## Windows
 
-To build it on a Windows 10 or 11 PC:
+GitHub Actions builds the .msi (see above). To build it on a Windows 10 or 11 PC yourself:
 
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and Git, then clone
    this repository and open PowerShell in it.

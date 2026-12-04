@@ -1,0 +1,162 @@
+# Lints and tests Samu, then builds, tests and packages it for every platform, following
+# https://briefcase.beeware.org/en/stable/how-to/building/ci/ with uv instead of pip.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+# Cancel a pull request's running CI when it gets new commits.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  FORCE_COLOR: "1"
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  checks:
+    name: Lint, type-check and unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up uv and Python
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Check formatting, lint and types
+        run: |
+          uv run ruff format --check
+          uv run ruff check
+          uv run ty check
+
+      - name: Run the tests
+        run: uv run pytest
+
+  package:
+    name: Test and package (${{ matrix.target }})
+    runs-on: ${{ matrix.runs-on }}
+    strategy:
+      fail-fast: false
+      matrix:
+        target: ["macOS", "iOS", "Android", "Windows", "Flatpak-x86_64", "Flatpak-aarch64"]
+        include:
+          - target: "macOS"
+            platform: "macOS"
+            output-format: "app"
+            runs-on: "macos-latest"
+
+          - target: "iOS"
+            platform: "iOS"
+            output-format: "Xcode"
+            runs-on: "macos-latest"
+            # Test on whichever iPhone simulator the runner's Xcode has.
+            pre-command: |
+              simulator=$(xcrun simctl list devices available --json \
+                | jq -r '[.devices[][] | select(.name | startswith("iPhone"))][0].udid')
+              echo "SIMULATOR=${simulator}" | tee -a "${GITHUB_ENV}"
+            briefcase-run-args: '--device "${SIMULATOR}"'
+
+          - target: "Android"
+            platform: "Android"
+            output-format: "Gradle"
+            runs-on: "ubuntu-latest"
+            pre-command: |
+              # Let the emulator use KVM.
+              echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' \
+                | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+              sudo udevadm control --reload-rules
+              sudo udevadm trigger --name-match=kvm
+            briefcase-run-args: >-
+              --device '{"avd":"beePhone"}'
+              --shutdown-on-exit
+              --Xemulator=-no-window
+              --Xemulator=-no-snapshot
+              --Xemulator=-no-audio
+              --Xemulator=-no-boot-anim
+
+          - target: "Windows"
+            platform: "Windows"
+            output-format: "app"
+            runs-on: "windows-latest"
+
+          - target: "Flatpak-x86_64"
+            platform: "Linux"
+            output-format: "Flatpak"
+            runs-on: "ubuntu-latest"
+            pre-command: |
+              sudo apt-get update
+              sudo apt-get install --yes flatpak flatpak-builder
+              # Ubuntu's AppArmor blocks the user namespaces flatpak-builder's sandbox needs.
+              sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+            briefcase-run-prefix: "xvfb-run -a"
+
+          - target: "Flatpak-aarch64"
+            platform: "Linux"
+            output-format: "Flatpak"
+            runs-on: "ubuntu-24.04-arm"
+            pre-command: |
+              sudo apt-get update
+              sudo apt-get install --yes flatpak flatpak-builder
+              sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+            briefcase-run-prefix: "xvfb-run -a"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up uv and Python
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Set up the environment
+        run: |
+          # Android builds use the runner's JDK 17.
+          echo "JAVA_HOME=${JAVA_HOME_17_X64:-${JAVA_HOME_17_arm64:-}}" | tee -a "${GITHUB_ENV}"
+          ${{ matrix.pre-command }}
+
+      - name: Build the app with its tests
+        run: >-
+          uv run briefcase build ${{ matrix.platform }} ${{ matrix.output-format }}
+          --test --no-input --log
+
+      - name: Run the tests in the app
+        run: >-
+          ${{ matrix.briefcase-run-prefix }}
+          uv run briefcase run ${{ matrix.platform }} ${{ matrix.output-format }}
+          --test --no-input --log
+          ${{ matrix.briefcase-run-args }}
+
+      - name: Package the app
+        run: >-
+          uv run briefcase package ${{ matrix.platform }} ${{ matrix.output-format }}
+          --update --adhoc-sign --no-input --log
+
+      - name: Upload the package
+        # Briefcase can't package iOS apps; they're published through Xcode.
+        if: matrix.target != 'iOS'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Samu-${{ matrix.target }}
+          path: dist
+          if-no-files-found: error
+
+      - name: Upload Briefcase's logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Logs-${{ matrix.target }}
+          path: logs/*
