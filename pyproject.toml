@@ -97,6 +97,11 @@ flatpak_runtime = "org.gnome.Platform"
 flatpak_runtime_version = "51"
 flatpak_sdk = "org.gnome.Sdk"
 
+[tool.briefcase.app.samu.windows]
+requires = [
+    "toga-winforms~=0.5.0",
+]
+
 # Mobile deployments
 [tool.briefcase.app.samu.iOS]
 requires = [

@@ -2,8 +2,8 @@
 
 A word-describing game for two players on one phone. The player holding the phone describes a
 word to the other, using **only one-syllable words**. Built with
-[BeeWare](https://beeware.org/) (Briefcase + Toga) for iOS, Android, macOS and Linux, in
-English, German and Hungarian.
+[BeeWare](https://beeware.org/) (Briefcase + Toga) for iOS, Android, macOS, Linux and Windows,
+in English, German and Hungarian.
 
 ## Rules
 
@@ -146,6 +146,32 @@ create the user namespaces flatpak-builder's sandbox needs.
    ```
    On Linux the app ID is `hu.gymate.samu`, as Flatpak IDs can't have a hyphen before their last
    segment.
+
+## Windows
+
+To build it on a Windows 10 or 11 PC:
+
+1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and Git, then clone
+   this repository and open PowerShell in it.
+2. Install Python and the dependencies:
+   ```powershell
+   uv python install 3.15
+   uv sync
+   ```
+3. Build the app and run it:
+   ```powershell
+   uv run briefcase create windows
+   uv run briefcase build windows
+   uv run briefcase run windows
+   ```
+   Briefcase downloads the WiX toolset itself; Visual Studio isn't needed. The Windows backend
+   needs [pythonnet](https://pypi.org/project/pythonnet/); if its release doesn't support
+   Python 3.15 yet, `create` fails.
+4. Package the installer, `dist\Samu-<version>.msi`:
+   ```powershell
+   uv run briefcase package windows
+   ```
+   It isn't code-signed, so SmartScreen warns on the first run: *More info › Run anyway*.
 
 ## 📜 License
 
