@@ -124,9 +124,14 @@ defaults in `~/Library/Caches/org.beeware.briefcase` instead.
 to `main` (or by hand under Actions › CI › Run workflow). It checks formatting, lint and types and
 runs the tests, then for each of macOS, iOS, Android, Windows and Linux (Flatpak on x86_64 and
 aarch64) builds the app, runs the test suite inside it and packages it. The packages are the
-run's artifacts: `Samu-macOS` (.dmg), `Samu-Android` (unsigned .aab), `Samu-Windows` (.msi) and
-`Samu-Flatpak-x86_64` / `Samu-Flatpak-aarch64` (.flatpak). None of them is signed; iOS has no
-artifact, as iPhone builds go through Xcode (see above).
+run's artifacts: `Samu-macOS` (.dmg), `Samu-Android` (unsigned .aab and a debug-signed .apk),
+`Samu-Windows` (.msi) and `Samu-Flatpak-x86_64` / `Samu-Flatpak-aarch64` (.flatpak). None of
+them is release-signed; iOS has no artifact, as iPhone builds go through Xcode (see above).
+
+Publishing a GitHub release attaches all these packages to it. Its tag must be the version in
+`pyproject.toml` (e.g. `v1.0.0`), or the run fails before building anything. The `.debug.apk`
+installs on any Android phone once it's allowed to install unknown apps; being debug-signed,
+it isn't for Google Play.
 
 On Android, the UI-flow tests are skipped: they use Toga's dummy backend, which needs Pillow, and
 Pillow has no Android build yet.

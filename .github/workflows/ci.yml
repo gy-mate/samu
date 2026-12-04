@@ -1,5 +1,6 @@
 # Lints and tests Samu, then builds, tests and packages it for every platform, following
-# https://briefcase.beeware.org/en/stable/how-to/building/ci/ with uv instead of pip.
+# https://briefcase.beeware.org/en/stable/how-to/building/ci/ with uv instead of pip. For a
+# published GitHub release, it also attaches the packages to that release.
 name: CI
 
 on:
@@ -7,7 +8,12 @@ on:
   push:
     branches:
       - main
+  release:
+    types: [published]
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 # Cancel a pull request's running CI when it gets new commits.
 concurrency:
@@ -44,9 +50,25 @@ jobs:
       - name: Run the tests
         run: uv run pytest
 
+      - name: Check that the release's tag matches the app's version
+        if: github.event_name == 'release'
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version=$(uv run python -c \
+            'import tomllib; print(tomllib.load(open("pyproject.toml", "rb"))["project"]["version"])')
+          if [ "${TAG#v}" != "${version}" ]; then
+            echo "::error::Release tag ${TAG} doesn't match pyproject's version ${version}"
+            exit 1
+          fi
+
   package:
     name: Test and package (${{ matrix.target }})
+    needs: checks
     runs-on: ${{ matrix.runs-on }}
+    permissions:
+      # To attach the packages to a release.
+      contents: write
     strategy:
       fail-fast: false
       matrix:
@@ -85,6 +107,8 @@ jobs:
               --Xemulator=-no-snapshot
               --Xemulator=-no-audio
               --Xemulator=-no-boot-anim
+            # Besides the unsigned .aab for Google Play, a debug-signed .apk anyone can sideload.
+            extra-package-format: "debug-apk"
 
           - target: "Windows"
             platform: "Windows"
@@ -145,6 +169,12 @@ jobs:
           uv run briefcase package ${{ matrix.platform }} ${{ matrix.output-format }}
           --update --adhoc-sign --no-input --log
 
+      - name: Package the app in its extra format
+        if: matrix.extra-package-format
+        run: >-
+          uv run briefcase package ${{ matrix.platform }} ${{ matrix.output-format }}
+          -p ${{ matrix.extra-package-format }} --no-input --log
+
       - name: Upload the package
         # Briefcase can't package iOS apps; they're published through Xcode.
         if: matrix.target != 'iOS'
@@ -153,6 +183,13 @@ jobs:
           name: Samu-${{ matrix.target }}
           path: dist
           if-no-files-found: error
+
+      - name: Attach the packages to the release
+        if: github.event_name == 'release' && matrix.target != 'iOS'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "${TAG}" dist/* --clobber
 
       - name: Upload Briefcase's logs
         if: failure()
