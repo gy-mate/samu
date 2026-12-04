@@ -8,13 +8,10 @@ from pathlib import Path
 
 from samu.records import PlayedGame
 
-DEFAULT_MINUTES = 5
-
 
 @dataclass
 class Settings:
     language: str
-    minutes: int = DEFAULT_MINUTES
     pause_on_handover: bool = True
     last_profile_id: str | None = None
 
@@ -78,7 +75,11 @@ class Storage:
             profile.used_words = {language: set(words) for language, words in used_words.items()}
             profiles.append(profile)
 
-        return SavedData(settings=Settings(**raw["settings"]), profiles=profiles, games=games)
+        raw_settings = raw["settings"]
+        # Earlier versions let players set a game's length; now every game lasts the same.
+        raw_settings.pop("minutes", None)
+
+        return SavedData(settings=Settings(**raw_settings), profiles=profiles, games=games)
 
     def save(self) -> None:
         raw = {

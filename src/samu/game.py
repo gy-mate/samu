@@ -7,6 +7,9 @@ from dataclasses import dataclass, field
 
 from samu.words import Word, WordDeck
 
+# Every game lasts the same, so that all scores can be compared.
+GAME_SECONDS = 6 * 60
+
 MIN_DIFFICULTY = 1
 MAX_DIFFICULTY = 4
 NORMAL_DIFFICULTY = 2

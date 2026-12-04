@@ -485,12 +485,12 @@ def test_deleting_a_duo_deletes_its_results_too(data_directory: Path):
 def test_language_and_settings_survive_a_restart(data_directory: Path):
     async def first_launch(app: Samu) -> None:
         app.storage.data.settings.language = "hu"
-        app.storage.data.settings.minutes = 3
+        app.storage.data.settings.pause_on_handover = False
         create_duo(app, "Anna", "Béla")
 
     async def second_launch(app: Samu) -> None:
         assert app.language == "hu"
-        assert app.storage.data.settings.minutes == 3
+        assert not app.storage.data.settings.pause_on_handover
         assert app.profile is not None and app.profile.player_b == "Béla"
 
     run(first_launch)

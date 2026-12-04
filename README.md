@@ -19,7 +19,7 @@ Hungarian.
   level 2.
 - Players take turns: A describes 2 words, then B 2, then A 4, B 4, then 5, 6, 7… each. A skip
   uses half a word of the turn. The player who starts alternates from game to game.
-- One game clock, 5 minutes by default (set on the Settings page). By default it stops while the
+- One game clock: every game lasts 6 minutes, so all scores compare. By default it stops while the
   phone is passed over. ⏸ pauses the game and hides the word; leaving the app pauses it too.
 - Each duo has its own profile; duos are created, renamed and deleted (with all their results)
   on the Settings page. The game-over page celebrates when the score beat the duo's or all duos' best

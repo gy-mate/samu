@@ -17,7 +17,14 @@ from toga.style.pack import BOLD, CENTER, COLUMN, NORMAL, ROW
 
 from samu import haptics
 from samu.animation import CanvasAnimation, confetti_drawer, handover_drawer
-from samu.game import MAX_DIFFICULTY, MIN_DIFFICULTY, GameClock, GameState, GameStats
+from samu.game import (
+    GAME_SECONDS,
+    MAX_DIFFICULTY,
+    MIN_DIFFICULTY,
+    GameClock,
+    GameState,
+    GameStats,
+)
 from samu.i18n import LANGUAGE_NAMES, detect_language, text
 from samu.records import PlayedGame, RecordScope, RecordTracker, best_scores
 from samu.storage import Profile, Storage
@@ -334,14 +341,6 @@ class Samu(toga.App):
         )
         language_selection.on_change = self.on_language_change
 
-        minutes_input = toga.NumberInput(
-            min=1,
-            max=60,
-            step=1,
-            value=settings.minutes,
-            on_change=self.on_minutes_change,
-            width=90,
-        )
         pause_switch = toga.Switch(
             self.t("pause_on_handover"),
             value=settings.pause_on_handover,
@@ -352,11 +351,6 @@ class Samu(toga.App):
                 heading(self.t("settings"), size=28),
                 toga.Box(
                     children=[toga.Label(self.t("language"), flex=1), language_selection],
-                    direction=ROW,
-                    align_items=CENTER,
-                ),
-                toga.Box(
-                    children=[toga.Label(self.t("minutes"), flex=1), minutes_input],
                     direction=ROW,
                     align_items=CENTER,
                 ),
@@ -549,13 +543,6 @@ class Samu(toga.App):
         self.profile = self.storage.add_profile(*names)
         self.show_settings()
 
-    def on_minutes_change(self, widget: toga.NumberInput, **kwargs: object) -> None:
-        if widget.value is None:
-            return
-
-        self.storage.data.settings.minutes = int(widget.value)
-        self.storage.save()
-
     def on_pause_switch_change(self, widget: toga.Switch, **kwargs: object) -> None:
         self.storage.data.settings.pause_on_handover = widget.value
         self.storage.save()
@@ -640,12 +627,11 @@ class Samu(toga.App):
         if self.profile is None:
             return
 
-        settings = self.storage.data.settings
         self.is_tutorial = False
         self.game = GameState(
             player_names=self.profile.take_turn_order(),
             deck=self.deck_for(self.profile),
-            clock=GameClock(settings.minutes * 60),
+            clock=GameClock(GAME_SECONDS),
         )
         self.storage.save()
         previous_bests = best_scores(

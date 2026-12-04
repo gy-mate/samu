@@ -32,7 +32,6 @@ TEXTS: dict[str, dict[str, str]] = {
         "de": "Bitte gib zwei verschiedene Namen ein.",
         "hu": "Adj meg két különböző nevet.",
     },
-    "minutes": {"en": "Minutes per game", "de": "Minuten pro Spiel", "hu": "Perc játékonként"},
     "pause_on_handover": {
         "en": "Pause clock at handover",
         "de": "Uhr bei Übergabe anhalten",

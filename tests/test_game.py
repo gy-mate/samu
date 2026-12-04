@@ -2,7 +2,7 @@ import random
 
 import pytest
 
-from samu.game import GameClock, GameState, words_in_round
+from samu.game import GAME_SECONDS, GameClock, GameState, words_in_round
 from samu.words import Word, WordDeck
 
 
@@ -25,6 +25,10 @@ def make_words(per_level: int) -> list[Word]:
 def make_game(duration_seconds: float = 300) -> GameState:
     deck = WordDeck(make_words(per_level=5), used=set())
     return GameState(player_names=("Anna", "Béla"), deck=deck, clock=GameClock(duration_seconds))
+
+
+def test_every_game_lasts_six_minutes():
+    assert GAME_SECONDS == 6 * 60
 
 
 def test_round_sizes_are_2_then_4_then_growing_by_one():
