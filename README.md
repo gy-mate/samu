@@ -178,9 +178,7 @@ GitHub Actions builds the .msi (see above). To build it on a Windows 10 or 11 PC
    uv run briefcase build windows
    uv run briefcase run windows
    ```
-   Briefcase downloads the WiX toolset itself; Visual Studio isn't needed. The Windows backend
-   needs [pythonnet](https://pypi.org/project/pythonnet/); if its release doesn't support
-   Python 3.15 yet, `create` fails.
+   Briefcase downloads the WiX toolset itself; Visual Studio isn't needed.
 4. Package the installer, `dist\Samu-<version>.msi`:
    ```powershell
    uv run briefcase package windows
