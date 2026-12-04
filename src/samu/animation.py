@@ -14,6 +14,7 @@ from toga.constants import Baseline
 from toga.fonts import SYSTEM
 
 from samu import android
+from samu.text_sizes import toga_size
 
 FALLBACK_FRAMES_PER_SECOND = 60
 LOWEST_PLAUSIBLE_FRAMES_PER_SECOND = 24
@@ -121,8 +122,8 @@ _text_widths: dict[tuple[str, int], float] = {}
 def _centered_text(
     canvas: toga.Canvas, text: str, center_x: float, center_y: float, size: float, color: str
 ) -> None:
-    font = toga.Font(family=SYSTEM, size=round(size), weight="bold")
-    width_key = (text, round(size))
+    font = toga.Font(family=SYSTEM, size=toga_size(size), weight="bold")
+    width_key = (text, toga_size(size))
     if width_key not in _text_widths:
         _text_widths[width_key] = canvas.measure_text(text, font=font)[0]
 

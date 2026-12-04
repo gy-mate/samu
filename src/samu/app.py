@@ -28,7 +28,10 @@ from samu.game import (
 from samu.i18n import LANGUAGE_NAMES, detect_language, text
 from samu.records import PlayedGame, RecordScope, RecordTracker, best_scores
 from samu.storage import Profile, Storage
+from samu.text_sizes import default_font_style, is_android, toga_size
 from samu.words import WordDeck, load_words
+
+IS_ANDROID = is_android()
 
 # The practice round has no clock; this one is never started.
 TUTORIAL_CLOCK_SECONDS = 1
@@ -82,7 +85,8 @@ def measuring_canvas() -> toga.Canvas:
 
 
 def text_width(content: str, size: int, is_bold: bool) -> float:
-    font = toga.Font(family=SYSTEM, size=size, weight=BOLD if is_bold else NORMAL)
+    """How wide the text is at a font size in iOS points, as Toga lays it out."""
+    font = toga.Font(family=SYSTEM, size=toga_size(size), weight=BOLD if is_bold else NORMAL)
     width, _ = measuring_canvas().measure_text(content, font=font)
 
     return width
@@ -112,7 +116,7 @@ def wrap_to_phone_width(
 def heading(content: str, size: int = 24, color: str | None = None) -> toga.Label:
     label = toga.Label(
         wrap_to_phone_width(content, size, is_bold=True),
-        font_size=size,
+        font_size=toga_size(size),
         font_weight=BOLD,
         text_align=CENTER,
     )
@@ -124,7 +128,9 @@ def heading(content: str, size: int = 24, color: str | None = None) -> toga.Labe
 
 def paragraph(content: str, size: int = 15, color: str | None = None) -> toga.Label:
     label = toga.Label(
-        wrap_to_phone_width(content, size, is_bold=False), font_size=size, text_align=CENTER
+        wrap_to_phone_width(content, size, is_bold=False),
+        font_size=toga_size(size),
+        text_align=CENTER,
     )
     if color is not None:
         label.style.color = color
@@ -159,7 +165,22 @@ def with_tap_feedback(handler):
 
 
 def button(content: str, on_press, **style: Any) -> toga.Button:
-    return toga.Button(content, on_press=with_tap_feedback(on_press), **style)
+    """A button with a haptic tap; a font_size in the style is in iOS points."""
+    if "font_size" in style:
+        style["font_size"] = toga_size(style["font_size"])
+    else:
+        style.update(default_font_style())
+
+    if IS_ANDROID:
+        # Material buttons need about 48 dp with their padding; a fixed height crops the text.
+        style.pop("height", None)
+
+    widget = toga.Button(content, on_press=with_tap_feedback(on_press), **style)
+    if IS_ANDROID:
+        # Keep the texts as written, like on the other platforms, not in Material's capitals.
+        widget._impl.native.setAllCaps(False)
+
+    return widget
 
 
 def big_button(content: str, on_press, **style: Any) -> toga.Button:
@@ -306,6 +327,7 @@ class Samu(toga.App):
             duo_selection = toga.Selection(
                 items=[{"name": profile.duo_name, "id": profile.id} for profile in profiles],
                 accessor="name",
+                **default_font_style(),
             )
             duo_selection.value = duo_selection.items[profiles.index(self.profile)]
             duo_selection.on_change = self.on_duo_change
@@ -338,7 +360,9 @@ class Samu(toga.App):
         settings = self.storage.data.settings
 
         language_selection = toga.Selection(
-            items=list(LANGUAGE_NAMES.values()), value=LANGUAGE_NAMES[self.language]
+            items=list(LANGUAGE_NAMES.values()),
+            value=LANGUAGE_NAMES[self.language],
+            **default_font_style(),
         )
         language_selection.on_change = self.on_language_change
 
@@ -346,12 +370,16 @@ class Samu(toga.App):
             self.t("pause_on_handover"),
             value=settings.pause_on_handover,
             on_change=self.on_pause_switch_change,
+            **default_font_style(),
         )
         settings_page = toga.Box(
             children=[
                 heading(self.t("settings"), size=28),
                 toga.Box(
-                    children=[toga.Label(self.t("language"), flex=1), language_selection],
+                    children=[
+                        toga.Label(self.t("language"), flex=1, **default_font_style()),
+                        language_selection,
+                    ],
                     direction=ROW,
                     align_items=CENTER,
                 ),
@@ -377,7 +405,9 @@ class Samu(toga.App):
 
         for profile in self.storage.data.profiles:
             duo_label = toga.Label(
-                wrap_to_phone_width(profile.duo_name, size=17, is_bold=False), flex=1
+                wrap_to_phone_width(profile.duo_name, size=17, is_bold=False),
+                flex=1,
+                **default_font_style(),
             )
             section.add(
                 toga.Box(
@@ -395,8 +425,12 @@ class Samu(toga.App):
         return section
 
     def new_duo_section(self) -> toga.Box:
-        self.player_a_input = toga.TextInput(placeholder=self.t("player_a"), flex=1)
-        self.player_b_input = toga.TextInput(placeholder=self.t("player_b"), flex=1)
+        self.player_a_input = toga.TextInput(
+            placeholder=self.t("player_a"), flex=1, **default_font_style()
+        )
+        self.player_b_input = toga.TextInput(
+            placeholder=self.t("player_b"), flex=1, **default_font_style()
+        )
         self.new_duo_error = paragraph("", size=13, color=ALERT_TEXT)
 
         return toga.Box(
@@ -429,8 +463,8 @@ class Samu(toga.App):
         return on_delete
 
     def show_duo_editor(self, profile: Profile) -> None:
-        player_a_input = toga.TextInput(value=profile.player_a)
-        player_b_input = toga.TextInput(value=profile.player_b)
+        player_a_input = toga.TextInput(value=profile.player_a, **default_font_style())
+        player_b_input = toga.TextInput(value=profile.player_b, **default_font_style())
         error_label = paragraph("", size=13, color=ALERT_TEXT)
 
         def on_save(widget: toga.Widget, **kwargs: object) -> None:
@@ -444,9 +478,9 @@ class Samu(toga.App):
         editor = toga.Box(
             children=[
                 heading(self.t("edit_duo"), size=28),
-                toga.Label(self.t("player_a")),
+                toga.Label(self.t("player_a"), **default_font_style()),
                 player_a_input,
-                toga.Label(self.t("player_b")),
+                toga.Label(self.t("player_b"), **default_font_style()),
                 player_b_input,
                 error_label,
                 big_button(self.t("save"), on_save, font_weight=BOLD),
@@ -552,8 +586,8 @@ class Samu(toga.App):
 
     def show_welcome(self) -> None:
         """On first launch: ask for the two players' names, then start a practice round."""
-        player_a_input = toga.TextInput(placeholder=self.t("player_a"))
-        player_b_input = toga.TextInput(placeholder=self.t("player_b"))
+        player_a_input = toga.TextInput(placeholder=self.t("player_a"), **default_font_style())
+        player_b_input = toga.TextInput(placeholder=self.t("player_b"), **default_font_style())
         error_label = paragraph("", size=13, color=ALERT_TEXT)
 
         def on_start_tutorial(widget: toga.Widget, **kwargs: object) -> None:
@@ -812,7 +846,9 @@ class Samu(toga.App):
                 wrap_to_phone_width(line, size=12, is_bold=False, max_width=explanation_width)
                 for line in self.t("tutorial_buttons").splitlines()
             )
-            bottom_children.append(toga.Label(explanations, font_size=12, color=MUTED_TEXT))
+            bottom_children.append(
+                toga.Label(explanations, font_size=toga_size(12), color=MUTED_TEXT)
+            )
 
         word_area = [
             *top_children,
@@ -871,7 +907,7 @@ class Samu(toga.App):
             "difficulty"
         ].text = f"{self.t('difficulty')}  {difficulty_symbols(game.difficulty)}"
         widgets["word"].text = word.shown
-        widgets["word"].style.font_size = self.word_font_size(word.shown)
+        widgets["word"].style.font_size = toga_size(self.word_font_size(word.shown))
         widgets["hints"].text = (
             wrap_to_phone_width(" · ".join(word.hints), size=17, is_bold=False)
             if game.is_hint_shown
